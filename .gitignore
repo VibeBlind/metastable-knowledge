@@ -1,0 +1,14 @@
+# Obsidian configuration and plugins
+.obsidian/
+
+# Deleted notes
+.trash/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
