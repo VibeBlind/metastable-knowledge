@@ -58,11 +58,11 @@ Related drafts proposed for consolidation.
 
 **Machines of Knowing**
 
-- [Machines We Keep Confusing](../Machines%20of%20Knowing/Machines%20We%20Keep%20Confusing.md)
-- [Feedback, Control, and Cybernetics](../Machines%20of%20Knowing/Feedback%2C%20Control%2C%20and%20Cybernetics.md)
-- [Knowing Under Constraint](../Machines%20of%20Knowing/Knowing%20Under%20Constraint.md)
-- [Automata - The Minimum Machinery of Evaluability](Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
-- [Computation, Termination, and Evaluability](../Machines%20of%20Knowing/Computation%2C%20Termination%2C%20and%20Evaluability.md)
-- [Protocols and Distributed Agreement](../Machines%20of%20Knowing/Protocols%20and%20Distributed%20Agreement.md)
+- [[Machines of Knowing/Machines We Keep Confusing|Machines We Keep Confusing]]
+- [[Machines of Knowing/Feedback, Control, and Cybernetics|Feedback, Control, and Cybernetics]]
+- [[Machines of Knowing/Knowing Under Constraint|Knowing Under Constraint]]
+- [[Metastable Knowledge/Automata - The Minimum Machinery of Evaluability|Automata - The Minimum Machinery of Evaluability]]
+- [[Machines of Knowing/Computation, Termination, and Evaluability|Computation, Termination, and Evaluability]]
+- [[Machines of Knowing/Protocols and Distributed Agreement|Protocols and Distributed Agreement]]
 
 <!-- editorial-related-articles:end -->

@@ -26,9 +26,9 @@ Related drafts proposed for consolidation.
 
 **Institutions, Legitimacy, and Social Repair**
 
-- [Normative Machines and Social Repair](../Machines%20of%20Knowing/Normative%20Machines%20and%20Social%20Repair.md)
-- [The Birth of Social Media Orthodoxy](../The%20Structure%20of%20Power/The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
-- [Who Watches the Watchers of the Watchers of the...](../The%20Structure%20of%20Power/Who%20Watches%20the%20Watchers%20of%20the%20Watchers%20of%20the....md)
-- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+- [[Machines of Knowing/Normative Machines and Social Repair|Normative Machines and Social Repair]]
+- [[The Structure of Power/The Birth of Social Media Orthodoxy|The Birth of Social Media Orthodoxy]]
+- [[The Structure of Power/Who Watches the Watchers of the Watchers of the...|Who Watches the Watchers of the Watchers of the...]]
+- [[Limits of Moral Authority/The Appropriation of Justice|The Appropriation of Justice]]
 
 <!-- editorial-related-articles:end -->
