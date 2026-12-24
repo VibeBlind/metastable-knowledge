@@ -48,11 +48,11 @@ Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**
 
-- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
-- [System as Running Whole](System%20as%20Running%20Whole.md)
-- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
-- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
-- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
-- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+- [[Metastable Knowledge/What Counts as a Unit|What Counts as a Unit]]
+- [[Metastable Knowledge/System as Running Whole|System as Running Whole]]
+- [[Metastable Knowledge/Metastability as the Normal Mode|Metastability as the Normal Mode]]
+- [[Metastable Knowledge/Fractal Coordination Without Fundamental Atoms|Fractal Coordination Without Fundamental Atoms]]
+- [[Metastable Knowledge/Object as Domain-Relative Evaluability|Object as Domain-Relative Evaluability]]
+- [[Metastable Knowledge/Collective Units and Distributed Subject-Function|Collective Units and Distributed Subject-Function]]
 
 <!-- editorial-related-articles:end -->
