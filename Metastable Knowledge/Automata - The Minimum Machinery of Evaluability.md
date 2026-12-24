@@ -59,11 +59,11 @@ Related drafts proposed for consolidation.
 
 **Machines of Knowing**
 
-- [Machines We Keep Confusing](../Machines%20of%20Knowing/Machines%20We%20Keep%20Confusing.md)
-- [Feedback, Control, and Cybernetics](../Machines%20of%20Knowing/Feedback%2C%20Control%2C%20and%20Cybernetics.md)
-- [Knowing Under Constraint](../Machines%20of%20Knowing/Knowing%20Under%20Constraint.md)
-- [Computation, Termination, and Evaluability](../Machines%20of%20Knowing/Computation%2C%20Termination%2C%20and%20Evaluability.md)
-- [Protocols and Distributed Agreement](../Machines%20of%20Knowing/Protocols%20and%20Distributed%20Agreement.md)
-- [General Intelligence as Domain Coordination](General%20Intelligence%20as%20Domain%20Coordination.md)
+- [[Machines of Knowing/Machines We Keep Confusing|Machines We Keep Confusing]]
+- [[Machines of Knowing/Feedback, Control, and Cybernetics|Feedback, Control, and Cybernetics]]
+- [[Machines of Knowing/Knowing Under Constraint|Knowing Under Constraint]]
+- [[Machines of Knowing/Computation, Termination, and Evaluability|Computation, Termination, and Evaluability]]
+- [[Machines of Knowing/Protocols and Distributed Agreement|Protocols and Distributed Agreement]]
+- [[Metastable Knowledge/General Intelligence as Domain Coordination|General Intelligence as Domain Coordination]]
 
 <!-- editorial-related-articles:end -->

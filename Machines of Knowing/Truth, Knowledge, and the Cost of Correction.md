@@ -44,10 +44,10 @@ Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**
 
-- [Truth as a Limit Concept](../Metastable%20Knowledge/Truth%20as%20a%20Limit%20Concept.md)
-- [The Diagnostic of Evaluability](../Metastable%20Knowledge/The%20Diagnostic%20of%20Evaluability.md)
-- [Objectivity Without Absolutism](../Metastable%20Knowledge/Objectivity%20Without%20Absolutism.md)
-- [Knowledge as Configuration, Not Content](../Metastable%20Knowledge/Knowledge%20as%20Configuration%2C%20Not%20Content.md)
-- [Secular Apophasis](../Metastable%20Knowledge/Secular%20Apophasis.md)
+- [[Metastable Knowledge/Truth as a Limit Concept|Truth as a Limit Concept]]
+- [[Metastable Knowledge/The Diagnostic of Evaluability|The Diagnostic of Evaluability]]
+- [[Metastable Knowledge/Objectivity Without Absolutism|Objectivity Without Absolutism]]
+- [[Metastable Knowledge/Knowledge as Configuration, Not Content|Knowledge as Configuration, Not Content]]
+- [[Metastable Knowledge/Secular Apophasis|Secular Apophasis]]
 
 <!-- editorial-related-articles:end -->
