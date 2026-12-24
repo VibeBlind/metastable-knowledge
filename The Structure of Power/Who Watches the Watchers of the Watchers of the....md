@@ -69,9 +69,9 @@ Related drafts proposed for consolidation.
 
 **Institutions, Legitimacy, and Social Repair**
 
-- [Normative Machines and Social Repair](../Machines%20of%20Knowing/Normative%20Machines%20and%20Social%20Repair.md)
-- [Enforcement in the Absence of Designers](../Metastable%20Knowledge/Enforcement%20in%20the%20Absence%20of%20Designers.md)
-- [The Birth of Social Media Orthodoxy](The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
-- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+- [[Machines of Knowing/Normative Machines and Social Repair|Normative Machines and Social Repair]]
+- [[Metastable Knowledge/Enforcement in the Absence of Designers|Enforcement in the Absence of Designers]]
+- [[The Structure of Power/The Birth of Social Media Orthodoxy|The Birth of Social Media Orthodoxy]]
+- [[Limits of Moral Authority/The Appropriation of Justice|The Appropriation of Justice]]
 
 <!-- editorial-related-articles:end -->
