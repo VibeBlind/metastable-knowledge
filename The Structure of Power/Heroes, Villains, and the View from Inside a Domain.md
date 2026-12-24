@@ -42,3 +42,18 @@ When an action is simultaneously framed as heroic and villainous by different do
 Understanding this does not tell us who is right. It tells us where to look. Not at intent alone, and not at outcomes alone, but at the structure of correction, the costs of exit, and the availability of norm revision.
 
 Heroes and villains are not opposites. They are reflections of the same act seen from incompatible frames. The task of analysis is not to choose a side prematurely, but to ask what kind of world makes this disagreement inevitable.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Visibility Trap**
+
+- [The Visibility Trap](The%20Visibility%20Trap.md)
+- [Narrative Compression and the Manufacture of Heroes and Villains](Narrative%20Compression%20and%20the%20Manufacture%20of%20Heroes%20and%20Villains.md)
+- [Heroics as Structural Rupture](Heroics%20as%20Structural%20Rupture.md)
+- [Heroics as System Termination](Heroics%20as%20System%20Termination.md)
+
+<!-- editorial-related-articles:end -->

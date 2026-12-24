@@ -29,3 +29,18 @@ A system that runs on heroics is one that externalizes its failures onto individ
 Heroics are interruptions, not foundations. They reveal where structure has failed and where repair is required. Their highest achievement is not enduring admiration, but obsolescence.
 
 A healthy system is not one that produces heroes. It is one that rarely needs them.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Visibility Trap**
+
+- [The Visibility Trap](The%20Visibility%20Trap.md)
+- [Narrative Compression and the Manufacture of Heroes and Villains](Narrative%20Compression%20and%20the%20Manufacture%20of%20Heroes%20and%20Villains.md)
+- [Heroics as System Termination](Heroics%20as%20System%20Termination.md)
+- [Heroes, Villains, and the View from Inside a Domain](Heroes%2C%20Villains%2C%20and%20the%20View%20from%20Inside%20a%20Domain.md)
+
+<!-- editorial-related-articles:end -->

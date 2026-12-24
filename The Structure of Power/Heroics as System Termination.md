@@ -23,3 +23,18 @@ Their function is therefore negative but generative. They clear space. They forc
 A system that survives only by preventing its own termination is already past the point of moral stability.
 
 Heroics that end systems are not attempts to perfect order. They are acknowledgments that some orders cannot be fixed, only exited.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Visibility Trap**
+
+- [The Visibility Trap](The%20Visibility%20Trap.md)
+- [Narrative Compression and the Manufacture of Heroes and Villains](Narrative%20Compression%20and%20the%20Manufacture%20of%20Heroes%20and%20Villains.md)
+- [Heroics as Structural Rupture](Heroics%20as%20Structural%20Rupture.md)
+- [Heroes, Villains, and the View from Inside a Domain](Heroes%2C%20Villains%2C%20and%20the%20View%20from%20Inside%20a%20Domain.md)
+
+<!-- editorial-related-articles:end -->

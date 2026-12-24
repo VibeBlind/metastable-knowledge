@@ -22,3 +22,26 @@ Believing oneself righteous does not remove the responsibility to question one's
 Justice cannot be reduced to the satisfaction of feeling justified.
 
 **We do not become instruments of justice simply by believing that justice is on our side.**
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Justice Without Moral Closure**
+
+- [Moral Authority and Fallibility](Moral%20Authority%20and%20Fallibility.md)
+- [Moral Closure and the Reification of Justice](Moral%20Closure%20and%20the%20Reification%20of%20Justice.md)
+- [Malice, Virtue, and the Problem of Villains](../The%20Structure%20of%20Power/Malice%2C%20Virtue%2C%20and%20the%20Problem%20of%20Villains.md)
+- [Power Without Heros or Villains](../The%20Structure%20of%20Power/Power%20Without%20Heros%20or%20Villains.md)
+- [Mob Power](../The%20Structure%20of%20Power/Mob%20Power.md)
+
+**Institutions, Legitimacy, and Social Repair**
+
+- [Normative Machines and Social Repair](../Machines%20of%20Knowing/Normative%20Machines%20and%20Social%20Repair.md)
+- [Enforcement in the Absence of Designers](../Metastable%20Knowledge/Enforcement%20in%20the%20Absence%20of%20Designers.md)
+- [The Birth of Social Media Orthodoxy](../The%20Structure%20of%20Power/The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
+- [Who Watches the Watchers of the Watchers of the...](../The%20Structure%20of%20Power/Who%20Watches%20the%20Watchers%20of%20the%20Watchers%20of%20the....md)
+
+<!-- editorial-related-articles:end -->

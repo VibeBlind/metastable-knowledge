@@ -115,3 +115,18 @@ Through failure.
 Through breakdown.
 
 Through the sudden visibility of everything that had previously been working.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Visibility Trap**
+
+- [Narrative Compression and the Manufacture of Heroes and Villains](Narrative%20Compression%20and%20the%20Manufacture%20of%20Heroes%20and%20Villains.md)
+- [Heroics as Structural Rupture](Heroics%20as%20Structural%20Rupture.md)
+- [Heroics as System Termination](Heroics%20as%20System%20Termination.md)
+- [Heroes, Villains, and the View from Inside a Domain](Heroes%2C%20Villains%2C%20and%20the%20View%20from%20Inside%20a%20Domain.md)
+
+<!-- editorial-related-articles:end -->
