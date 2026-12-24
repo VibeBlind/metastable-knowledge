@@ -86,6 +86,8 @@ Hartley Rogers — Theory of Recursive Functions and Effective Computability
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.05**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**

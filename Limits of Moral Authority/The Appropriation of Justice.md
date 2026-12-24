@@ -27,6 +27,8 @@ Justice cannot be reduced to the satisfaction of feeling justified.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 13.01, 14.05**
+
 Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**

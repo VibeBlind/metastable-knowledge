@@ -42,6 +42,8 @@ A judgment may need to be decisive without becoming infallible.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 13.03**
+
 Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**

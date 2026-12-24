@@ -149,6 +149,8 @@ It is the capacity to understand constraints deeply enough to arrange them into 
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 11.05, 15.02**
+
 Related drafts proposed for consolidation.
 
 **Alienation and Confinement**

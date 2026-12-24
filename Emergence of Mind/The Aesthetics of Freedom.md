@@ -223,6 +223,8 @@ A mature political philosophy begins when those two are no longer assumed to coi
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 11.02, 15.01**
+
 Related drafts proposed for consolidation.
 
 **Alienation and Confinement**

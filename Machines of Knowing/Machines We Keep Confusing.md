@@ -30,6 +30,8 @@ If we are going to talk seriously about knowledge, meaning, or language in a wor
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.01**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**

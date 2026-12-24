@@ -84,6 +84,8 @@ Agency emerges through their relationship.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 03.03**
+
 Related drafts proposed for consolidation.
 
 **The Emergence of Will**

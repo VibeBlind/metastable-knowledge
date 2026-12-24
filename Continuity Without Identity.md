@@ -242,6 +242,8 @@ Perhaps the question is not whether the same self exists at every moment, but wh
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 02.01**
+
 Related drafts proposed for consolidation.
 
 **Continuity Without Identity**

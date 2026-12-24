@@ -32,6 +32,8 @@ The possibility of moral error therefore demands more than humility as a persona
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 13.02**
+
 Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**

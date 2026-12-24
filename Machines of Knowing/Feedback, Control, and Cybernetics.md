@@ -80,6 +80,8 @@ Meadows, Donella H. _Thinking in Systems_. White River Junction, VT: Chelsea Gre
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.02**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**

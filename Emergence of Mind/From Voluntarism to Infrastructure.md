@@ -80,6 +80,8 @@ The task of philosophy is not merely to understand the individual will, but to u
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 03.04, 15.04**
+
 Related drafts proposed for consolidation.
 
 **The Emergence of Will**

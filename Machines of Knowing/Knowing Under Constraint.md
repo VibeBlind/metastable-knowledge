@@ -44,6 +44,8 @@ What follows, then, is not an argument for skepticism or relativism, but a close
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.03**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**
