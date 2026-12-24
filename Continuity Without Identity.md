@@ -246,7 +246,7 @@ Related drafts proposed for consolidation.
 
 **Continuity Without Identity**
 
-- [[Metastable Knowledge/Identity as a Tracked Achievement\|Identity as a Tracked Achievement]]
-- [[Metastable Knowledge/Names, Reference, and Sameness as Maintenance Problems\|Names, Reference, and Sameness as Maintenance Problems]]
+- [[Metastable Knowledge/Identity as a Tracked Achievement|Identity as a Tracked Achievement]]
+- [[Metastable Knowledge/Names, Reference, and Sameness as Maintenance Problems|Names, Reference, and Sameness as Maintenance Problems]]
 
 <!-- editorial-related-articles:end -->
