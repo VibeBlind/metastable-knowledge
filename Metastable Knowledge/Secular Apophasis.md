@@ -104,10 +104,10 @@ Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**
 
-- [Truth as a Limit Concept](Truth%20as%20a%20Limit%20Concept.md)
-- [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
-- [The Diagnostic of Evaluability](The%20Diagnostic%20of%20Evaluability.md)
-- [Objectivity Without Absolutism](Objectivity%20Without%20Absolutism.md)
-- [Knowledge as Configuration, Not Content](Knowledge%20as%20Configuration%2C%20Not%20Content.md)
+- [[Metastable Knowledge/Truth as a Limit Concept|Truth as a Limit Concept]]
+- [[Machines of Knowing/Truth, Knowledge, and the Cost of Correction|Truth, Knowledge, and the Cost of Correction]]
+- [[Metastable Knowledge/The Diagnostic of Evaluability|The Diagnostic of Evaluability]]
+- [[Metastable Knowledge/Objectivity Without Absolutism|Objectivity Without Absolutism]]
+- [[Metastable Knowledge/Knowledge as Configuration, Not Content|Knowledge as Configuration, Not Content]]
 
 <!-- editorial-related-articles:end -->

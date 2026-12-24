@@ -38,11 +38,11 @@ Related drafts proposed for consolidation.
 
 **The Limits of Correction**
 
-- [Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure](Corrigibility%20and%20the%20Thermostat%20ProblemAI%2C%20Optimization%2C%20and%20the%20Limits%20of%20Closure.md)
-- [Difference as Registered Deviation](Difference%20as%20Registered%20Deviation.md)
-- [Constraint vs Reality](Constraint%20vs%20Reality.md)
-- [Self-Application and Non-Privilege](Self-Application%20and%20Non-Privilege.md)
-- [Subject as Site of Correction](Subject%20as%20Site%20of%20Correction.md)
-- [The Phenomenology of the Remainder - How Reality Appears to Finite Systems](The%20Phenomenology%20of%20the%20Remainder%20-%20How%20Reality%20Appears%20to%20Finite%20Systems.md)
+- [[Metastable Knowledge/Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure|Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure]]
+- [[Metastable Knowledge/Difference as Registered Deviation|Difference as Registered Deviation]]
+- [[Metastable Knowledge/Constraint vs Reality|Constraint vs Reality]]
+- [[Metastable Knowledge/Self-Application and Non-Privilege|Self-Application and Non-Privilege]]
+- [[Metastable Knowledge/Subject as Site of Correction|Subject as Site of Correction]]
+- [[Metastable Knowledge/The Phenomenology of the Remainder - How Reality Appears to Finite Systems|The Phenomenology of the Remainder - How Reality Appears to Finite Systems]]
 
 <!-- editorial-related-articles:end -->
