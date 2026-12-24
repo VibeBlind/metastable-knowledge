@@ -17,3 +17,19 @@ One more mechanism matters because it explains why mobs feel morally certain. In
 Insulated systems fear mobs because mobs bypass the three control variables insulation protects: timing, visibility, and cost. But systems that fully adapt to mob pressure become brittle in a different way. They become both insulated and reactive—insulated from slow reality by abstraction and procedure, reactive to fast attention by sacrifice and distancing. They oscillate between two pathologies: nothing matters, then everything matters immediately.
 
 The mob is not the opposite of power. It is power in its most compressed form: distributed attention plus immediate consequence. It appears when formal correction fails. It destabilizes when informal correction becomes the default. Stable power requires something harder than either insulation or outrage: consequences that are unavoidable, but not instantaneous.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Justice Without Moral Closure**
+
+- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+- [Moral Authority and Fallibility](../Limits%20of%20Moral%20Authority/Moral%20Authority%20and%20Fallibility.md)
+- [Moral Closure and the Reification of Justice](../Limits%20of%20Moral%20Authority/Moral%20Closure%20and%20the%20Reification%20of%20Justice.md)
+- [Malice, Virtue, and the Problem of Villains](Malice%2C%20Virtue%2C%20and%20the%20Problem%20of%20Villains.md)
+- [Power Without Heros or Villains](Power%20Without%20Heros%20or%20Villains.md)
+
+<!-- editorial-related-articles:end -->

@@ -93,3 +93,18 @@ Searle, John R. _Speech Acts: An Essay in the Philosophy of Language_. Cambridge
 Searle, John R. _The Construction of Social Reality_. New York: Free Press, 1995.
 
 Wittgenstein, Ludwig. _Philosophical Investigations_. Translated by G. E. M. Anscombe. Oxford: Basil Blackwell, 1953.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Institutions, Legitimacy, and Social Repair**
+
+- [Enforcement in the Absence of Designers](../Metastable%20Knowledge/Enforcement%20in%20the%20Absence%20of%20Designers.md)
+- [The Birth of Social Media Orthodoxy](../The%20Structure%20of%20Power/The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
+- [Who Watches the Watchers of the Watchers of the...](../The%20Structure%20of%20Power/Who%20Watches%20the%20Watchers%20of%20the%20Watchers%20of%20the....md)
+- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+
+<!-- editorial-related-articles:end -->

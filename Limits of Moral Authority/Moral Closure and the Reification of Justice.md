@@ -37,3 +37,19 @@ A judgment may need to be decisive without becoming infallible.
 - How can judgments remain revisable without making accountability impossible?
 - When does punishment become a means of preserving a symbolic identity rather than responding to an actual wrong?
 - Can a moral judgment be justified even when it cannot remain indefinitely open to revision?
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Justice Without Moral Closure**
+
+- [The Appropriation of Justice](The%20Appropriation%20of%20Justice.md)
+- [Moral Authority and Fallibility](Moral%20Authority%20and%20Fallibility.md)
+- [Malice, Virtue, and the Problem of Villains](../The%20Structure%20of%20Power/Malice%2C%20Virtue%2C%20and%20the%20Problem%20of%20Villains.md)
+- [Power Without Heros or Villains](../The%20Structure%20of%20Power/Power%20Without%20Heros%20or%20Villains.md)
+- [Mob Power](../The%20Structure%20of%20Power/Mob%20Power.md)
+
+<!-- editorial-related-articles:end -->

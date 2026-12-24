@@ -37,3 +37,19 @@ A mature account of power does not deny evil actors. It refuses to let them carr
 Malice and virtue operate at the level of agency. Power operates at the level of constraint. Confusing the two produces moral theater instead of structural understanding.
 
 If harm feels inevitable even after villains are removed, the diagnosis was wrong.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Justice Without Moral Closure**
+
+- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+- [Moral Authority and Fallibility](../Limits%20of%20Moral%20Authority/Moral%20Authority%20and%20Fallibility.md)
+- [Moral Closure and the Reification of Justice](../Limits%20of%20Moral%20Authority/Moral%20Closure%20and%20the%20Reification%20of%20Justice.md)
+- [Power Without Heros or Villains](Power%20Without%20Heros%20or%20Villains.md)
+- [Mob Power](Mob%20Power.md)
+
+<!-- editorial-related-articles:end -->
