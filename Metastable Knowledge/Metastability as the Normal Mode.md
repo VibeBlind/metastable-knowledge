@@ -15,3 +15,20 @@ This also explains the common pattern where rigor backfires. If two parties are 
 None of this decides who is right. It does not adjudicate truth. It is upstream of that. What it does is locate the kind of failure: whether you are dealing with content error inside a functioning regime, drift in anchoring while local correctness remains intact, or dissolution at the level where evaluability itself is no longer stable enough to sustain disagreement as a meaningful activity. That location alone is often the difference between repair and thrashing, because it tells you whether adding evidence is even the right kind of move.
 
 The synthesis, then, is plain. Identity and stability are not facts waiting to be read off a substrate. They are achievements maintained under constraint. Metastability is what that achievement looks like in a finite system: bounded degradation under continuous correction. And disputes fail, in the deepest and most stubborn sense, when the parties do not share what would count as correction—because in that case, they do not share a domain.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
+- [System as Running Whole](System%20as%20Running%20Whole.md)
+- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
+- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
+- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+
+<!-- editorial-related-articles:end -->

@@ -38,3 +38,20 @@ A system is identified by persistence of operation, not by unity of intention or
 Systems can be distributed, layered, and heterogeneous. Replacement of components does not end a system as long as operational continuity is preserved.
 
 Systems do not require agency, belief, or experience. Apparent agency is an emergent effect of routing and correction within the system.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
+- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
+- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
+- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
+- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+
+<!-- editorial-related-articles:end -->

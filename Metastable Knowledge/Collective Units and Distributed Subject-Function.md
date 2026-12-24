@@ -31,3 +31,20 @@ This also explains why “just individuals” is not an adequate description. In
 Nothing in this account implies collective experience or shared consciousness. Subject-function, as defined here, does not require experience. It requires only that deviation be detectable, routable, and repairable within the system.
 
 Collective units are not agents. They are not illusions either. They are stabilized coordination patterns, analogous to molecules rather than minds. They count as units because unifying correction holds them together—not necessarily because anyone intended them to be one.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
+- [System as Running Whole](System%20as%20Running%20Whole.md)
+- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
+- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
+- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
+- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+
+<!-- editorial-related-articles:end -->

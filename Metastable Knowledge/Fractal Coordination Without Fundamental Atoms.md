@@ -23,3 +23,20 @@ It is important to keep the boundary of this claim cold and narrow. This is not 
 Once this is accepted, the desire for foundational units loses its grip. Units do not serve as metaphysical bedrock. They serve as interfaces. A domain treats something as one because doing so makes coordination workable at its scale. When the scale changes, the interface changes with it.
 
 That is not a failure of analysis. It is the normal consequence of operating under constraint.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
+- [System as Running Whole](System%20as%20Running%20Whole.md)
+- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
+- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
+- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+
+<!-- editorial-related-articles:end -->

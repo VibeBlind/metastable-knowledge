@@ -29,3 +29,20 @@ If you cannot say what would count as correcting the unit, you do not yet have a
 Labels can be applied anywhere. Units exist only where correction has somewhere to go.
 
 Several things are deliberately not said here. Nothing has been claimed about identity over time. Nothing has been said about naming or reference. Nothing has been said about continuity beyond immediate coordination. Those questions require additional structure that has not yet been introduced. For now, the aim is narrower: to show that “one thing” is not a metaphysical primitive, but an operational achievement of a domain that knows how to coordinate and correct.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [System as Running Whole](System%20as%20Running%20Whole.md)
+- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
+- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
+- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
+- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+
+<!-- editorial-related-articles:end -->

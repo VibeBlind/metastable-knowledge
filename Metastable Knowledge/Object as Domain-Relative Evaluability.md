@@ -56,3 +56,20 @@ Objecthood is domain-relative but not arbitrary. Which objects are available dep
 Objecthood is paired with subjecthood. An object exists in the technical sense only where there is an internal site of detection, routing, repair, and restoration.
 
 Objecthood does not depend on experience, intention, or mental representation. It depends on maintained re-identification and correction pathways.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
+- [System as Running Whole](System%20as%20Running%20Whole.md)
+- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
+- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
+- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+
+<!-- editorial-related-articles:end -->
