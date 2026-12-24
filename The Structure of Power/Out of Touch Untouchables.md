@@ -28,10 +28,10 @@ Related drafts proposed for consolidation.
 
 **Alienation and Confinement**
 
-- [Exit Costs, Lock-In, and the Illusion of Choice](Exit%20Costs%2C%20Lock-In%2C%20and%20the%20Illusion%20of%20Choice.md)
-- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
-- [When Normalization Becomes Dangerous](When%20Normalization%20Becomes%20Dangerous.md)
-- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
-- [Power and Time](Power%20and%20Time.md)
+- [[The Structure of Power/Exit Costs, Lock-In, and the Illusion of Choice|Exit Costs, Lock-In, and the Illusion of Choice]]
+- [[Emergence of Mind/The Aesthetics of Freedom|The Aesthetics of Freedom]]
+- [[The Structure of Power/When Normalization Becomes Dangerous|When Normalization Becomes Dangerous]]
+- [[Emergence of Mind/The Locus of Intervention|The Locus of Intervention]]
+- [[The Structure of Power/Power and Time|Power and Time]]
 
 <!-- editorial-related-articles:end -->

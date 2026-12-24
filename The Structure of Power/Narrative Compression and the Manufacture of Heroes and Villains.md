@@ -234,9 +234,9 @@ Related drafts proposed for consolidation.
 
 **The Visibility Trap**
 
-- [The Visibility Trap](The%20Visibility%20Trap.md)
-- [Heroics as Structural Rupture](Heroics%20as%20Structural%20Rupture.md)
-- [Heroics as System Termination](Heroics%20as%20System%20Termination.md)
-- [Heroes, Villains, and the View from Inside a Domain](Heroes%2C%20Villains%2C%20and%20the%20View%20from%20Inside%20a%20Domain.md)
+- [[The Structure of Power/The Visibility Trap|The Visibility Trap]]
+- [[The Structure of Power/Heroics as Structural Rupture|Heroics as Structural Rupture]]
+- [[The Structure of Power/Heroics as System Termination|Heroics as System Termination]]
+- [[The Structure of Power/Heroes, Villains, and the View from Inside a Domain|Heroes, Villains, and the View from Inside a Domain]]
 
 <!-- editorial-related-articles:end -->
