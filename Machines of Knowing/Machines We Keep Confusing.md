@@ -25,3 +25,20 @@ A generative machine fails when it can no longer reliably distinguish well-forme
 What follows is an attempt to walk through these machines one by one, not to adjudicate between them, but to see what each one makes possible, what it cannot do, and how it degrades.
 
 If we are going to talk seriously about knowledge, meaning, or language in a world of complex systems, we need to stop pretending there is only one machine at work.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Machines of Knowing**
+
+- [Feedback, Control, and Cybernetics](Feedback%2C%20Control%2C%20and%20Cybernetics.md)
+- [Knowing Under Constraint](Knowing%20Under%20Constraint.md)
+- [Automata - The Minimum Machinery of Evaluability](../Metastable%20Knowledge/Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
+- [Computation, Termination, and Evaluability](Computation%2C%20Termination%2C%20and%20Evaluability.md)
+- [Protocols and Distributed Agreement](Protocols%20and%20Distributed%20Agreement.md)
+- [General Intelligence as Domain Coordination](../Metastable%20Knowledge/General%20Intelligence%20as%20Domain%20Coordination.md)
+
+<!-- editorial-related-articles:end -->

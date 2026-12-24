@@ -121,3 +121,20 @@ A domain ceases to know when it loses the capacity to meaningfully fail.
 And perhaps this is the deepest lesson secular apophasis offers:
 
 Reality is not encountered most honestly when systems achieve total certainty, but when they preserve the courage to remain corrigible before what exceeds them.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Limits of Correction**
+
+- [Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure](Corrigibility%20and%20the%20Thermostat%20ProblemAI%2C%20Optimization%2C%20and%20the%20Limits%20of%20Closure.md)
+- [Difference as Registered Deviation](Difference%20as%20Registered%20Deviation.md)
+- [Projection Between Domains](Projection%20Between%20Domains.md)
+- [Constraint vs Reality](Constraint%20vs%20Reality.md)
+- [Self-Application and Non-Privilege](Self-Application%20and%20Non-Privilege.md)
+- [Subject as Site of Correction](Subject%20as%20Site%20of%20Correction.md)
+
+<!-- editorial-related-articles:end -->

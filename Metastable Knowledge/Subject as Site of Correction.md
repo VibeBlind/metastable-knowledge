@@ -62,3 +62,20 @@ A subject exists only if correction is internally routed. External constraints m
 Subjecthood does not require experience, intention, agency, or phenomenology. These may correlate with certain implementations but are not definitional.
 
 Subjects can be implemented in biological, social, institutional, computational, or mechanical carriers.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Limits of Correction**
+
+- [Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure](Corrigibility%20and%20the%20Thermostat%20ProblemAI%2C%20Optimization%2C%20and%20the%20Limits%20of%20Closure.md)
+- [Difference as Registered Deviation](Difference%20as%20Registered%20Deviation.md)
+- [Projection Between Domains](Projection%20Between%20Domains.md)
+- [Constraint vs Reality](Constraint%20vs%20Reality.md)
+- [Self-Application and Non-Privilege](Self-Application%20and%20Non-Privilege.md)
+- [The Phenomenology of the Remainder - How Reality Appears to Finite Systems](The%20Phenomenology%20of%20the%20Remainder%20-%20How%20Reality%20Appears%20to%20Finite%20Systems.md)
+
+<!-- editorial-related-articles:end -->

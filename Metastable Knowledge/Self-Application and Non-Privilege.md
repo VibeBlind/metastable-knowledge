@@ -19,3 +19,20 @@ Self-application also clarifies what the framework is not trying to do. It does 
 The series therefore closes where it began: with maintenance rather than possession. Knowledge persists because work continues to be done—terms clarified, distinctions repaired, frames adjusted, failures acknowledged. When that work stops, knowledge does not become false. It becomes inert.
 
 This framework is no exception. If it is to remain usable, it must be corrected, revised, and sometimes abandoned where it no longer fits. That is not a concession. It is the only condition under which it can remain intelligible at all.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Limits of Correction**
+
+- [Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure](Corrigibility%20and%20the%20Thermostat%20ProblemAI%2C%20Optimization%2C%20and%20the%20Limits%20of%20Closure.md)
+- [Difference as Registered Deviation](Difference%20as%20Registered%20Deviation.md)
+- [Projection Between Domains](Projection%20Between%20Domains.md)
+- [Constraint vs Reality](Constraint%20vs%20Reality.md)
+- [Subject as Site of Correction](Subject%20as%20Site%20of%20Correction.md)
+- [The Phenomenology of the Remainder - How Reality Appears to Finite Systems](The%20Phenomenology%20of%20the%20Remainder%20-%20How%20Reality%20Appears%20to%20Finite%20Systems.md)
+
+<!-- editorial-related-articles:end -->
