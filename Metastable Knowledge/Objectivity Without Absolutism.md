@@ -21,3 +21,19 @@ On this account, objectivity is a technical achievement. It is produced by redun
 This also explains how objectivity can increase over time without approaching finality. As domains proliferate and interact, some distinctions prove brittle and drop out. Others survive translation, compression, and recombination. Objectivity grows by surviving many perspectives, not by eliminating them.
 
 Objectivity, understood this way, is durability. A claim is objective not because it speaks from nowhere, but because it continues to work when taken across the domains where it is supposed to apply.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Truth, Knowledge, and Being**
+
+- [Truth as a Limit Concept](Truth%20as%20a%20Limit%20Concept.md)
+- [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
+- [The Diagnostic of Evaluability](The%20Diagnostic%20of%20Evaluability.md)
+- [Knowledge as Configuration, Not Content](Knowledge%20as%20Configuration%2C%20Not%20Content.md)
+- [Secular Apophasis](Secular%20Apophasis.md)
+
+<!-- editorial-related-articles:end -->

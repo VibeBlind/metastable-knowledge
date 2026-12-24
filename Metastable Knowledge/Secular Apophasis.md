@@ -95,3 +95,19 @@ Reality may exist independently of us. Truth may exceed every framework we build
 That vulnerability is not a defect in knowing.
 
 It may be what knowing is.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Truth, Knowledge, and Being**
+
+- [Truth as a Limit Concept](Truth%20as%20a%20Limit%20Concept.md)
+- [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
+- [The Diagnostic of Evaluability](The%20Diagnostic%20of%20Evaluability.md)
+- [Objectivity Without Absolutism](Objectivity%20Without%20Absolutism.md)
+- [Knowledge as Configuration, Not Content](Knowledge%20as%20Configuration%2C%20Not%20Content.md)
+
+<!-- editorial-related-articles:end -->

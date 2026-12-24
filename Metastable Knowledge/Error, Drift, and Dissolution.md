@@ -55,3 +55,20 @@ None of these failure modes imply bad faith, incompetence, or corruption by defa
 Failure is not an exception to identity and reference. It is their shadow. The same machinery that makes stability possible also defines how stability breaks.
 
 The next article will examine correction itself not as a momentary fix, but as ongoing work performed by finite systems under load.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Metastable Knowledge**
+
+- [Knowledge Under Load - Drift, Degradation, and Collapse](Knowledge%20Under%20Load%20-%20Drift%2C%20Degradation%2C%20and%20Collapse.md)
+- [Degradation and Drift](Degradation%20and%20Drift.md)
+- [Dissolution Versus Error - Correction as Work Purpose](Dissolution%20Versus%20Error%20-%20Correction%20as%20Work%20Purpose.md)
+- [Practice as Maintained Stability](Practice%20as%20Maintained%20Stability.md)
+- [Deformation, Adaptation, Mutation, and Transformation](Deformation%2C%20Adaptation%2C%20Mutation%2C%20and%20Transformation.md)
+- [Chess and the Forms of Change](Chess%20and%20the%20Forms%20of%20Change.md)
+
+<!-- editorial-related-articles:end -->

@@ -23,3 +23,20 @@ There are early warning signs that knowledge is failing in this way. They recur 
 Seeing these patterns as structural matters. It prevents moralization. Knowledge failure is not primarily about stupidity, bias, or bad actors. It is about systems operating beyond what their maintenance machinery can support. Diagnosis comes before blame.
 
 Once knowledge is treated as something that can degrade, drift, and dissolve, it stops looking invulnerable but also stops looking mysterious. Its fragility becomes legible. And with that legibility comes the possibility—never guaranteed, but sometimes real—of rebuilding correction where it has been lost.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Metastable Knowledge**
+
+- [Degradation and Drift](Degradation%20and%20Drift.md)
+- [Error, Drift, and Dissolution](Error%2C%20Drift%2C%20and%20Dissolution.md)
+- [Dissolution Versus Error - Correction as Work Purpose](Dissolution%20Versus%20Error%20-%20Correction%20as%20Work%20Purpose.md)
+- [Practice as Maintained Stability](Practice%20as%20Maintained%20Stability.md)
+- [Deformation, Adaptation, Mutation, and Transformation](Deformation%2C%20Adaptation%2C%20Mutation%2C%20and%20Transformation.md)
+- [Chess and the Forms of Change](Chess%20and%20the%20Forms%20of%20Change.md)
+
+<!-- editorial-related-articles:end -->

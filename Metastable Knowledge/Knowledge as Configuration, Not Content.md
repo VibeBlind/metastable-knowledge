@@ -33,3 +33,19 @@ From this perspective, asking “who knows?” is often the wrong question. Know
 The right diagnostic question is therefore structural: what configuration is running here, and how well does it maintain its distinctions under load?
 
 Once that question is in view, knowledge stops looking like a possession and starts looking like what it is: a fragile, maintained achievement of finite systems operating under constraint.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Truth, Knowledge, and Being**
+
+- [Truth as a Limit Concept](Truth%20as%20a%20Limit%20Concept.md)
+- [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
+- [The Diagnostic of Evaluability](The%20Diagnostic%20of%20Evaluability.md)
+- [Objectivity Without Absolutism](Objectivity%20Without%20Absolutism.md)
+- [Secular Apophasis](Secular%20Apophasis.md)
+
+<!-- editorial-related-articles:end -->
