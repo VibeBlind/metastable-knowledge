@@ -61,9 +61,9 @@ Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**
 
-- [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
-- [Embodied Abstractions](../The%20Structure%20of%20Power/Embodied%20Abstractions.md)
-- [Normalization Without Command](../The%20Structure%20of%20Power/Normalization%20Without%20Command.md)
-- [Internalization Without Ideology](../The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
+- [[When Symbols Begin to Strive|When Symbols Begin to Strive]]
+- [[The Structure of Power/Embodied Abstractions|Embodied Abstractions]]
+- [[The Structure of Power/Normalization Without Command|Normalization Without Command]]
+- [[The Structure of Power/Internalization Without Ideology|Internalization Without Ideology]]
 
 <!-- editorial-related-articles:end -->
