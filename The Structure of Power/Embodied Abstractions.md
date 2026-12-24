@@ -60,9 +60,9 @@ Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**
 
-- [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
-- [Compilers as Enforced Projection](../Metastable%20Knowledge/Compilers%20as%20Enforced%20Projection.md)
-- [Normalization Without Command](Normalization%20Without%20Command.md)
-- [Internalization Without Ideology](Internalization%20Without%20Ideology.md)
+- [[When Symbols Begin to Strive|When Symbols Begin to Strive]]
+- [[Metastable Knowledge/Compilers as Enforced Projection|Compilers as Enforced Projection]]
+- [[The Structure of Power/Normalization Without Command|Normalization Without Command]]
+- [[The Structure of Power/Internalization Without Ideology|Internalization Without Ideology]]
 
 <!-- editorial-related-articles:end -->

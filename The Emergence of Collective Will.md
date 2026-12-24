@@ -317,9 +317,9 @@ Related drafts proposed for consolidation.
 
 **The Emergence of Will**
 
-- [Endogenous Reconfiguration Without Will](Metastable%20Knowledge/Endogenous%20Reconfiguration%20Without%20Will.md)
-- [Will Within Structure](Emergence%20of%20Mind/Will%20Within%20Structure.md)
-- [From Voluntarism to Infrastructure](Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
-- [Power and Will](The%20Structure%20of%20Power/Power%20and%20Will.md)
+- [[Metastable Knowledge/Endogenous Reconfiguration Without Will|Endogenous Reconfiguration Without Will]]
+- [[Emergence of Mind/Will Within Structure|Will Within Structure]]
+- [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
+- [[The Structure of Power/Power and Will|Power and Will]]
 
 <!-- editorial-related-articles:end -->

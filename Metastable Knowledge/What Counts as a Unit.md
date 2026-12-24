@@ -38,11 +38,11 @@ Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**
 
-- [System as Running Whole](System%20as%20Running%20Whole.md)
-- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
-- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
-- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
-- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
-- [The Horizon and the Rig - On Transcendence, Process, and Numbers](The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+- [[Metastable Knowledge/System as Running Whole|System as Running Whole]]
+- [[Metastable Knowledge/Metastability as the Normal Mode|Metastability as the Normal Mode]]
+- [[Metastable Knowledge/Fractal Coordination Without Fundamental Atoms|Fractal Coordination Without Fundamental Atoms]]
+- [[Metastable Knowledge/Object as Domain-Relative Evaluability|Object as Domain-Relative Evaluability]]
+- [[Metastable Knowledge/Collective Units and Distributed Subject-Function|Collective Units and Distributed Subject-Function]]
+- [[Metastable Knowledge/The Horizon and the Rig - On Transcendence, Process, and Numbers|The Horizon and the Rig - On Transcendence, Process, and Numbers]]
 
 <!-- editorial-related-articles:end -->

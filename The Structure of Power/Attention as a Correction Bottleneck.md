@@ -58,11 +58,11 @@ Related drafts proposed for consolidation.
 
 **Power Without a Master**
 
-- [What Power Is](What%20Power%20Is.md)
-- [Power Without Agency](Power%20Without%20Agency.md)
-- [Power as Brokerage](Power%20as%20Brokerage.md)
-- [The Power of Networks](The%20Power%20of%20Networks.md)
-- [Soft Power as Constraint Engineering](Soft%20Power%20as%20Constraint%20Engineering.md)
-- [Power and Knowledge](Power%20and%20Knowledge.md)
+- [[The Structure of Power/What Power Is|What Power Is]]
+- [[The Structure of Power/Power Without Agency|Power Without Agency]]
+- [[The Structure of Power/Power as Brokerage|Power as Brokerage]]
+- [[The Structure of Power/The Power of Networks|The Power of Networks]]
+- [[The Structure of Power/Soft Power as Constraint Engineering|Soft Power as Constraint Engineering]]
+- [[The Structure of Power/Power and Knowledge|Power and Knowledge]]
 
 <!-- editorial-related-articles:end -->

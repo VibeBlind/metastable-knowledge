@@ -34,10 +34,10 @@ Related drafts proposed for consolidation.
 
 **Alienation and Confinement**
 
-- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
-- [When Normalization Becomes Dangerous](When%20Normalization%20Becomes%20Dangerous.md)
-- [Out of Touch Untouchables](Out%20of%20Touch%20Untouchables.md)
-- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
-- [Power and Time](Power%20and%20Time.md)
+- [[Emergence of Mind/The Aesthetics of Freedom|The Aesthetics of Freedom]]
+- [[The Structure of Power/When Normalization Becomes Dangerous|When Normalization Becomes Dangerous]]
+- [[The Structure of Power/Out of Touch Untouchables|Out of Touch Untouchables]]
+- [[Emergence of Mind/The Locus of Intervention|The Locus of Intervention]]
+- [[The Structure of Power/Power and Time|Power and Time]]
 
 <!-- editorial-related-articles:end -->
