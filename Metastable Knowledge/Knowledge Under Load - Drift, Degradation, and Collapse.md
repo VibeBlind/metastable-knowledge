@@ -28,6 +28,8 @@ Once knowledge is treated as something that can degrade, drift, and dissolve, it
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.01**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

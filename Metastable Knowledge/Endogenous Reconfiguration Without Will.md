@@ -32,6 +32,8 @@ For now, the point is narrower and structural: maintenance is not static, and ch
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 03.02**
+
 Related drafts proposed for consolidation.
 
 **The Emergence of Will**

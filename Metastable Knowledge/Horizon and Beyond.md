@@ -69,6 +69,8 @@ And where the beyond presses back, a horizon appears.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 08.04**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Representation**

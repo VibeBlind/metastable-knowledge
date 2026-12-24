@@ -60,6 +60,8 @@ The next article will examine correction itself not as a momentary fix, but as o
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.03**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

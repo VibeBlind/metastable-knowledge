@@ -62,6 +62,8 @@ The next step is simple. When you see a disagreement that never resolves, stop a
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 08.02**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Representation**

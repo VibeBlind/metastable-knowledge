@@ -54,6 +54,8 @@ General intelligence, artificial or otherwise, is not the absence of specializat
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.07**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**

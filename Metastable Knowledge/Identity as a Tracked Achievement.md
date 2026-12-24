@@ -131,6 +131,8 @@ The next section will step back upstream and show how finite systems stabilize _
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 02.02**
+
 Related drafts proposed for consolidation.
 
 **Continuity Without Identity**

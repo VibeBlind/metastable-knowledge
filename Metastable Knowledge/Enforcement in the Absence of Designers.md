@@ -22,6 +22,8 @@ This distinction will matter later, when identity, persistence, and failure are 
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 14.02**
+
 Related drafts proposed for consolidation.
 
 **Institutions, Legitimacy, and Social Repair**

@@ -38,6 +38,8 @@ Once that question is in view, knowledge stops looking like a possession and sta
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 04.05**
+
 Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**

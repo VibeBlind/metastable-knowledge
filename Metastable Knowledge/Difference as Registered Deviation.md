@@ -46,6 +46,8 @@ Difference dissolves when registration fails, even if variation continues.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 06.02**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Correction**

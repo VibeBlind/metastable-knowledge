@@ -52,6 +52,8 @@ Once this is in view, the exit condition for the article follows. Error, drift, 
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.04**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

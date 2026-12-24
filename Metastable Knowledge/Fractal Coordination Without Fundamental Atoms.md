@@ -28,6 +28,8 @@ That is not a failure of analysis. It is the normal consequence of operating und
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.04**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**
