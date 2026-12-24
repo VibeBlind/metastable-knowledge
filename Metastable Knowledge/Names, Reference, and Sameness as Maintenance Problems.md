@@ -86,6 +86,8 @@ When that regime fails, reference does not become false. It becomes unintelligib
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 02.03**
+
 Related drafts proposed for consolidation.
 
 **Continuity Without Identity**

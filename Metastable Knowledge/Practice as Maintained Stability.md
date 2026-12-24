@@ -42,6 +42,8 @@ Practices can be distributed across people, instruments, and institutions. A pra
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.05**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

@@ -24,6 +24,8 @@ This framework is no exception. If it is to remain usable, it must be corrected,
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 06.05**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Correction**

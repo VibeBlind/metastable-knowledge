@@ -30,6 +30,8 @@ Objectivity is not undermined by this. It is displaced. It becomes a question of
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 08.05**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Representation**

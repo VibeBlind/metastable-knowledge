@@ -20,6 +20,8 @@ The synthesis, then, is plain. Identity and stability are not facts waiting to b
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.03**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**

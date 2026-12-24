@@ -67,6 +67,8 @@ Subjects can be implemented in biological, social, institutional, computational,
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 06.06**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Correction**

@@ -38,6 +38,8 @@ Theories of computation assume the ground is still. This series is about what ke
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 08.06**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Representation**

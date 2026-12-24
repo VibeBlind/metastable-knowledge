@@ -26,6 +26,8 @@ Objectivity, understood this way, is durability. A claim is objective not becaus
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 04.04**
+
 Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**

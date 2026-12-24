@@ -30,6 +30,8 @@ What remains is a plurality of domains, overlapping imperfectly, correcting one 
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 08.03**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Representation**

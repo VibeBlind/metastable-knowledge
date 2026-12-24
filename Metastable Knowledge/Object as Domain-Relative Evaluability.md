@@ -61,6 +61,8 @@ Objecthood does not depend on experience, intention, or mental representation. I
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.05**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**
