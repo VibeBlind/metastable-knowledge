@@ -81,3 +81,20 @@ Michael Sipser — Introduction to the Theory of Computation
 John E. Hopcroft, Rajeev Motwani, Jeffrey D. Ullman — Introduction to Automata Theory, Languages, and Computation
 
 Hartley Rogers — Theory of Recursive Functions and Effective Computability
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Machines of Knowing**
+
+- [Machines We Keep Confusing](Machines%20We%20Keep%20Confusing.md)
+- [Feedback, Control, and Cybernetics](Feedback%2C%20Control%2C%20and%20Cybernetics.md)
+- [Knowing Under Constraint](Knowing%20Under%20Constraint.md)
+- [Automata - The Minimum Machinery of Evaluability](../Metastable%20Knowledge/Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
+- [Protocols and Distributed Agreement](Protocols%20and%20Distributed%20Agreement.md)
+- [General Intelligence as Domain Coordination](../Metastable%20Knowledge/General%20Intelligence%20as%20Domain%20Coordination.md)
+
+<!-- editorial-related-articles:end -->

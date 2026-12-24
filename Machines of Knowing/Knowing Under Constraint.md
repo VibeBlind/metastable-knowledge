@@ -39,3 +39,20 @@ Once this is acknowledged, familiar oppositions begin to loosen. The question is
 If knowing were truly stable, none of the machinery described in these chapters would be necessary. If knowing were purely subjective, none of it would help. The fact that knowing both persists and breaks in patterned ways suggests a different picture: knowing is a maintained alignment that lasts until ordinary correction is no longer enough.
 
 What follows, then, is not an argument for skepticism or relativism, but a closer look at the conditions under which metastable knowledge is built, preserved, and lost.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Machines of Knowing**
+
+- [Machines We Keep Confusing](Machines%20We%20Keep%20Confusing.md)
+- [Feedback, Control, and Cybernetics](Feedback%2C%20Control%2C%20and%20Cybernetics.md)
+- [Automata - The Minimum Machinery of Evaluability](../Metastable%20Knowledge/Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
+- [Computation, Termination, and Evaluability](Computation%2C%20Termination%2C%20and%20Evaluability.md)
+- [Protocols and Distributed Agreement](Protocols%20and%20Distributed%20Agreement.md)
+- [General Intelligence as Domain Coordination](../Metastable%20Knowledge/General%20Intelligence%20as%20Domain%20Coordination.md)
+
+<!-- editorial-related-articles:end -->

@@ -50,3 +50,20 @@ For that reason, automata do not explain meaning, truth, or knowledge. They expl
 They are the minimum machinery of evaluability.
 
 Everything that follows—mathematics, projection, compilers, selves—sits on top of this fact.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Machines of Knowing**
+
+- [Machines We Keep Confusing](../Machines%20of%20Knowing/Machines%20We%20Keep%20Confusing.md)
+- [Feedback, Control, and Cybernetics](../Machines%20of%20Knowing/Feedback%2C%20Control%2C%20and%20Cybernetics.md)
+- [Knowing Under Constraint](../Machines%20of%20Knowing/Knowing%20Under%20Constraint.md)
+- [Computation, Termination, and Evaluability](../Machines%20of%20Knowing/Computation%2C%20Termination%2C%20and%20Evaluability.md)
+- [Protocols and Distributed Agreement](../Machines%20of%20Knowing/Protocols%20and%20Distributed%20Agreement.md)
+- [General Intelligence as Domain Coordination](General%20Intelligence%20as%20Domain%20Coordination.md)
+
+<!-- editorial-related-articles:end -->

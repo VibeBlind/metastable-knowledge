@@ -75,3 +75,20 @@ von Bertalanffy, Ludwig. _General System Theory_. New York: George Braziller, 19
 Meadows, Donella H. _Thinking in Systems_. White River Junction, VT: Chelsea Green Publishing, 2008.
 
 Åström, Karl J., and Richard M. Murray. _Feedback Systems: An Introduction for Scientists and Engineers_. Princeton, NJ: Princeton University Press, 2008.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Machines of Knowing**
+
+- [Machines We Keep Confusing](Machines%20We%20Keep%20Confusing.md)
+- [Knowing Under Constraint](Knowing%20Under%20Constraint.md)
+- [Automata - The Minimum Machinery of Evaluability](../Metastable%20Knowledge/Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
+- [Computation, Termination, and Evaluability](Computation%2C%20Termination%2C%20and%20Evaluability.md)
+- [Protocols and Distributed Agreement](Protocols%20and%20Distributed%20Agreement.md)
+- [General Intelligence as Domain Coordination](../Metastable%20Knowledge/General%20Intelligence%20as%20Domain%20Coordination.md)
+
+<!-- editorial-related-articles:end -->

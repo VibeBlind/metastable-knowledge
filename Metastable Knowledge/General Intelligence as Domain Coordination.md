@@ -49,3 +49,20 @@ Seen this way, general intelligence is quieter than most accounts suggest. It is
 That should not be surprising. Human intelligence already works this way. Much of what we “know” is inaccessible to introspection, distributed across subsystems we neither supervise directly nor understand in detail. What feels like unified intelligence is largely the successful coordination of processes that remain opaque to us.
 
 General intelligence, artificial or otherwise, is not the absence of specialization. It is the capacity to live with specialization without being trapped by it.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Machines of Knowing**
+
+- [Machines We Keep Confusing](../Machines%20of%20Knowing/Machines%20We%20Keep%20Confusing.md)
+- [Feedback, Control, and Cybernetics](../Machines%20of%20Knowing/Feedback%2C%20Control%2C%20and%20Cybernetics.md)
+- [Knowing Under Constraint](../Machines%20of%20Knowing/Knowing%20Under%20Constraint.md)
+- [Automata - The Minimum Machinery of Evaluability](Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
+- [Computation, Termination, and Evaluability](../Machines%20of%20Knowing/Computation%2C%20Termination%2C%20and%20Evaluability.md)
+- [Protocols and Distributed Agreement](../Machines%20of%20Knowing/Protocols%20and%20Distributed%20Agreement.md)
+
+<!-- editorial-related-articles:end -->
