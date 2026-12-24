@@ -55,6 +55,8 @@ Everything that follows—mathematics, projection, compilers, selves—sits on t
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.04**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**

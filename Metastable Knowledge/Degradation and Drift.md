@@ -40,6 +40,8 @@ Degradation is what you see when a domain is still running but its distinctions 
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.02**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

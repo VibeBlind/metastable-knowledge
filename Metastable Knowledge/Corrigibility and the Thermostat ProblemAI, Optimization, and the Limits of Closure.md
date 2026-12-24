@@ -109,6 +109,8 @@ but that they will become too operationally successful to notice what their abst
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 06.01**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Correction**

@@ -88,6 +88,8 @@ Change is not mysterious. It is what occurs when maintenance becomes work faster
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.06**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

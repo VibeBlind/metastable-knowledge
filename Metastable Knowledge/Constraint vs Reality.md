@@ -30,6 +30,8 @@ Evaluability and intelligibility are always domain-relative. Constraint names ho
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 06.04**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Correction**

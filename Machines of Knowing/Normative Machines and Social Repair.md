@@ -98,6 +98,8 @@ Wittgenstein, Ludwig. _Philosophical Investigations_. Translated by G. E. M. Ans
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 14.01**
+
 Related drafts proposed for consolidation.
 
 **Institutions, Legitimacy, and Social Repair**

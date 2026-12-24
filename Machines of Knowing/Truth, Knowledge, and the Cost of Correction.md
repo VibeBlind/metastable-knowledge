@@ -40,6 +40,8 @@ This does not make knowledge illusory. It makes it conditional in a precise, exa
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 04.02**
+
 Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**

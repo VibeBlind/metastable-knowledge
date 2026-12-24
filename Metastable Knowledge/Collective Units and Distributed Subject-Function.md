@@ -36,6 +36,8 @@ Collective units are not agents. They are not illusions either. They are stabili
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.06**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**

@@ -92,6 +92,8 @@ RFCs as primary sources for protocols (e.g., TCP)
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 07.06**
+
 Related drafts proposed for consolidation.
 
 **Machines of Knowing**

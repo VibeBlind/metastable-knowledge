@@ -57,6 +57,8 @@ They are decendants to this project, not its foundation.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 09.02**
+
 Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**

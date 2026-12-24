@@ -51,6 +51,8 @@ Chess simply makes the structure visible.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 05.07**
+
 Related drafts proposed for consolidation.
 
 **Metastable Knowledge**

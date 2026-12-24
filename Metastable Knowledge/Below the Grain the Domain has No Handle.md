@@ -26,6 +26,8 @@ Focus is not an attitude. It is the visible footprint of selective stabilization
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 08.01**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Representation**
