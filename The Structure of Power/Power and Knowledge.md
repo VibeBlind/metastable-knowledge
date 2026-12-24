@@ -52,3 +52,20 @@ The danger lies in mistaking one for the other. Treating knowledge as inherently
 Power and knowledge are not opposites. They are co-produced under constraint. Where correction is cheap and well-routed, knowledge flows into power. Where it is not, knowledge accumulates without effect.
 
 That is not a slogan. It is a structural condition.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Power Without a Master**
+
+- [What Power Is](What%20Power%20Is.md)
+- [Power Without Agency](Power%20Without%20Agency.md)
+- [Power as Brokerage](Power%20as%20Brokerage.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+- [Soft Power as Constraint Engineering](Soft%20Power%20as%20Constraint%20Engineering.md)
+- [Attention as a Correction Bottleneck](Attention%20as%20a%20Correction%20Bottleneck.md)
+
+<!-- editorial-related-articles:end -->

@@ -49,3 +49,20 @@ Power, then, is not a property of rulers. It is a property of arrangements.
 It exists wherever outcomes are stabilized independently of who wants them.
 
 And that is why understanding power requires looking past agency, not denying it, to the structures that make some futures easier to live in than others.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Power Without a Master**
+
+- [What Power Is](What%20Power%20Is.md)
+- [Power as Brokerage](Power%20as%20Brokerage.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+- [Soft Power as Constraint Engineering](Soft%20Power%20as%20Constraint%20Engineering.md)
+- [Power and Knowledge](Power%20and%20Knowledge.md)
+- [Attention as a Correction Bottleneck](Attention%20as%20a%20Correction%20Bottleneck.md)
+
+<!-- editorial-related-articles:end -->

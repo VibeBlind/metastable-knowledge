@@ -49,3 +49,20 @@ Markram, Henry, et al. “Reconstruction and Simulation of Neocortical Microcirc
 Friston, Karl. “The Free-Energy Principle: A Unified Brain Theory?” _Nature Reviews Neuroscience_ 11, no. 2 (2010): 127–138.
 
 These sources differ in emphasis and interpretation, but they converge on the same structural claim: change follows activity, and activity is routed under constraint. Attention is how that routing is accomplished.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Power Without a Master**
+
+- [What Power Is](What%20Power%20Is.md)
+- [Power Without Agency](Power%20Without%20Agency.md)
+- [Power as Brokerage](Power%20as%20Brokerage.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+- [Soft Power as Constraint Engineering](Soft%20Power%20as%20Constraint%20Engineering.md)
+- [Power and Knowledge](Power%20and%20Knowledge.md)
+
+<!-- editorial-related-articles:end -->

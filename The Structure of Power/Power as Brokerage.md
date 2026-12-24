@@ -27,3 +27,20 @@ This position also generates moral ambiguity. Brokers can function as fixers, pr
 The cleanest statement is this: individual power is brokerage power. It is the capacity to redirect outcomes by occupying a position where multiple correction pathways intersect.
 
 In that sense, brokers do not merely “carry” abstractions. They keep abstractions executable across domains. They embody the abstraction not as content but as process. The abstraction remains metastable because it is continually re-enacted through brokerage rather than fully formalized as a rule.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Power Without a Master**
+
+- [What Power Is](What%20Power%20Is.md)
+- [Power Without Agency](Power%20Without%20Agency.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+- [Soft Power as Constraint Engineering](Soft%20Power%20as%20Constraint%20Engineering.md)
+- [Power and Knowledge](Power%20and%20Knowledge.md)
+- [Attention as a Correction Bottleneck](Attention%20as%20a%20Correction%20Bottleneck.md)
+
+<!-- editorial-related-articles:end -->

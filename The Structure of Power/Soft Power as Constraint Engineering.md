@@ -43,3 +43,20 @@ Soft power, in this sense, is not soft because it is weak. It is soft because it
 Once this distinction is clear, the moral vocabulary that often surrounds power can be set aside temporarily. Persuasion, coercion, and normalization are not good or bad by definition. They are different ways of engaging the same structural problem: how to make certain patterns endure under finite correction capacity.
 
 The next step is to examine what happens when these mechanisms operate over time, and why some of them accumulate while others exhaust themselves.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Power Without a Master**
+
+- [What Power Is](What%20Power%20Is.md)
+- [Power Without Agency](Power%20Without%20Agency.md)
+- [Power as Brokerage](Power%20as%20Brokerage.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+- [Power and Knowledge](Power%20and%20Knowledge.md)
+- [Attention as a Correction Bottleneck](Attention%20as%20a%20Correction%20Bottleneck.md)
+
+<!-- editorial-related-articles:end -->
