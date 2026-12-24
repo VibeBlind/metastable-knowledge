@@ -25,3 +25,33 @@ The common misunderstanding arises from confusing mechanism with mythology. Some
 This position does not deny mind-independent constraints. Attention cannot manufacture opportunities that do not exist, nor can expectation eliminate physical or structural limits. What it can do is reorganize how constraints are perceived, which signals are treated as relevant, and which actions are taken repeatedly enough to change future conditions. The effects accumulate through interaction with the environment, not through control over it.
 
 Seen this way, what is often called manifestation is a folk description of a real class of cognitive interventions. Its validity depends on the structure of attention, learning, and reinforcement, not on metaphysical influence. The significance of this reframing is normative rather than mystical. It shifts the discussion from belief and intention to authorship and control. The central issue is not whether cognition can be shaped. It always is. The issue is whether the shaping remains external, or whether the system can participate in editing its own norms.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Conditions of Freedom (provisional)**
+
+- [The Aesthetics of Freedom](The%20Aesthetics%20of%20Freedom.md)
+- [The Locus of Intervention](The%20Locus%20of%20Intervention.md)
+- [Internalization Without Ideology](../The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
+- [From Voluntarism to Infrastructure](From%20Voluntarism%20to%20Infrastructure.md)
+- [Family Resemblance, Eigenstructure, and Structured Membership](../Metastable%20Knowledge/Family%20Resemblance%2C%20Eigenstructure%2C%20and%20Structured%20Membership.md)
+- [Constraint and the Emergence of Space and Time](../Metastable%20Knowledge/Constraint%20and%20the%20Emergence%20of%20Space%20and%20Time.md)
+- [The Chomsky Hierarchy Revisited](../Machines%20of%20Knowing/The%20Chomsky%20Hierarchy%20Revisited.md)
+- [Neuroplasticity as Constraint Reallocation](../The%20Structure%20of%20Power/Neuroplasticity%20as%20Constraint%20Reallocation.md)
+- [Activity-Gated Plasticity and the Emergence of Self](Activity-Gated%20Plasticity%20and%20the%20Emergence%20of%20Self.md)
+- [Beyond Physics](../Metastable%20Knowledge/Beyond%20Physics.md)
+- [Why Physics Is “the Same Everywhere”](../Metastable%20Knowledge/Why%20Physics%20Is%20%E2%80%9Cthe%20Same%20Everywhere%E2%80%9D.md)
+- [Sameness, Otherness, and the Possibility of Addition](../Metastable%20Knowledge/Sameness%2C%20Otherness%2C%20and%20the%20Possibility%20of%20Addition.md)
+- [Scope, Frame Discipline, and Dormant Mathematics](../Metastable%20Knowledge/Scope%2C%20Frame%20Discipline%2C%20and%20Dormant%20Mathematics.md)
+- [What Chomsky Was and Was Not Doing](../Machines%20of%20Knowing/What%20Chomsky%20Was%20and%20Was%20Not%20Doing.md)
+- [Neighbors, Not Ancestors](../The%20Structure%20of%20Power/Neighbors%2C%20Not%20Ancestors.md)
+- [Bats, Zombies, and Haunted Rooms](../Machines%20of%20Knowing/Bats%2C%20Zombies%2C%20and%20Haunted%20Rooms.md)
+- [No Timeless Self - Presence Requires Change](No%20Timeless%20Self%20-%20Presence%20Requires%20Change.md)
+- [Chess Without Gravity](../Metastable%20Knowledge/Chess%20Without%20Gravity.md)
+- [The Power of Networks](../The%20Structure%20of%20Power/The%20Power%20of%20Networks.md)
+
+<!-- editorial-related-articles:end -->
