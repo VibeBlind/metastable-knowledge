@@ -36,10 +36,10 @@ Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**
 
-- [The Appropriation of Justice](The%20Appropriation%20of%20Justice.md)
-- [Moral Closure and the Reification of Justice](Moral%20Closure%20and%20the%20Reification%20of%20Justice.md)
-- [Malice, Virtue, and the Problem of Villains](../The%20Structure%20of%20Power/Malice%2C%20Virtue%2C%20and%20the%20Problem%20of%20Villains.md)
-- [Power Without Heros or Villains](../The%20Structure%20of%20Power/Power%20Without%20Heros%20or%20Villains.md)
-- [Mob Power](../The%20Structure%20of%20Power/Mob%20Power.md)
+- [[Limits of Moral Authority/The Appropriation of Justice|The Appropriation of Justice]]
+- [[Limits of Moral Authority/Moral Closure and the Reification of Justice|Moral Closure and the Reification of Justice]]
+- [[The Structure of Power/Malice, Virtue, and the Problem of Villains|Malice, Virtue, and the Problem of Villains]]
+- [[The Structure of Power/Power Without Heros or Villains|Power Without Heros or Villains]]
+- [[The Structure of Power/Mob Power|Mob Power]]
 
 <!-- editorial-related-articles:end -->
