@@ -81,3 +81,16 @@ Mental pointing is not enough to anchor meaning.
 Reference stability is a maintained achievement of a practice. Even the strongest forms of rigid designation presuppose a regime that keeps the referent trackable.
 
 When that regime fails, reference does not become false. It becomes unintelligible.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Continuity Without Identity**
+
+- [Continuity Without Identity](../Continuity%20Without%20Identity.md)
+- [Identity as a Tracked Achievement](Identity%20as%20a%20Tracked%20Achievement.md)
+
+<!-- editorial-related-articles:end -->

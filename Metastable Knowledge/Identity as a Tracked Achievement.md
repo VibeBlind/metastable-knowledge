@@ -126,3 +126,16 @@ When it fails, identity dissolves or reassigns.
 Nothing metaphysical has been violated. A maintenance achievement has ended.
 
 The next section will step back upstream and show how finite systems stabilize _membership_ and _centrality_ at all—without essences—before identity ever enters the picture.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Continuity Without Identity**
+
+- [Continuity Without Identity](../Continuity%20Without%20Identity.md)
+- [Names, Reference, and Sameness as Maintenance Problems](Names%2C%20Reference%2C%20and%20Sameness%20as%20Maintenance%20Problems.md)
+
+<!-- editorial-related-articles:end -->

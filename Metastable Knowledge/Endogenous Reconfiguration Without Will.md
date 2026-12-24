@@ -27,3 +27,18 @@ Correction can turn inward. Re-anchoring protocols can themselves become objects
 Nothing here implies that such revisions are normatively significant for the system. At this level, they are simply changes that restore operability. The domain does not yet take responsibility for the revision, endorse it, or treat it as expressive of anything. Those notions require additional machinery that has not been introduced.
 
 For now, the point is narrower and structural: maintenance is not static, and change is not exhausted by drift. Between rigid persistence and collapse lies a space of endogenous reconfiguration that is fully unminded. That space is a precondition for more complex forms of self-relation, but it does not itself depend on them.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Emergence of Will**
+
+- [The Emergence of Collective Will](../The%20Emergence%20of%20Collective%20Will.md)
+- [Will Within Structure](../Emergence%20of%20Mind/Will%20Within%20Structure.md)
+- [From Voluntarism to Infrastructure](../Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
+- [Power and Will](../The%20Structure%20of%20Power/Power%20and%20Will.md)
+
+<!-- editorial-related-articles:end -->

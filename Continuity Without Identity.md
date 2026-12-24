@@ -237,3 +237,16 @@ The self is neither an immutable object nor necessarily an uninterrupted activit
 What remains after an interruption may be less than an individual and more than a resemblance. It may be an inheritance from which another becoming proceeds.
 
 Perhaps the question is not whether the same self exists at every moment, but what of its becoming persists, through which relations it persists, and what can become of it thereafter.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Continuity Without Identity**
+
+- [Identity as a Tracked Achievement](Metastable%20Knowledge/Identity%20as%20a%20Tracked%20Achievement.md)
+- [Names, Reference, and Sameness as Maintenance Problems](Metastable%20Knowledge/Names%2C%20Reference%2C%20and%20Sameness%20as%20Maintenance%20Problems.md)
+
+<!-- editorial-related-articles:end -->

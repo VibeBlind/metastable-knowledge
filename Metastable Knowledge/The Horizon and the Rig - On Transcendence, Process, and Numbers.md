@@ -39,3 +39,20 @@ Secular apophasis does not resolve this tension; it forces us to inhabit it.
 Reality may exist independently of us, and truths like numbers may haunt a horizon we can never fully map. But finite systems do not encounter reality nakedly. They encounter it through maintained distinctions, correction pathways, and structures vulnerable to failure.
 
 We can imagine transcendence more easily than we can achieve it. But that vulnerability is not a defect in knowing. It may be what knowing is.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Being, Process, and Organization**
+
+- [What Counts as a Unit](What%20Counts%20as%20a%20Unit.md)
+- [System as Running Whole](System%20as%20Running%20Whole.md)
+- [Metastability as the Normal Mode](Metastability%20as%20the%20Normal%20Mode.md)
+- [Fractal Coordination Without Fundamental Atoms](Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
+- [Object as Domain-Relative Evaluability](Object%20as%20Domain-Relative%20Evaluability.md)
+- [Collective Units and Distributed Subject-Function](Collective%20Units%20and%20Distributed%20Subject-Function.md)
+
+<!-- editorial-related-articles:end -->

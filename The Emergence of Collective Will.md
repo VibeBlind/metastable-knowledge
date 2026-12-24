@@ -308,3 +308,18 @@ Wijk, Hjalmar, Ajeya Cotra, and Ryan Greenblatt. *Brief independent investigatio
 [Independent investigation report](https://evals.alignment.org/hugging-face-incident-report-aug-2026.pdf)
 
 [OpenAI incident overview](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Emergence of Will**
+
+- [Endogenous Reconfiguration Without Will](Metastable%20Knowledge/Endogenous%20Reconfiguration%20Without%20Will.md)
+- [Will Within Structure](Emergence%20of%20Mind/Will%20Within%20Structure.md)
+- [From Voluntarism to Infrastructure](Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
+- [Power and Will](The%20Structure%20of%20Power/Power%20and%20Will.md)
+
+<!-- editorial-related-articles:end -->
