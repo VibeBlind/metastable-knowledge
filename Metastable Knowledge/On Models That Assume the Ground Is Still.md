@@ -33,3 +33,19 @@ That’s also why later chapters can talk about automata, compilers, and formal 
 I’m not trying to dethrone classical theory. I’m trying to put it back on its actual pedestal.
 
 Theories of computation assume the ground is still. This series is about what keeps the ground still enough to reason inside it, and what kinds of failure show up when that stillness is a maintained achievement rather than a given.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Limits of Representation**
+
+- [Below the Grain the Domain has No Handle](Below%20the%20Grain%20the%20Domain%20has%20No%20Handle.md)
+- [Limits, Frame, and Domain](Limits%2C%20Frame%2C%20and%20Domain.md)
+- [No Final Domain](No%20Final%20Domain.md)
+- [Horizon and Beyond](Horizon%20and%20Beyond.md)
+- [Operational Domains, Finitude, and Focus](Operational%20Domains%2C%20Finitude%2C%20and%20Focus.md)
+
+<!-- editorial-related-articles:end -->

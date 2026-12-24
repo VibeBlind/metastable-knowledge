@@ -21,3 +21,19 @@ Once this is clear, a common misunderstanding falls away. What a domain fails to
 This matters because disagreement, drift, and projection failures often arise at boundaries where different domains stabilize different distinctions at different discriminative grains. What looks like blindness from one side can look like pointless over-discrimination from the other. Neither side is simply missing reality. They are operating under different correction budgets.
 
 Focus is not an attitude. It is the visible footprint of selective stabilization under constraint. A domain registers what it can afford to correct. Everything else is left untracked, not because it is unreal, but because tracking it would collapse the machinery that makes evaluation possible.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Limits of Representation**
+
+- [Limits, Frame, and Domain](Limits%2C%20Frame%2C%20and%20Domain.md)
+- [No Final Domain](No%20Final%20Domain.md)
+- [Horizon and Beyond](Horizon%20and%20Beyond.md)
+- [Operational Domains, Finitude, and Focus](Operational%20Domains%2C%20Finitude%2C%20and%20Focus.md)
+- [On Models That Assume the Ground Is Still](On%20Models%20That%20Assume%20the%20Ground%20Is%20Still.md)
+
+<!-- editorial-related-articles:end -->
