@@ -52,11 +52,11 @@ Related drafts proposed for consolidation.
 
 **Power Without a Master**
 
-- [What Power Is](What%20Power%20Is.md)
-- [Power Without Agency](Power%20Without%20Agency.md)
-- [Power as Brokerage](Power%20as%20Brokerage.md)
-- [The Power of Networks](The%20Power%20of%20Networks.md)
-- [Power and Knowledge](Power%20and%20Knowledge.md)
-- [Attention as a Correction Bottleneck](Attention%20as%20a%20Correction%20Bottleneck.md)
+- [[The Structure of Power/What Power Is|What Power Is]]
+- [[The Structure of Power/Power Without Agency|Power Without Agency]]
+- [[The Structure of Power/Power as Brokerage|Power as Brokerage]]
+- [[The Structure of Power/The Power of Networks|The Power of Networks]]
+- [[The Structure of Power/Power and Knowledge|Power and Knowledge]]
+- [[The Structure of Power/Attention as a Correction Bottleneck|Attention as a Correction Bottleneck]]
 
 <!-- editorial-related-articles:end -->

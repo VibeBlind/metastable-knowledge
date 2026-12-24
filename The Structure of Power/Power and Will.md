@@ -55,9 +55,9 @@ Related drafts proposed for consolidation.
 
 **The Emergence of Will**
 
-- [The Emergence of Collective Will](../The%20Emergence%20of%20Collective%20Will.md)
-- [Endogenous Reconfiguration Without Will](../Metastable%20Knowledge/Endogenous%20Reconfiguration%20Without%20Will.md)
-- [Will Within Structure](../Emergence%20of%20Mind/Will%20Within%20Structure.md)
-- [From Voluntarism to Infrastructure](../Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
+- [[The Emergence of Collective Will|The Emergence of Collective Will]]
+- [[Metastable Knowledge/Endogenous Reconfiguration Without Will|Endogenous Reconfiguration Without Will]]
+- [[Emergence of Mind/Will Within Structure|Will Within Structure]]
+- [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
 
 <!-- editorial-related-articles:end -->
