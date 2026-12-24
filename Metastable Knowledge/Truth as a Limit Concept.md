@@ -31,3 +31,19 @@ Truth-talk remains useful precisely because of this. It provides orientation wit
 Used this way, truth disciplines overconfidence without dissolving commitment. It allows practices to say “this is settled enough to rely on” while remaining open to the possibility that new constraints, new projections, or new interfaces will force revision.
 
 Truth, then, is not something a domain has. It is something a domain can only approach, by continuing to do the work that makes knowledge possible at all.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Truth, Knowledge, and Being**
+
+- [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
+- [The Diagnostic of Evaluability](The%20Diagnostic%20of%20Evaluability.md)
+- [Objectivity Without Absolutism](Objectivity%20Without%20Absolutism.md)
+- [Knowledge as Configuration, Not Content](Knowledge%20as%20Configuration%2C%20Not%20Content.md)
+- [Secular Apophasis](Secular%20Apophasis.md)
+
+<!-- editorial-related-articles:end -->

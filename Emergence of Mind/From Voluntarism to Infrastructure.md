@@ -75,3 +75,40 @@ But striving is not self-sustaining.
 Like all living processes, it requires an ecology.
 
 The task of philosophy is not merely to understand the individual will, but to understand the conditions under which the will can flourish.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Emergence of Will**
+
+- [The Emergence of Collective Will](../The%20Emergence%20of%20Collective%20Will.md)
+- [Endogenous Reconfiguration Without Will](../Metastable%20Knowledge/Endogenous%20Reconfiguration%20Without%20Will.md)
+- [Will Within Structure](Will%20Within%20Structure.md)
+- [Power and Will](../The%20Structure%20of%20Power/Power%20and%20Will.md)
+
+**The Conditions of Freedom (provisional)**
+
+- [The Aesthetics of Freedom](The%20Aesthetics%20of%20Freedom.md)
+- [The Locus of Intervention](The%20Locus%20of%20Intervention.md)
+- [Internalization Without Ideology](../The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
+- [Family Resemblance, Eigenstructure, and Structured Membership](../Metastable%20Knowledge/Family%20Resemblance%2C%20Eigenstructure%2C%20and%20Structured%20Membership.md)
+- [Constraint and the Emergence of Space and Time](../Metastable%20Knowledge/Constraint%20and%20the%20Emergence%20of%20Space%20and%20Time.md)
+- [The Chomsky Hierarchy Revisited](../Machines%20of%20Knowing/The%20Chomsky%20Hierarchy%20Revisited.md)
+- [Conditioning, Attention, and the Internalization of Norms](Conditioning%2C%20Attention%2C%20and%20the%20Internalization%20of%20Norms.md)
+- [Neuroplasticity as Constraint Reallocation](../The%20Structure%20of%20Power/Neuroplasticity%20as%20Constraint%20Reallocation.md)
+- [Activity-Gated Plasticity and the Emergence of Self](Activity-Gated%20Plasticity%20and%20the%20Emergence%20of%20Self.md)
+- [Beyond Physics](../Metastable%20Knowledge/Beyond%20Physics.md)
+- [Why Physics Is “the Same Everywhere”](../Metastable%20Knowledge/Why%20Physics%20Is%20%E2%80%9Cthe%20Same%20Everywhere%E2%80%9D.md)
+- [Sameness, Otherness, and the Possibility of Addition](../Metastable%20Knowledge/Sameness%2C%20Otherness%2C%20and%20the%20Possibility%20of%20Addition.md)
+- [Scope, Frame Discipline, and Dormant Mathematics](../Metastable%20Knowledge/Scope%2C%20Frame%20Discipline%2C%20and%20Dormant%20Mathematics.md)
+- [What Chomsky Was and Was Not Doing](../Machines%20of%20Knowing/What%20Chomsky%20Was%20and%20Was%20Not%20Doing.md)
+- [Neighbors, Not Ancestors](../The%20Structure%20of%20Power/Neighbors%2C%20Not%20Ancestors.md)
+- [Bats, Zombies, and Haunted Rooms](../Machines%20of%20Knowing/Bats%2C%20Zombies%2C%20and%20Haunted%20Rooms.md)
+- [No Timeless Self - Presence Requires Change](No%20Timeless%20Self%20-%20Presence%20Requires%20Change.md)
+- [Chess Without Gravity](../Metastable%20Knowledge/Chess%20Without%20Gravity.md)
+- [The Power of Networks](../The%20Structure%20of%20Power/The%20Power%20of%20Networks.md)
+
+<!-- editorial-related-articles:end -->

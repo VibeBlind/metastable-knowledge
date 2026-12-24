@@ -25,3 +25,19 @@ This is a structural test. It applies to scientific disputes, institutional brea
 A further limit follows. No domain can responsibly assert more structure than it can stabilize and correct. Claims that outrun correction capacity are not bold. They are illegible.
 
 Once evaluability exists, new roles become possible. Something can function as a target of correction. Something can function as the site where correction is detected and routed. Something can function as the unit to which the correction applies. Units, objects, and subjects are not primitive. They emerge only once a domain crosses the threshold defined here.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Truth, Knowledge, and Being**
+
+- [Truth as a Limit Concept](Truth%20as%20a%20Limit%20Concept.md)
+- [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
+- [Objectivity Without Absolutism](Objectivity%20Without%20Absolutism.md)
+- [Knowledge as Configuration, Not Content](Knowledge%20as%20Configuration%2C%20Not%20Content.md)
+- [Secular Apophasis](Secular%20Apophasis.md)
+
+<!-- editorial-related-articles:end -->

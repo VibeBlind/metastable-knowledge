@@ -79,3 +79,18 @@ Will is real.
 Constraint is real.
 
 Agency emerges through their relationship.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Emergence of Will**
+
+- [The Emergence of Collective Will](../The%20Emergence%20of%20Collective%20Will.md)
+- [Endogenous Reconfiguration Without Will](../Metastable%20Knowledge/Endogenous%20Reconfiguration%20Without%20Will.md)
+- [From Voluntarism to Infrastructure](From%20Voluntarism%20to%20Infrastructure.md)
+- [Power and Will](../The%20Structure%20of%20Power/Power%20and%20Will.md)
+
+<!-- editorial-related-articles:end -->
