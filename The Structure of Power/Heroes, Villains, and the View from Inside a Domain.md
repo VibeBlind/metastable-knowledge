@@ -51,9 +51,9 @@ Related drafts proposed for consolidation.
 
 **The Visibility Trap**
 
-- [The Visibility Trap](The%20Visibility%20Trap.md)
-- [Narrative Compression and the Manufacture of Heroes and Villains](Narrative%20Compression%20and%20the%20Manufacture%20of%20Heroes%20and%20Villains.md)
-- [Heroics as Structural Rupture](Heroics%20as%20Structural%20Rupture.md)
-- [Heroics as System Termination](Heroics%20as%20System%20Termination.md)
+- [[The Structure of Power/The Visibility Trap|The Visibility Trap]]
+- [[The Structure of Power/Narrative Compression and the Manufacture of Heroes and Villains|Narrative Compression and the Manufacture of Heroes and Villains]]
+- [[The Structure of Power/Heroics as Structural Rupture|Heroics as Structural Rupture]]
+- [[The Structure of Power/Heroics as System Termination|Heroics as System Termination]]
 
 <!-- editorial-related-articles:end -->
