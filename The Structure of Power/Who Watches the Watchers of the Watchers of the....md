@@ -60,3 +60,18 @@ The system has learned to protect its narrative faster than it can update its st
 The question is not who watches the watchers. The question is what makes watching them unavoidable. Where reality can impose cost directly, oversight remains real. Where perception can be managed without consequence, oversight becomes theater.
 
 Every system answers this question eventually. Not in policy. In constraint.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Institutions, Legitimacy, and Social Repair**
+
+- [Normative Machines and Social Repair](../Machines%20of%20Knowing/Normative%20Machines%20and%20Social%20Repair.md)
+- [Enforcement in the Absence of Designers](../Metastable%20Knowledge/Enforcement%20in%20the%20Absence%20of%20Designers.md)
+- [The Birth of Social Media Orthodoxy](The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
+- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+
+<!-- editorial-related-articles:end -->

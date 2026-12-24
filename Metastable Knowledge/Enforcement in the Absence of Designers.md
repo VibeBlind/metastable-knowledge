@@ -17,3 +17,18 @@ Both kinds of constraint operate without designers. Both can be present in the s
 The point is structural. Enforcement is not something added to constraints by intention. It is what constraints do when they are wired into correction loops. Where deviation reliably produces restoration, exclusion, or breakdown, a constraint is in force. Where it does not, the constraint has degraded or dissolved.
 
 This distinction will matter later, when identity, persistence, and failure are introduced. For now, it closes a common misunderstanding. Constraint does not imply a constrainer. Enforcement does not imply an enforcer. Stability emerges wherever correction is reliably routed, whether the system is molecular, mechanical, institutional, or biological.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Institutions, Legitimacy, and Social Repair**
+
+- [Normative Machines and Social Repair](../Machines%20of%20Knowing/Normative%20Machines%20and%20Social%20Repair.md)
+- [The Birth of Social Media Orthodoxy](../The%20Structure%20of%20Power/The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
+- [Who Watches the Watchers of the Watchers of the...](../The%20Structure%20of%20Power/Who%20Watches%20the%20Watchers%20of%20the%20Watchers%20of%20the....md)
+- [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+
+<!-- editorial-related-articles:end -->
