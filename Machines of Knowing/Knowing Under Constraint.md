@@ -48,11 +48,11 @@ Related drafts proposed for consolidation.
 
 **Machines of Knowing**
 
-- [Machines We Keep Confusing](Machines%20We%20Keep%20Confusing.md)
-- [Feedback, Control, and Cybernetics](Feedback%2C%20Control%2C%20and%20Cybernetics.md)
-- [Automata - The Minimum Machinery of Evaluability](../Metastable%20Knowledge/Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
-- [Computation, Termination, and Evaluability](Computation%2C%20Termination%2C%20and%20Evaluability.md)
-- [Protocols and Distributed Agreement](Protocols%20and%20Distributed%20Agreement.md)
-- [General Intelligence as Domain Coordination](../Metastable%20Knowledge/General%20Intelligence%20as%20Domain%20Coordination.md)
+- [[Machines of Knowing/Machines We Keep Confusing|Machines We Keep Confusing]]
+- [[Machines of Knowing/Feedback, Control, and Cybernetics|Feedback, Control, and Cybernetics]]
+- [[Metastable Knowledge/Automata - The Minimum Machinery of Evaluability|Automata - The Minimum Machinery of Evaluability]]
+- [[Machines of Knowing/Computation, Termination, and Evaluability|Computation, Termination, and Evaluability]]
+- [[Machines of Knowing/Protocols and Distributed Agreement|Protocols and Distributed Agreement]]
+- [[Metastable Knowledge/General Intelligence as Domain Coordination|General Intelligence as Domain Coordination]]
 
 <!-- editorial-related-articles:end -->
