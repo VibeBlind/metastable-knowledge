@@ -52,3 +52,19 @@ Force decides moments.
 Power decides trajectories.
 
 And the difference between them is time.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Alienation and Confinement**
+
+- [Exit Costs, Lock-In, and the Illusion of Choice](Exit%20Costs%2C%20Lock-In%2C%20and%20the%20Illusion%20of%20Choice.md)
+- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
+- [When Normalization Becomes Dangerous](When%20Normalization%20Becomes%20Dangerous.md)
+- [Out of Touch Untouchables](Out%20of%20Touch%20Untouchables.md)
+- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
+
+<!-- editorial-related-articles:end -->

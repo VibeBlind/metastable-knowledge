@@ -19,3 +19,19 @@ Merit narratives provide another pathway to insulation: abstraction. Complex hum
 Punishment offers a final illustration of how insulation hides inside procedure. Punishment appears objective because it is procedural. But structurally, punishment and reward are symmetric mechanisms. Both allocate consequences to shape trajectories. Both are behavioral gravity; one repels, one attracts. The asymmetry lies in cultural treatment. Punishment is framed as necessary and neutral. Reward is treated as ideological and contested. This is not a principle; it is normalization. Every system engineer's behavior is shaped by consequences. The question is not whether values are encoded, but which values are encoded and whether the encoding admits itself. An order always reflects a value structure. The procedure makes that structure feel impersonal.
 
 Across these cases, insulation, law, merit narratives, and disciplinary systems, the deeper pattern is consistent. Outcomes are stabilized by controlling where consequence flows. Power does not maintain itself primarily through coercion. It maintains itself by deciding which deviations matter. When consequences flow upward quickly, systems remain adaptive because error is expensive internally and therefore worth correcting. When consequence flows downward or outward, systems become insulated, because error is cheap internally and therefore easy to ignore. The danger is not domination. The danger is drift. A system becomes dangerous when it can shape the environment faster than reality can correct it. At that point it is no longer responding to the world. It is managing its exposure to it.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Alienation and Confinement**
+
+- [Exit Costs, Lock-In, and the Illusion of Choice](Exit%20Costs%2C%20Lock-In%2C%20and%20the%20Illusion%20of%20Choice.md)
+- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
+- [When Normalization Becomes Dangerous](When%20Normalization%20Becomes%20Dangerous.md)
+- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
+- [Power and Time](Power%20and%20Time.md)
+
+<!-- editorial-related-articles:end -->

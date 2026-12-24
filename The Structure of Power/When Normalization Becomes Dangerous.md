@@ -45,3 +45,19 @@ When those asymmetries disappear, the system becomes brittle in a new way. It ma
 That is the danger addressed here. Not domination. Not indoctrination. Not bad intentions.
 
 Just a system that learned how to stabilize alignment faster than the people inside it could decide whether they wanted to be aligned at all.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Alienation and Confinement**
+
+- [Exit Costs, Lock-In, and the Illusion of Choice](Exit%20Costs%2C%20Lock-In%2C%20and%20the%20Illusion%20of%20Choice.md)
+- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
+- [Out of Touch Untouchables](Out%20of%20Touch%20Untouchables.md)
+- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
+- [Power and Time](Power%20and%20Time.md)
+
+<!-- editorial-related-articles:end -->

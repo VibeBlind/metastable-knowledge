@@ -25,3 +25,19 @@ The result is a form of inevitability that does not negate freedom but reframes 
 This is why systems that rely on exit cost often appear benign. They do not threaten. They do not persuade aggressively. They do not need to. Their power lies in having become the background against which effort is measured. Resistance is possible. Independence is imaginable. What is scarce is a stable alternative that does not exact a higher price.
 
 Understanding this mechanism does not settle whether such systems are justified. It does something prior. It explains how voluntary participation can coexist with structural capture, and how alignment can deepen without ever being commanded.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Alienation and Confinement**
+
+- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
+- [When Normalization Becomes Dangerous](When%20Normalization%20Becomes%20Dangerous.md)
+- [Out of Touch Untouchables](Out%20of%20Touch%20Untouchables.md)
+- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
+- [Power and Time](Power%20and%20Time.md)
+
+<!-- editorial-related-articles:end -->
