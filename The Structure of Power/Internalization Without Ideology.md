@@ -37,3 +37,40 @@ Internalization, then, is not a mystery of consciousness. It is a feature of sys
 And that is why changing norms is so difficult. You cannot simply persuade a system out of what it has learned to repair from within. You have to alter what deviation routes to, what it costs, and what stability now requires.
 
 Until that changes, belief is commentary. Correction is control.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**When Symbols Begin to Strive**
+
+- [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
+- [Compilers as Enforced Projection](../Metastable%20Knowledge/Compilers%20as%20Enforced%20Projection.md)
+- [Embodied Abstractions](Embodied%20Abstractions.md)
+- [Normalization Without Command](Normalization%20Without%20Command.md)
+
+**The Conditions of Freedom (provisional)**
+
+- [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
+- [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
+- [From Voluntarism to Infrastructure](../Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
+- [Family Resemblance, Eigenstructure, and Structured Membership](../Metastable%20Knowledge/Family%20Resemblance%2C%20Eigenstructure%2C%20and%20Structured%20Membership.md)
+- [Constraint and the Emergence of Space and Time](../Metastable%20Knowledge/Constraint%20and%20the%20Emergence%20of%20Space%20and%20Time.md)
+- [The Chomsky Hierarchy Revisited](../Machines%20of%20Knowing/The%20Chomsky%20Hierarchy%20Revisited.md)
+- [Conditioning, Attention, and the Internalization of Norms](../Emergence%20of%20Mind/Conditioning%2C%20Attention%2C%20and%20the%20Internalization%20of%20Norms.md)
+- [Neuroplasticity as Constraint Reallocation](Neuroplasticity%20as%20Constraint%20Reallocation.md)
+- [Activity-Gated Plasticity and the Emergence of Self](../Emergence%20of%20Mind/Activity-Gated%20Plasticity%20and%20the%20Emergence%20of%20Self.md)
+- [Beyond Physics](../Metastable%20Knowledge/Beyond%20Physics.md)
+- [Why Physics Is “the Same Everywhere”](../Metastable%20Knowledge/Why%20Physics%20Is%20%E2%80%9Cthe%20Same%20Everywhere%E2%80%9D.md)
+- [Sameness, Otherness, and the Possibility of Addition](../Metastable%20Knowledge/Sameness%2C%20Otherness%2C%20and%20the%20Possibility%20of%20Addition.md)
+- [Scope, Frame Discipline, and Dormant Mathematics](../Metastable%20Knowledge/Scope%2C%20Frame%20Discipline%2C%20and%20Dormant%20Mathematics.md)
+- [What Chomsky Was and Was Not Doing](../Machines%20of%20Knowing/What%20Chomsky%20Was%20and%20Was%20Not%20Doing.md)
+- [Neighbors, Not Ancestors](Neighbors%2C%20Not%20Ancestors.md)
+- [Bats, Zombies, and Haunted Rooms](../Machines%20of%20Knowing/Bats%2C%20Zombies%2C%20and%20Haunted%20Rooms.md)
+- [No Timeless Self - Presence Requires Change](../Emergence%20of%20Mind/No%20Timeless%20Self%20-%20Presence%20Requires%20Change.md)
+- [Chess Without Gravity](../Metastable%20Knowledge/Chess%20Without%20Gravity.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+
+<!-- editorial-related-articles:end -->

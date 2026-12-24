@@ -358,3 +358,18 @@ A machine of knowing may intervene in reality on the basis of what it does not u
 The danger is not that symbols cease to be symbolic.
 
 It is that symbolic organizations become capable of directing the real while remaining incapable of exhausting, and sometimes unwilling or unable to accommodate, the reality through which their own activity is made possible.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**When Symbols Begin to Strive**
+
+- [Compilers as Enforced Projection](Metastable%20Knowledge/Compilers%20as%20Enforced%20Projection.md)
+- [Embodied Abstractions](The%20Structure%20of%20Power/Embodied%20Abstractions.md)
+- [Normalization Without Command](The%20Structure%20of%20Power/Normalization%20Without%20Command.md)
+- [Internalization Without Ideology](The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
+
+<!-- editorial-related-articles:end -->

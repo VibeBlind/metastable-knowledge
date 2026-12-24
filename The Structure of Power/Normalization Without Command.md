@@ -79,3 +79,18 @@ No deception is required. No central authority is required. No shared intention 
 That is normalization without command: power exercised as environmental constraint-setting.
 
 The next step is to define how this differs structurally from coercion and persuasion, without reducing the distinction to moral vocabulary.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**When Symbols Begin to Strive**
+
+- [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
+- [Compilers as Enforced Projection](../Metastable%20Knowledge/Compilers%20as%20Enforced%20Projection.md)
+- [Embodied Abstractions](Embodied%20Abstractions.md)
+- [Internalization Without Ideology](Internalization%20Without%20Ideology.md)
+
+<!-- editorial-related-articles:end -->

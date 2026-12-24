@@ -56,3 +56,20 @@ The framework here does not ask whether power is good or bad. It asks how it ope
 Power is the structural capacity to make some futures easier to sustain than others.
 
 Everything else, violence, law, persuasion, culture, bureaucracy, is a way of building that capacity.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Power Without a Master**
+
+- [Power Without Agency](Power%20Without%20Agency.md)
+- [Power as Brokerage](Power%20as%20Brokerage.md)
+- [The Power of Networks](The%20Power%20of%20Networks.md)
+- [Soft Power as Constraint Engineering](Soft%20Power%20as%20Constraint%20Engineering.md)
+- [Power and Knowledge](Power%20and%20Knowledge.md)
+- [Attention as a Correction Bottleneck](Attention%20as%20a%20Correction%20Bottleneck.md)
+
+<!-- editorial-related-articles:end -->

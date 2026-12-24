@@ -52,3 +52,18 @@ Compilers do not reveal what knowledge is.
 They reveal what knowledge becomes when stability is no longer optional.
 
 They are decendants to this project, not its foundation.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**When Symbols Begin to Strive**
+
+- [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
+- [Embodied Abstractions](../The%20Structure%20of%20Power/Embodied%20Abstractions.md)
+- [Normalization Without Command](../The%20Structure%20of%20Power/Normalization%20Without%20Command.md)
+- [Internalization Without Ideology](../The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
+
+<!-- editorial-related-articles:end -->

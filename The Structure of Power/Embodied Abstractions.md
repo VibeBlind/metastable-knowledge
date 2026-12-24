@@ -51,3 +51,18 @@ An abstraction that cannot be externalized will not scale.
 Between those two limits lies a narrow zone where meaning persists as practice.
 
 That zone is where embodied abstractions live.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**When Symbols Begin to Strive**
+
+- [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
+- [Compilers as Enforced Projection](../Metastable%20Knowledge/Compilers%20as%20Enforced%20Projection.md)
+- [Normalization Without Command](Normalization%20Without%20Command.md)
+- [Internalization Without Ideology](Internalization%20Without%20Ideology.md)
+
+<!-- editorial-related-articles:end -->
