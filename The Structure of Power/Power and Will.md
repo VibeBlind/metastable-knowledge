@@ -51,6 +51,8 @@ And neither can replace the other without cost.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 03.05**
+
 Related drafts proposed for consolidation.
 
 **The Emergence of Will**

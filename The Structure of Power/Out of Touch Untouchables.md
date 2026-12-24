@@ -24,6 +24,8 @@ Across these cases, insulation, law, merit narratives, and disciplinary systems,
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 11.04**
+
 Related drafts proposed for consolidation.
 
 **Alienation and Confinement**

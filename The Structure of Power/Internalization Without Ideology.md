@@ -42,6 +42,8 @@ Until that changes, belief is commentary. Correction is control.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 09.05, 15.03**
+
 Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**

@@ -28,6 +28,8 @@ Heroics that end systems are not attempts to perfect order. They are acknowledgm
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 12.04**
+
 Related drafts proposed for consolidation.
 
 **The Visibility Trap**

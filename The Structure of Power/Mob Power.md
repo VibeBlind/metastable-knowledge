@@ -22,6 +22,8 @@ The mob is not the opposite of power. It is power in its most compressed form: d
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 13.06**
+
 Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**

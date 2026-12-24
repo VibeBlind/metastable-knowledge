@@ -42,6 +42,8 @@ If harm feels inevitable even after villains are removed, the diagnosis was wron
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 13.04**
+
 Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**

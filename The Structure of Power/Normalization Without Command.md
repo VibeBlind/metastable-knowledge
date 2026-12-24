@@ -84,6 +84,8 @@ The next step is to define how this differs structurally from coercion and persu
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 09.04**
+
 Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**

@@ -57,6 +57,8 @@ And the difference between them is time.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 11.06**
+
 Related drafts proposed for consolidation.
 
 **Alienation and Confinement**

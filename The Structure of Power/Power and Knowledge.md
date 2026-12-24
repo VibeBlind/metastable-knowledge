@@ -57,6 +57,8 @@ That is not a slogan. It is a structural condition.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 10.06**
+
 Related drafts proposed for consolidation.
 
 **Power Without a Master**

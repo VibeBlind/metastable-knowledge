@@ -90,6 +90,8 @@ Good becomes dangerous only when it becomes unquestionable. Evil becomes inevita
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 13.05**
+
 Related drafts proposed for consolidation.
 
 **Justice Without Moral Closure**

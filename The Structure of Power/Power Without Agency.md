@@ -54,6 +54,8 @@ And that is why understanding power requires looking past agency, not denying it
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 10.02**
+
 Related drafts proposed for consolidation.
 
 **Power Without a Master**

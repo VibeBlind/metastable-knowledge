@@ -230,6 +230,8 @@ And they are never the whole system.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 12.02**
+
 Related drafts proposed for consolidation.
 
 **The Visibility Trap**
