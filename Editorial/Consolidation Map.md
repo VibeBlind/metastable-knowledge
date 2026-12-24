@@ -2,138 +2,138 @@
 
 Status: proposal for review. No manuscripts have been moved, rewritten, or deleted. Links point to existing source articles. An article may appear in multiple destinations where different arguments should be extracted rather than duplicated.
 
-This map groups the existing drafts into 14 main essays and one provisional essay. Ratings and publication decisions remain editorial judgments, not settled philosophical conclusions.
+This map groups the existing drafts into 14 main essays and one provisional essay. Each source has a group.article number (for example 03.02). Some sources belong to multiple groups. Numbers are editorial labels, not file renames. Ratings and publication decisions remain editorial judgments, not settled philosophical conclusions.
 
 ## 1. Being, Process, and Organization
 
-- Anchor / source: [What Counts as a Unit](../Metastable%20Knowledge/What%20Counts%20as%20a%20Unit.md)
-- Merge or selectively absorb: [System as Running Whole](../Metastable%20Knowledge/System%20as%20Running%20Whole.md)
-- Merge or selectively absorb: [Metastability as the Normal Mode](../Metastable%20Knowledge/Metastability%20as%20the%20Normal%20Mode.md)
-- Merge or selectively absorb: [Fractal Coordination Without Fundamental Atoms](../Metastable%20Knowledge/Fractal%20Coordination%20Without%20Fundamental%20Atoms.md)
-- Merge or selectively absorb: [Object as Domain-Relative Evaluability](../Metastable%20Knowledge/Object%20as%20Domain-Relative%20Evaluability.md)
-- Merge or selectively absorb: [Collective Units and Distributed Subject-Function](../Metastable%20Knowledge/Collective%20Units%20and%20Distributed%20Subject-Function.md)
-- Merge or selectively absorb: [The Horizon and the Rig - On Transcendence, Process, and Numbers](../Metastable%20Knowledge/The%20Horizon%20and%20the%20Rig%20-%20On%20Transcendence%2C%20Process%2C%20and%20Numbers.md)
+- **01.01** [[Metastable Knowledge/What Counts as a Unit|What Counts as a Unit]] (anchor)
+- **01.02** [[Metastable Knowledge/System as Running Whole|System as Running Whole]]
+- **01.03** [[Metastable Knowledge/Metastability as the Normal Mode|Metastability as the Normal Mode]]
+- **01.04** [[Metastable Knowledge/Fractal Coordination Without Fundamental Atoms|Fractal Coordination Without Fundamental Atoms]]
+- **01.05** [[Metastable Knowledge/Object as Domain-Relative Evaluability|Object as Domain-Relative Evaluability]]
+- **01.06** [[Metastable Knowledge/Collective Units and Distributed Subject-Function|Collective Units and Distributed Subject-Function]]
+- **01.07** [[Metastable Knowledge/The Horizon and the Rig - On Transcendence, Process, and Numbers|The Horizon and the Rig - On Transcendence, Process, and Numbers]]
 
 ## 2. Continuity Without Identity
 
-- Anchor / source: [Continuity Without Identity](../Continuity%20Without%20Identity.md)
-- Merge or selectively absorb: [Identity as a Tracked Achievement](../Metastable%20Knowledge/Identity%20as%20a%20Tracked%20Achievement.md)
-- Merge or selectively absorb: [Names, Reference, and Sameness as Maintenance Problems](../Metastable%20Knowledge/Names%2C%20Reference%2C%20and%20Sameness%20as%20Maintenance%20Problems.md)
+- **02.01** [[Continuity Without Identity|Continuity Without Identity]] (anchor)
+- **02.02** [[Metastable Knowledge/Identity as a Tracked Achievement|Identity as a Tracked Achievement]]
+- **02.03** [[Metastable Knowledge/Names, Reference, and Sameness as Maintenance Problems|Names, Reference, and Sameness as Maintenance Problems]]
 
 ## 3. The Emergence of Will
 
-- Anchor / source: [The Emergence of Collective Will](../The%20Emergence%20of%20Collective%20Will.md)
-- Merge or selectively absorb: [Endogenous Reconfiguration Without Will](../Metastable%20Knowledge/Endogenous%20Reconfiguration%20Without%20Will.md)
-- Merge or selectively absorb: [Will Within Structure](../Emergence%20of%20Mind/Will%20Within%20Structure.md)
-- Merge or selectively absorb: [From Voluntarism to Infrastructure](../Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
-- Merge or selectively absorb: [Power and Will](../The%20Structure%20of%20Power/Power%20and%20Will.md)
+- **03.01** [[The Emergence of Collective Will|The Emergence of Collective Will]] (anchor)
+- **03.02** [[Metastable Knowledge/Endogenous Reconfiguration Without Will|Endogenous Reconfiguration Without Will]]
+- **03.03** [[Emergence of Mind/Will Within Structure|Will Within Structure]]
+- **03.04** [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
+- **03.05** [[The Structure of Power/Power and Will|Power and Will]]
 
 ## 4. Truth, Knowledge, and Being
 
-- Anchor / source: [Truth as a Limit Concept](../Metastable%20Knowledge/Truth%20as%20a%20Limit%20Concept.md)
-- Merge or selectively absorb: [Truth, Knowledge, and the Cost of Correction](../Machines%20of%20Knowing/Truth%2C%20Knowledge%2C%20and%20the%20Cost%20of%20Correction.md)
-- Merge or selectively absorb: [The Diagnostic of Evaluability](../Metastable%20Knowledge/The%20Diagnostic%20of%20Evaluability.md)
-- Merge or selectively absorb: [Objectivity Without Absolutism](../Metastable%20Knowledge/Objectivity%20Without%20Absolutism.md)
-- Merge or selectively absorb: [Knowledge as Configuration, Not Content](../Metastable%20Knowledge/Knowledge%20as%20Configuration%2C%20Not%20Content.md)
-- Merge or selectively absorb: [Secular Apophasis](../Metastable%20Knowledge/Secular%20Apophasis.md)
+- **04.01** [[Metastable Knowledge/Truth as a Limit Concept|Truth as a Limit Concept]] (anchor)
+- **04.02** [[Machines of Knowing/Truth, Knowledge, and the Cost of Correction|Truth, Knowledge, and the Cost of Correction]]
+- **04.03** [[Metastable Knowledge/The Diagnostic of Evaluability|The Diagnostic of Evaluability]]
+- **04.04** [[Metastable Knowledge/Objectivity Without Absolutism|Objectivity Without Absolutism]]
+- **04.05** [[Metastable Knowledge/Knowledge as Configuration, Not Content|Knowledge as Configuration, Not Content]]
+- **04.06** [[Metastable Knowledge/Secular Apophasis|Secular Apophasis]]
 
 ## 5. Metastable Knowledge
 
-- Anchor / source: [Knowledge Under Load - Drift, Degradation, and Collapse](../Metastable%20Knowledge/Knowledge%20Under%20Load%20-%20Drift%2C%20Degradation%2C%20and%20Collapse.md)
-- Merge or selectively absorb: [Degradation and Drift](../Metastable%20Knowledge/Degradation%20and%20Drift.md)
-- Merge or selectively absorb: [Error, Drift, and Dissolution](../Metastable%20Knowledge/Error%2C%20Drift%2C%20and%20Dissolution.md)
-- Merge or selectively absorb: [Dissolution Versus Error - Correction as Work Purpose](../Metastable%20Knowledge/Dissolution%20Versus%20Error%20-%20Correction%20as%20Work%20Purpose.md)
-- Merge or selectively absorb: [Practice as Maintained Stability](../Metastable%20Knowledge/Practice%20as%20Maintained%20Stability.md)
-- Merge or selectively absorb: [Deformation, Adaptation, Mutation, and Transformation](../Metastable%20Knowledge/Deformation%2C%20Adaptation%2C%20Mutation%2C%20and%20Transformation.md)
-- Merge or selectively absorb: [Chess and the Forms of Change](../Metastable%20Knowledge/Chess%20and%20the%20Forms%20of%20Change.md)
+- **05.01** [[Metastable Knowledge/Knowledge Under Load - Drift, Degradation, and Collapse|Knowledge Under Load - Drift, Degradation, and Collapse]] (anchor)
+- **05.02** [[Metastable Knowledge/Degradation and Drift|Degradation and Drift]]
+- **05.03** [[Metastable Knowledge/Error, Drift, and Dissolution|Error, Drift, and Dissolution]]
+- **05.04** [[Metastable Knowledge/Dissolution Versus Error - Correction as Work Purpose|Dissolution Versus Error - Correction as Work Purpose]]
+- **05.05** [[Metastable Knowledge/Practice as Maintained Stability|Practice as Maintained Stability]]
+- **05.06** [[Metastable Knowledge/Deformation, Adaptation, Mutation, and Transformation|Deformation, Adaptation, Mutation, and Transformation]]
+- **05.07** [[Metastable Knowledge/Chess and the Forms of Change|Chess and the Forms of Change]]
 
 ## 6. The Limits of Correction
 
-- Anchor / source: [Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure](../Metastable%20Knowledge/Corrigibility%20and%20the%20Thermostat%20ProblemAI%2C%20Optimization%2C%20and%20the%20Limits%20of%20Closure.md)
-- Merge or selectively absorb: [Difference as Registered Deviation](../Metastable%20Knowledge/Difference%20as%20Registered%20Deviation.md)
-- Merge or selectively absorb: [Projection Between Domains](../Metastable%20Knowledge/Projection%20Between%20Domains.md)
-- Merge or selectively absorb: [Constraint vs Reality](../Metastable%20Knowledge/Constraint%20vs%20Reality.md)
-- Merge or selectively absorb: [Self-Application and Non-Privilege](../Metastable%20Knowledge/Self-Application%20and%20Non-Privilege.md)
-- Merge or selectively absorb: [Subject as Site of Correction](../Metastable%20Knowledge/Subject%20as%20Site%20of%20Correction.md)
-- Merge or selectively absorb: [The Phenomenology of the Remainder - How Reality Appears to Finite Systems](../Metastable%20Knowledge/The%20Phenomenology%20of%20the%20Remainder%20-%20How%20Reality%20Appears%20to%20Finite%20Systems.md)
+- **06.01** [[Metastable Knowledge/Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure|Corrigibility and the Thermostat ProblemAI, Optimization, and the Limits of Closure]] (anchor)
+- **06.02** [[Metastable Knowledge/Difference as Registered Deviation|Difference as Registered Deviation]]
+- **06.03** [[Metastable Knowledge/Projection Between Domains|Projection Between Domains]]
+- **06.04** [[Metastable Knowledge/Constraint vs Reality|Constraint vs Reality]]
+- **06.05** [[Metastable Knowledge/Self-Application and Non-Privilege|Self-Application and Non-Privilege]]
+- **06.06** [[Metastable Knowledge/Subject as Site of Correction|Subject as Site of Correction]]
+- **06.07** [[Metastable Knowledge/The Phenomenology of the Remainder - How Reality Appears to Finite Systems|The Phenomenology of the Remainder - How Reality Appears to Finite Systems]]
 
 ## 7. Machines of Knowing
 
-- Anchor / source: [Machines We Keep Confusing](../Machines%20of%20Knowing/Machines%20We%20Keep%20Confusing.md)
-- Merge or selectively absorb: [Feedback, Control, and Cybernetics](../Machines%20of%20Knowing/Feedback%2C%20Control%2C%20and%20Cybernetics.md)
-- Merge or selectively absorb: [Knowing Under Constraint](../Machines%20of%20Knowing/Knowing%20Under%20Constraint.md)
-- Merge or selectively absorb: [Automata - The Minimum Machinery of Evaluability](../Metastable%20Knowledge/Automata%20-%20The%20Minimum%20Machinery%20of%20Evaluability.md)
-- Merge or selectively absorb: [Computation, Termination, and Evaluability](../Machines%20of%20Knowing/Computation%2C%20Termination%2C%20and%20Evaluability.md)
-- Merge or selectively absorb: [Protocols and Distributed Agreement](../Machines%20of%20Knowing/Protocols%20and%20Distributed%20Agreement.md)
-- Merge or selectively absorb: [General Intelligence as Domain Coordination](../Metastable%20Knowledge/General%20Intelligence%20as%20Domain%20Coordination.md)
+- **07.01** [[Machines of Knowing/Machines We Keep Confusing|Machines We Keep Confusing]] (anchor)
+- **07.02** [[Machines of Knowing/Feedback, Control, and Cybernetics|Feedback, Control, and Cybernetics]]
+- **07.03** [[Machines of Knowing/Knowing Under Constraint|Knowing Under Constraint]]
+- **07.04** [[Metastable Knowledge/Automata - The Minimum Machinery of Evaluability|Automata - The Minimum Machinery of Evaluability]]
+- **07.05** [[Machines of Knowing/Computation, Termination, and Evaluability|Computation, Termination, and Evaluability]]
+- **07.06** [[Machines of Knowing/Protocols and Distributed Agreement|Protocols and Distributed Agreement]]
+- **07.07** [[Metastable Knowledge/General Intelligence as Domain Coordination|General Intelligence as Domain Coordination]]
 
 ## 8. The Limits of Representation
 
-- Anchor / source: [Below the Grain the Domain has No Handle](../Metastable%20Knowledge/Below%20the%20Grain%20the%20Domain%20has%20No%20Handle.md)
-- Merge or selectively absorb: [Limits, Frame, and Domain](../Metastable%20Knowledge/Limits%2C%20Frame%2C%20and%20Domain.md)
-- Merge or selectively absorb: [No Final Domain](../Metastable%20Knowledge/No%20Final%20Domain.md)
-- Merge or selectively absorb: [Horizon and Beyond](../Metastable%20Knowledge/Horizon%20and%20Beyond.md)
-- Merge or selectively absorb: [Operational Domains, Finitude, and Focus](../Metastable%20Knowledge/Operational%20Domains%2C%20Finitude%2C%20and%20Focus.md)
-- Merge or selectively absorb: [On Models That Assume the Ground Is Still](../Metastable%20Knowledge/On%20Models%20That%20Assume%20the%20Ground%20Is%20Still.md)
+- **08.01** [[Metastable Knowledge/Below the Grain the Domain has No Handle|Below the Grain the Domain has No Handle]] (anchor)
+- **08.02** [[Metastable Knowledge/Limits, Frame, and Domain|Limits, Frame, and Domain]]
+- **08.03** [[Metastable Knowledge/No Final Domain|No Final Domain]]
+- **08.04** [[Metastable Knowledge/Horizon and Beyond|Horizon and Beyond]]
+- **08.05** [[Metastable Knowledge/Operational Domains, Finitude, and Focus|Operational Domains, Finitude, and Focus]]
+- **08.06** [[Metastable Knowledge/On Models That Assume the Ground Is Still|On Models That Assume the Ground Is Still]]
 
 ## 9. When Symbols Begin to Strive
 
-- Anchor / source: [When Symbols Begin to Strive](../When%20Symbols%20Begin%20to%20Strive.md)
-- Merge or selectively absorb: [Compilers as Enforced Projection](../Metastable%20Knowledge/Compilers%20as%20Enforced%20Projection.md)
-- Merge or selectively absorb: [Embodied Abstractions](../The%20Structure%20of%20Power/Embodied%20Abstractions.md)
-- Merge or selectively absorb: [Normalization Without Command](../The%20Structure%20of%20Power/Normalization%20Without%20Command.md)
-- Merge or selectively absorb: [Internalization Without Ideology](../The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
+- **09.01** [[When Symbols Begin to Strive|When Symbols Begin to Strive]] (anchor)
+- **09.02** [[Metastable Knowledge/Compilers as Enforced Projection|Compilers as Enforced Projection]]
+- **09.03** [[The Structure of Power/Embodied Abstractions|Embodied Abstractions]]
+- **09.04** [[The Structure of Power/Normalization Without Command|Normalization Without Command]]
+- **09.05** [[The Structure of Power/Internalization Without Ideology|Internalization Without Ideology]]
 
 ## 10. Power Without a Master
 
-- Anchor / source: [What Power Is](../The%20Structure%20of%20Power/What%20Power%20Is.md)
-- Merge or selectively absorb: [Power Without Agency](../The%20Structure%20of%20Power/Power%20Without%20Agency.md)
-- Merge or selectively absorb: [Power as Brokerage](../The%20Structure%20of%20Power/Power%20as%20Brokerage.md)
-- Merge or selectively absorb: [The Power of Networks](../The%20Structure%20of%20Power/The%20Power%20of%20Networks.md)
-- Merge or selectively absorb: [Soft Power as Constraint Engineering](../The%20Structure%20of%20Power/Soft%20Power%20as%20Constraint%20Engineering.md)
-- Merge or selectively absorb: [Power and Knowledge](../The%20Structure%20of%20Power/Power%20and%20Knowledge.md)
-- Merge or selectively absorb: [Attention as a Correction Bottleneck](../The%20Structure%20of%20Power/Attention%20as%20a%20Correction%20Bottleneck.md)
+- **10.01** [[The Structure of Power/What Power Is|What Power Is]] (anchor)
+- **10.02** [[The Structure of Power/Power Without Agency|Power Without Agency]]
+- **10.03** [[The Structure of Power/Power as Brokerage|Power as Brokerage]]
+- **10.04** [[The Structure of Power/The Power of Networks|The Power of Networks]]
+- **10.05** [[The Structure of Power/Soft Power as Constraint Engineering|Soft Power as Constraint Engineering]]
+- **10.06** [[The Structure of Power/Power and Knowledge|Power and Knowledge]]
+- **10.07** [[The Structure of Power/Attention as a Correction Bottleneck|Attention as a Correction Bottleneck]]
 
 ## 11. Alienation and Confinement
 
-- Anchor / source: [Exit Costs, Lock-In, and the Illusion of Choice](../The%20Structure%20of%20Power/Exit%20Costs%2C%20Lock-In%2C%20and%20the%20Illusion%20of%20Choice.md)
-- Merge or selectively absorb: [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
-- Merge or selectively absorb: [When Normalization Becomes Dangerous](../The%20Structure%20of%20Power/When%20Normalization%20Becomes%20Dangerous.md)
-- Merge or selectively absorb: [Out of Touch Untouchables](../The%20Structure%20of%20Power/Out%20of%20Touch%20Untouchables.md)
-- Merge or selectively absorb: [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
-- Merge or selectively absorb: [Power and Time](../The%20Structure%20of%20Power/Power%20and%20Time.md)
+- **11.01** [[The Structure of Power/Exit Costs, Lock-In, and the Illusion of Choice|Exit Costs, Lock-In, and the Illusion of Choice]] (anchor)
+- **11.02** [[Emergence of Mind/The Aesthetics of Freedom|The Aesthetics of Freedom]]
+- **11.03** [[The Structure of Power/When Normalization Becomes Dangerous|When Normalization Becomes Dangerous]]
+- **11.04** [[The Structure of Power/Out of Touch Untouchables|Out of Touch Untouchables]]
+- **11.05** [[Emergence of Mind/The Locus of Intervention|The Locus of Intervention]]
+- **11.06** [[The Structure of Power/Power and Time|Power and Time]]
 
 ## 12. The Visibility Trap
 
-- Anchor / source: [The Visibility Trap](../The%20Structure%20of%20Power/The%20Visibility%20Trap.md)
-- Merge or selectively absorb: [Narrative Compression and the Manufacture of Heroes and Villains](../The%20Structure%20of%20Power/Narrative%20Compression%20and%20the%20Manufacture%20of%20Heroes%20and%20Villains.md)
-- Merge or selectively absorb: [Heroics as Structural Rupture](../The%20Structure%20of%20Power/Heroics%20as%20Structural%20Rupture.md)
-- Merge or selectively absorb: [Heroics as System Termination](../The%20Structure%20of%20Power/Heroics%20as%20System%20Termination.md)
-- Merge or selectively absorb: [Heroes, Villains, and the View from Inside a Domain](../The%20Structure%20of%20Power/Heroes%2C%20Villains%2C%20and%20the%20View%20from%20Inside%20a%20Domain.md)
+- **12.01** [[The Structure of Power/The Visibility Trap|The Visibility Trap]] (anchor)
+- **12.02** [[The Structure of Power/Narrative Compression and the Manufacture of Heroes and Villains|Narrative Compression and the Manufacture of Heroes and Villains]]
+- **12.03** [[The Structure of Power/Heroics as Structural Rupture|Heroics as Structural Rupture]]
+- **12.04** [[The Structure of Power/Heroics as System Termination|Heroics as System Termination]]
+- **12.05** [[The Structure of Power/Heroes, Villains, and the View from Inside a Domain|Heroes, Villains, and the View from Inside a Domain]]
 
 ## 13. Justice Without Moral Closure
 
-- Anchor / source: [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
-- Merge or selectively absorb: [Moral Authority and Fallibility](../Limits%20of%20Moral%20Authority/Moral%20Authority%20and%20Fallibility.md)
-- Merge or selectively absorb: [Moral Closure and the Reification of Justice](../Limits%20of%20Moral%20Authority/Moral%20Closure%20and%20the%20Reification%20of%20Justice.md)
-- Merge or selectively absorb: [Malice, Virtue, and the Problem of Villains](../The%20Structure%20of%20Power/Malice%2C%20Virtue%2C%20and%20the%20Problem%20of%20Villains.md)
-- Merge or selectively absorb: [Power Without Heros or Villains](../The%20Structure%20of%20Power/Power%20Without%20Heros%20or%20Villains.md)
-- Merge or selectively absorb: [Mob Power](../The%20Structure%20of%20Power/Mob%20Power.md)
+- **13.01** [[Limits of Moral Authority/The Appropriation of Justice|The Appropriation of Justice]] (anchor)
+- **13.02** [[Limits of Moral Authority/Moral Authority and Fallibility|Moral Authority and Fallibility]]
+- **13.03** [[Limits of Moral Authority/Moral Closure and the Reification of Justice|Moral Closure and the Reification of Justice]]
+- **13.04** [[The Structure of Power/Malice, Virtue, and the Problem of Villains|Malice, Virtue, and the Problem of Villains]]
+- **13.05** [[The Structure of Power/Power Without Heros or Villains|Power Without Heros or Villains]]
+- **13.06** [[The Structure of Power/Mob Power|Mob Power]]
 
 ## 14. Institutions, Legitimacy, and Social Repair
 
-- Anchor / source: [Normative Machines and Social Repair](../Machines%20of%20Knowing/Normative%20Machines%20and%20Social%20Repair.md)
-- Merge or selectively absorb: [Enforcement in the Absence of Designers](../Metastable%20Knowledge/Enforcement%20in%20the%20Absence%20of%20Designers.md)
-- Merge or selectively absorb: [The Birth of Social Media Orthodoxy](../The%20Structure%20of%20Power/The%20Birth%20of%20Social%20Media%20Orthodoxy.md)
-- Merge or selectively absorb: [Who Watches the Watchers of the Watchers of the...](../The%20Structure%20of%20Power/Who%20Watches%20the%20Watchers%20of%20the%20Watchers%20of%20the....md)
-- Merge or selectively absorb: [The Appropriation of Justice](../Limits%20of%20Moral%20Authority/The%20Appropriation%20of%20Justice.md)
+- **14.01** [[Machines of Knowing/Normative Machines and Social Repair|Normative Machines and Social Repair]] (anchor)
+- **14.02** [[Metastable Knowledge/Enforcement in the Absence of Designers|Enforcement in the Absence of Designers]]
+- **14.03** [[The Structure of Power/The Birth of Social Media Orthodoxy|The Birth of Social Media Orthodoxy]]
+- **14.04** [[The Structure of Power/Who Watches the Watchers of the Watchers of the...|Who Watches the Watchers of the Watchers of the...]]
+- **14.05** [[Limits of Moral Authority/The Appropriation of Justice|The Appropriation of Justice]]
 
 ## 15. The Conditions of Freedom (provisional)
 
-- Anchor / source: [The Aesthetics of Freedom](../Emergence%20of%20Mind/The%20Aesthetics%20of%20Freedom.md)
-- Merge or selectively absorb: [The Locus of Intervention](../Emergence%20of%20Mind/The%20Locus%20of%20Intervention.md)
-- Merge or selectively absorb: [Internalization Without Ideology](../The%20Structure%20of%20Power/Internalization%20Without%20Ideology.md)
-- Merge or selectively absorb: [From Voluntarism to Infrastructure](../Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
+- **15.01** [[Emergence of Mind/The Aesthetics of Freedom|The Aesthetics of Freedom]] (anchor)
+- **15.02** [[Emergence of Mind/The Locus of Intervention|The Locus of Intervention]]
+- **15.03** [[The Structure of Power/Internalization Without Ideology|Internalization Without Ideology]]
+- **15.04** [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
 
 ## Archive or research-note candidates
 
