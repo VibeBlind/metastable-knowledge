@@ -54,6 +54,8 @@ In a world of uncertainty, that is often the most decisive form of power availab
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 10.04**
+
 Related drafts proposed for consolidation.
 
 **Power Without a Master**

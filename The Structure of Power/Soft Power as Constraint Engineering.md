@@ -48,6 +48,8 @@ The next step is to examine what happens when these mechanisms operate over time
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 10.05**
+
 Related drafts proposed for consolidation.
 
 **Power Without a Master**

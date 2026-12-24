@@ -50,6 +50,8 @@ Just a system that learned how to stabilize alignment faster than the people ins
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 11.03**
+
 Related drafts proposed for consolidation.
 
 **Alienation and Confinement**

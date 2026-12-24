@@ -363,6 +363,8 @@ It is that symbolic organizations become capable of directing the real while rem
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 09.01**
+
 Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**

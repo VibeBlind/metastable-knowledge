@@ -24,6 +24,8 @@ The mob becomes powerful when a network can convert synchronized attention into 
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 14.03**
+
 Related drafts proposed for consolidation.
 
 **Institutions, Legitimacy, and Social Repair**

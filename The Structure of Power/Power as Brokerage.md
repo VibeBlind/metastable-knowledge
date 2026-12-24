@@ -32,6 +32,8 @@ In that sense, brokers do not merely “carry” abstractions. They keep abstrac
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 10.03**
+
 Related drafts proposed for consolidation.
 
 **Power Without a Master**

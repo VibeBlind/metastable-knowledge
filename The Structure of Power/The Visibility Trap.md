@@ -120,6 +120,8 @@ Through the sudden visibility of everything that had previously been working.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 12.01**
+
 Related drafts proposed for consolidation.
 
 **The Visibility Trap**
