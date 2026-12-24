@@ -66,10 +66,10 @@ Related drafts proposed for consolidation.
 
 **The Limits of Representation**
 
-- [Below the Grain the Domain has No Handle](Below%20the%20Grain%20the%20Domain%20has%20No%20Handle.md)
-- [No Final Domain](No%20Final%20Domain.md)
-- [Horizon and Beyond](Horizon%20and%20Beyond.md)
-- [Operational Domains, Finitude, and Focus](Operational%20Domains%2C%20Finitude%2C%20and%20Focus.md)
-- [On Models That Assume the Ground Is Still](On%20Models%20That%20Assume%20the%20Ground%20Is%20Still.md)
+- [[Metastable Knowledge/Below the Grain the Domain has No Handle|Below the Grain the Domain has No Handle]]
+- [[Metastable Knowledge/No Final Domain|No Final Domain]]
+- [[Metastable Knowledge/Horizon and Beyond|Horizon and Beyond]]
+- [[Metastable Knowledge/Operational Domains, Finitude, and Focus|Operational Domains, Finitude, and Focus]]
+- [[Metastable Knowledge/On Models That Assume the Ground Is Still|On Models That Assume the Ground Is Still]]
 
 <!-- editorial-related-articles:end -->

@@ -90,7 +90,7 @@ Related drafts proposed for consolidation.
 
 **Continuity Without Identity**
 
-- [Continuity Without Identity](../Continuity%20Without%20Identity.md)
-- [Identity as a Tracked Achievement](Identity%20as%20a%20Tracked%20Achievement.md)
+- [[Continuity Without Identity|Continuity Without Identity]]
+- [[Metastable Knowledge/Identity as a Tracked Achievement|Identity as a Tracked Achievement]]
 
 <!-- editorial-related-articles:end -->

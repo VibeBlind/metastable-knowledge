@@ -135,7 +135,7 @@ Related drafts proposed for consolidation.
 
 **Continuity Without Identity**
 
-- [Continuity Without Identity](../Continuity%20Without%20Identity.md)
-- [Names, Reference, and Sameness as Maintenance Problems](Names%2C%20Reference%2C%20and%20Sameness%20as%20Maintenance%20Problems.md)
+- [[Continuity Without Identity|Continuity Without Identity]]
+- [[Metastable Knowledge/Names, Reference, and Sameness as Maintenance Problems|Names, Reference, and Sameness as Maintenance Problems]]
 
 <!-- editorial-related-articles:end -->
