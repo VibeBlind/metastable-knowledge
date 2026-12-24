@@ -47,6 +47,8 @@ Heroes and villains are not opposites. They are reflections of the same act seen
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 12.05**
+
 Related drafts proposed for consolidation.
 
 **The Visibility Trap**

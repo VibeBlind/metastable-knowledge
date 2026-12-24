@@ -313,6 +313,8 @@ Wijk, Hjalmar, Ajeya Cotra, and Ryan Greenblatt. *Brief independent investigatio
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 03.01**
+
 Related drafts proposed for consolidation.
 
 **The Emergence of Will**

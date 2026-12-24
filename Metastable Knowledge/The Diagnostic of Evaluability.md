@@ -30,6 +30,8 @@ Once evaluability exists, new roles become possible. Something can function as a
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 04.03**
+
 Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**

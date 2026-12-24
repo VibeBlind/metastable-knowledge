@@ -43,6 +43,8 @@ Systems do not require agency, belief, or experience. Apparent agency is an emer
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.02**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**

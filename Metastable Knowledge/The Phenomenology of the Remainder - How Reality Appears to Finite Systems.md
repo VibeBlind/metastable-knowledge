@@ -126,6 +126,8 @@ Reality is not encountered most honestly when systems achieve total certainty, b
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 06.07**
+
 Related drafts proposed for consolidation.
 
 **The Limits of Correction**

@@ -34,6 +34,8 @@ Several things are deliberately not said here. Nothing has been claimed about id
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.01**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**

@@ -54,6 +54,8 @@ These sources differ in emphasis and interpretation, but they converge on the sa
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 10.07**
+
 Related drafts proposed for consolidation.
 
 **Power Without a Master**

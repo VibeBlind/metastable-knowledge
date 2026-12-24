@@ -44,6 +44,8 @@ We can imagine transcendence more easily than we can achieve it. But that vulner
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 01.07**
+
 Related drafts proposed for consolidation.
 
 **Being, Process, and Organization**

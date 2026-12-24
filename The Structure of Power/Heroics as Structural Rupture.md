@@ -34,6 +34,8 @@ A healthy system is not one that produces heroes. It is one that rarely needs th
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 12.03**
+
 Related drafts proposed for consolidation.
 
 **The Visibility Trap**

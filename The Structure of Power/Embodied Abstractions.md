@@ -56,6 +56,8 @@ That zone is where embodied abstractions live.
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 09.03**
+
 Related drafts proposed for consolidation.
 
 **When Symbols Begin to Strive**

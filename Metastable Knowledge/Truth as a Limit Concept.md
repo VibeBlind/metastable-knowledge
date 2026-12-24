@@ -36,6 +36,8 @@ Truth, then, is not something a domain has. It is something a domain can only ap
 <!-- editorial-related-articles:start -->
 ## Related articles
 
+**Consolidation group 04.01**
+
 Related drafts proposed for consolidation.
 
 **Truth, Knowledge, and Being**
