@@ -46,3 +46,20 @@ Every operational domain encounters deformation from noise and friction. Some ad
 The categories of change are therefore not descriptive labels imposed from outside. They are diagnoses of how a practice responds when its ability to stabilize distinctions is strained.
 
 Chess simply makes the structure visible.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Metastable Knowledge**
+
+- [Knowledge Under Load - Drift, Degradation, and Collapse](Knowledge%20Under%20Load%20-%20Drift%2C%20Degradation%2C%20and%20Collapse.md)
+- [Degradation and Drift](Degradation%20and%20Drift.md)
+- [Error, Drift, and Dissolution](Error%2C%20Drift%2C%20and%20Dissolution.md)
+- [Dissolution Versus Error - Correction as Work Purpose](Dissolution%20Versus%20Error%20-%20Correction%20as%20Work%20Purpose.md)
+- [Practice as Maintained Stability](Practice%20as%20Maintained%20Stability.md)
+- [Deformation, Adaptation, Mutation, and Transformation](Deformation%2C%20Adaptation%2C%20Mutation%2C%20and%20Transformation.md)
+
+<!-- editorial-related-articles:end -->

@@ -104,3 +104,20 @@ And perhaps this is the deepest danger facing highly optimized societies:
 
 not that they will become irrational,  
 but that they will become too operationally successful to notice what their abstractions can no longer see.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**The Limits of Correction**
+
+- [Difference as Registered Deviation](Difference%20as%20Registered%20Deviation.md)
+- [Projection Between Domains](Projection%20Between%20Domains.md)
+- [Constraint vs Reality](Constraint%20vs%20Reality.md)
+- [Self-Application and Non-Privilege](Self-Application%20and%20Non-Privilege.md)
+- [Subject as Site of Correction](Subject%20as%20Site%20of%20Correction.md)
+- [The Phenomenology of the Remainder - How Reality Appears to Finite Systems](The%20Phenomenology%20of%20the%20Remainder%20-%20How%20Reality%20Appears%20to%20Finite%20Systems.md)
+
+<!-- editorial-related-articles:end -->

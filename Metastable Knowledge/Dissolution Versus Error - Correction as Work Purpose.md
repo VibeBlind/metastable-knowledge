@@ -47,3 +47,20 @@ Each side may remain locally coherent. Each may be correcting successfully by it
 At that boundary, failure is not primarily personal. It is structural. The system no longer has a shared reference class across the interface, so “error” is not the right diagnosis. The problem is not a bad token. It is that tokens are no longer jointly evaluable.
 
 Once this is in view, the exit condition for the article follows. Error, drift, and dissolution are different failure kinds. Correction is the work that keeps a domain in the space where “wrong” remains meaningful. Scale does not remove failure; it relocates it. And when correction is overwhelmed, what ends is not correctness in the abstract, but evaluability itself.
+
+
+<!-- editorial-related-articles:start -->
+## Related articles
+
+Related drafts proposed for consolidation.
+
+**Metastable Knowledge**
+
+- [Knowledge Under Load - Drift, Degradation, and Collapse](Knowledge%20Under%20Load%20-%20Drift%2C%20Degradation%2C%20and%20Collapse.md)
+- [Degradation and Drift](Degradation%20and%20Drift.md)
+- [Error, Drift, and Dissolution](Error%2C%20Drift%2C%20and%20Dissolution.md)
+- [Practice as Maintained Stability](Practice%20as%20Maintained%20Stability.md)
+- [Deformation, Adaptation, Mutation, and Transformation](Deformation%2C%20Adaptation%2C%20Mutation%2C%20and%20Transformation.md)
+- [Chess and the Forms of Change](Chess%20and%20the%20Forms%20of%20Change.md)
+
+<!-- editorial-related-articles:end -->
