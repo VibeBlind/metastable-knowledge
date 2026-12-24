@@ -36,9 +36,9 @@ Related drafts proposed for consolidation.
 
 **The Emergence of Will**
 
-- [The Emergence of Collective Will](../The%20Emergence%20of%20Collective%20Will.md)
-- [Will Within Structure](../Emergence%20of%20Mind/Will%20Within%20Structure.md)
-- [From Voluntarism to Infrastructure](../Emergence%20of%20Mind/From%20Voluntarism%20to%20Infrastructure.md)
-- [Power and Will](../The%20Structure%20of%20Power/Power%20and%20Will.md)
+- [[The Emergence of Collective Will|The Emergence of Collective Will]]
+- [[Emergence of Mind/Will Within Structure|Will Within Structure]]
+- [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
+- [[The Structure of Power/Power and Will|Power and Will]]
 
 <!-- editorial-related-articles:end -->
