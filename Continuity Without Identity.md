@@ -177,11 +177,103 @@ A reconstructed agent is more complex than a reconstructed melody because its in
 
 The preservation of a pattern may make several continuities possible. It does not guarantee the survival of every process that previously constituted it.
 
-## IX. The Convergence of the Self
+## IX. Can a Being Cease and Begin Again?
 
-We have imagined a single history branching into two subsequent lives.
+Before we ask which of two successors might be the original, consider a case in which there is only one candidate.
 
-What happens if we turn the question around?
+A person dies. Their body remains where it is. Some time later, suppose we are able to restore the coordination through which that body lived. The person sitting up in the room recognizes us and asks how long we have been standing there.
+
+Did someone cease to exist and subsequently exist again?
+
+I intend this as a question about the possibility of an interval in a being's existence. We can stipulate that the organism ceased to function as a living whole and that the conditions of its revival were subsequently brought about from elsewhere. Whether the person persisted through that interval is precisely what we have yet to establish.
+
+The difficulty is easily lost if we reason backward from the success of the revival.
+
+We discover that the person can return. We conclude that whatever returned must have been present all along. Yet there is a difference between retaining the capacity to resume an activity and retaining enough of a history for someone to reconstruct that capacity after it has been lost.
+
+Consider the dormant seed again. Now imagine a seed so thoroughly damaged that the organization through which it could germinate has been destroyed. Someone subsequently repairs it using what remains of its structure as a guide. We have added a history of destruction and repair to an example that previously required only an account of dormancy.
+
+Calling the entire interval dormancy would conceal what the repair accomplished.
+
+There is an equally serious difficulty in the other direction. If we insist that any cessation of the activity constituting an individual necessarily ends that individual forever, we have settled the question by including uninterrupted existence in our criterion of identity.
+
+What reason have we for requiring it?
+
+Suppose we leave the room after the death and return in time to witness the revival. From our perspective there has been an interval during which the body was a corpse. From the perspective of the person who awakens, the last word spoken before the interruption may appear to have been followed immediately by the first word spoken afterward.
+
+For us the wait may have occupied years. For the person in the bed there may have been no experience of waiting at all.
+
+The absence of a felt interruption tells us very little about what persisted while there was no experience. Something similar could be said by a successor who inherited the final recollection of the person who died.
+
+We ought to distinguish two claims about the body before us.
+
+*This body was living, ceased to live, and lives again.*
+
+*The person who was here before the cessation is here again.*
+
+The first claim belongs to the conditions of the experiment. The second requires an account of what could connect two periods of a life strongly enough for them to belong to one individual.
+
+One candidate is the particular history of the repair. Imagine that a scar on the hand remains because the very tissue injured in childhood entered into the subsequent revival. In another room an identical scar has been produced from a photograph. The difference between the two scars concerns what happened during the interval. It can survive a perfect resemblance at either end.
+
+How much of the person can be followed across the interval in the way we have followed the scar?
+
+I see no contradiction in allowing that the existence of a being might be intermittent. The harder task is to explain why a particular history of reconstruction should count as the return of that being, especially when several successors could inherit equally good claims upon that history.
+
+A corpse makes the question unusually intimate. We can stand beside it, point to the hand we held yesterday, and ask whether we will ever hold that hand again.
+
+We may have an answer to the question about the hand long before we have an answer about the person.
+
+### The torn sheet
+
+Perhaps we can make the difficulty a little easier to examine by taking something we are quite willing to tear in half.
+
+I place a sheet of paper on the table and tear it down the middle.
+
+How many things are on the table?
+
+Two pieces of paper, presumably.
+
+Two pieces of what?
+
+The ease with which we answer *the same sheet* is already rather interesting. We have managed to refer to the sheet upon the very occasion on which we might reasonably claim that it ceased to exist.
+
+I fit the edges together and run a strip of tape along the tear. I can pick the paper up by one corner, turn it over, fold it, and put it in an envelope.
+
+Have I restored the sheet, or have I fastened two distinct pieces of paper to one another?
+
+Suppose it is the tape that troubles us. I remove it, wet the torn edges, work the fibers of one edge into the other, and press them together. Let us suppose that when the paper dries the fibers hold together as well across the tear as they do anywhere else. There is no fastener to remove. If I pull the sheet apart again, it tears somewhere else.
+
+Is it one sheet now?
+
+Is it the same one?
+
+These questions are easily confused. I can establish a considerable amount about the present unity of the paper by pulling on it. What could I discover by pulling harder that would tell me whether the original sheet had ceased to exist for the ten minutes the pieces lay apart?
+
+There are at least three histories I might give of the afternoon. A single sheet was damaged and repaired. A sheet ceased to exist and was subsequently restored. A sheet was destroyed and another was made from its remains.
+
+All three accounts end with me holding up one sheet of paper.
+
+## X. The Convergence of the Self
+
+I set the experiment up again. This time I tear two sheets of paper in half.
+
+I take the left half of the first sheet and the right half of the second. I wet the edges, work the fibers together, and press them exactly as I did before.
+
+Have I made the same thing?
+
+If the question concerns whether I have made a sheet of paper, I see very little reason to hesitate. If I have recovered the original sheet, however, I would like to know which one I have recovered.
+
+The two unused halves are still on the table.
+
+I can press those together too.
+
+Now each original sheet has contributed half of itself to each of the sheets I am holding. Follow either original forward and its history branches. Follow either finished sheet backward and two histories converge.
+
+Suppose instead that I wet several entire sheets, separate their fibers, and press them into a single thick sheet. How many sheets can I recover by undoing the last operation? I might make several sheets again. I have lost the means of separating them along the boundaries of their former lives.
+
+There is a peculiar asymmetry here. I can establish how many sheets I have made without being able to establish that I have recovered any of the sheets with which I began.
+
+What becomes of this difficulty when the amalgam is capable of experiencing what happens to it?
 
 Consider a variation on *Frankenstein*. A living being is assembled from the remains of several people. It opens its eyes for the first time.
 
@@ -221,53 +313,45 @@ There is nevertheless something we can say about the new experience. In the case
 
 Perhaps the most peculiar inheritance of this amalgam would be the desire to apologize.
 
-## X. Can a Being Cease and Begin Again?
+## XI. The Split-Brain Experiments
 
-Let us remove every other person from the experiment.
+In imagining the being at the window, I allowed myself a considerable privilege. I could stipulate that the cold air was felt once, by a single subject, and then ask what had become of the two people whose histories it inherited.
 
-A person dies. Their body remains where it is. Some time later, suppose we are able to restore the coordination through which that body lived. The person sitting up in the room recognizes us and asks how long we have been standing there.
+How would I establish that the air was felt once?
 
-Did someone cease to exist and subsequently exist again?
+Consider the experiments conducted with people who had undergone surgery for severe epilepsy in which the corpus callosum, a major pathway connecting the cerebral hemispheres, had been severed.
 
-I intend this as a question about the possibility of an interval in a being's existence. We can stipulate that the organism ceased to function as a living whole and that the conditions of its revival were subsequently brought about from elsewhere. Whether the person persisted through that interval is precisely what we have yet to establish.
+In a classic arrangement the participant fixes their gaze on a point. A picture is flashed briefly to one side of it. Which side matters. Information from the left half of the visual field initially reaches the right cerebral hemisphere, while the production of speech in most people depends heavily on the left.
 
-The difficulty is easily lost if we reason backward from the success of the revival.
+In some of the early experiments a participant presented with an object in the left visual field could report having seen nothing and nevertheless identify the object correctly with the left hand.
 
-We discover that the person can return. We conclude that whatever returned must have been present all along. Yet there is a difference between retaining the capacity to resume an activity and retaining enough of a history for someone to reconstruct that capacity after it has been lost.
+Suppose we had ended the experiment the moment the participant answered us.
 
-Consider the dormant seed again. Now imagine a seed so thoroughly damaged that the organization through which it could germinate has been destroyed. Someone subsequently repairs it using what remains of its structure as a guide. We have added a history of destruction and repair to an example that previously required only an account of dormancy.
+We would have taken the answer as an account of what the person saw. It took the introduction of a second way of answering to disclose how much we had assumed about the first.
 
-Calling the entire interval dormancy would conceal what the repair accomplished.
+Who saw the object?
 
-There is an equally serious difficulty in the other direction. If we insist that any cessation of the activity constituting an individual necessarily ends that individual forever, we have settled the question by including uninterrupted existence in our criterion of identity.
+One interpretation is that a subject capable of directing the hand saw something unavailable to a second subject capable of speaking. Another is that a single subject retained forms of perceptual access that could guide one activity while remaining unavailable to another.
 
-What reason have we for requiring it?
+It is worth asking what would oblige us to choose between them. I can ordinarily recognize a face whose features I would have considerable difficulty describing. The difference between what I can recognize and what I can say scarcely inclines me to count myself twice. The striking feature of the surgical cases is how systematically the difference can depend upon where something appears and how the person is asked to respond.
 
-Suppose we leave the room after the death and return in time to witness the revival. From our perspective there has been an interval during which the body was a corpse. From the perspective of the person who awakens, the last word spoken before the interruption may appear to have been followed immediately by the first word spoken afterward.
+Even that dependence varies. In a [2017 study of two participants](https://academic.oup.com/brain/article/140/5/1231/2951052), Yair Pinto and his colleagues found that both could indicate the presence and location of a stimulus on either side by speaking or using either hand. Yet they had considerable difficulty comparing stimuli presented on opposite sides of the visual field.
 
-For us the wait may have occupied years. For the person in the bed there may have been no experience of waiting at all.
+Consider the distance between being able to indicate that something appeared on the left, being able to indicate that something appeared on the right, and being able to say whether the two things were alike.
 
-The absence of a felt interruption tells us very little about what persisted while there was no experience. Something similar could be said by a successor who inherited the final recollection of the person who died.
+What has to be brought together for the comparison to occur?
 
-We ought to distinguish two claims about the body before us.
+The experiments give us ways of investigating which activities can still draw upon information available elsewhere in the organism. How far those findings settle the unity of experience remains [a matter of dispute](https://doi.org/10.1007/s11065-020-09439-3).
 
-*This body was living, ceased to live, and lives again.*
+The paper allowed us to distinguish the question of how many things hold together now from the question of how many things contributed to their becoming. The experiments introduce a difficulty within the first question. An organism can hold together sufficiently for one activity while a division becomes apparent in another.
 
-*The person who was here before the cessation is here again.*
+Return to the window. Suppose the being tells us that it remembers saying the cruel thing. Asked to write down what happened, it produces an account from the other side of the table. Suppose further that it cannot tell us whether the words it remembers speaking are the words it remembers hearing.
 
-The first claim belongs to the conditions of the experiment. The second requires an account of what could connect two periods of a life strongly enough for them to belong to one individual.
+How much of the apology we imagined depended upon a capacity for comparison we had quietly granted it?
 
-One candidate is the particular history of the repair. Imagine that a scar on the hand remains because the very tissue injured in childhood entered into the subsequent revival. In another room an identical scar has been produced from a photograph. The difference between the two scars concerns what happened during the interval. It can survive a perfect resemblance at either end.
+Before we can decide who owes the apology, we have to ask whether the two recollections can ever enter into the same deliberation.
 
-How much of the person can be followed across the interval in the way we have followed the scar?
-
-I see no contradiction in allowing that the existence of a being might be intermittent. The harder task is to explain why a particular history of reconstruction should count as the return of that being, especially when parts of the same history could be inherited by several successors or converge with the histories of several predecessors.
-
-A corpse makes the question unusually intimate. We can stand beside it, point to the hand we held yesterday, and ask whether we will ever hold that hand again.
-
-We may have an answer to the question about the hand long before we have an answer about the person.
-
-## XI. The Observer and the Symbolic Self
+## XII. The Observer and the Symbolic Self
 
 Although the coherence of an organization need not depend upon its recognition by an observer, our knowledge of that coherence is necessarily incomplete.
 
@@ -287,7 +371,7 @@ This is a consequence of the symbolic reduction through which knowledge becomes 
 
 The question of who someone is may be settled for the purposes of a relationship long before it is settled as a question of ontology.
 
-## XII. Returning Without Having Remained
+## XIII. Returning Without Having Remained
 
 The preceding distinctions suggest that we should separate at least four kinds of persistence.
 
@@ -314,7 +398,7 @@ A reconstructed process may inherit its predecessor without being numerically id
 
 There is no contradiction in acknowledging these continuities while declining to describe them as the persistence of an uninterrupted subject.
 
-## XIII. Toward a Metastable Account of the Self
+## XIV. Toward a Metastable Account of the Self
 
 The self should not be understood as a thing that stands outside its own becoming and possesses the history through which it passes. It is a metastable organization in which the effects of preceding participation remain active within present participation.
 
