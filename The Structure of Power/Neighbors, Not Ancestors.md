@@ -1,3 +1,5 @@
+#research-candidate
+
 This series does not begin in a vacuum. It sits in a landscape shaped by several well-established traditions that have already done serious work on power, normalization, responsibility, and subjectivity. Anyone familiar with that terrain will notice resemblances. That resemblance is real. It is also limited.
 
 This article exists to prevent a predictable misreading. What follows is not a genealogy, not a critique, and not a metaphysical intervention. It does not attempt to correct or supersede neighboring frameworks. It aims only to locate this project structurally, so that similarities are not mistaken for identity and differences are not mistaken for opposition.

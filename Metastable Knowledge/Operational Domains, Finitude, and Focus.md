@@ -1,3 +1,5 @@
+#the-limits-of-representation
+
 Abstract rules do nothing by themselves. A logic, a classification scheme, a measurement protocol, or a legal code becomes operative only when it is run in something: silicon, biological tissue, paper records, instruments, institutions. Representation does not float. It is carried.
 
 Once a domain is carried, finitude is unavoidable. Bandwidth is limited. Storage is finite. Latency is nonzero. Operations are sequential. Failures have characteristic shapes. These are not inconveniences layered on top of representation. They are part of what representation is when it exists at all.

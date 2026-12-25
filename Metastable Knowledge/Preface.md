@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 A lot of writing about knowledge starts the same way. You have a subject, a world, and statements about that world. Then you get the familiar definition where knowledge is true belief plus something extra, like justification. Even in that picture, nobody seriously thinks we get the truth once and keep it forever. Science is the obvious example. It holds together through testing, calibration, and continuous correction. Not because someone found the final answer.
 
 But that whole setup sneaks in an assumption.

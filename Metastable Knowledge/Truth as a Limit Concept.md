@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 Truth is usually treated as the central term of epistemology. Knowledge is defined in relation to it, error is defined as deviation from it, and objectivity is often framed as proximity to it. In this framework, that order is reversed.
 
 Truth cannot be primary because truth presupposes evaluability. Before something can be true or false, there must already be a domain in which distinctions are stable enough to be compared, reference classes are maintained, and correction pathways exist. Where those conditions fail, truth-talk does not become difficult. It becomes inapplicable.

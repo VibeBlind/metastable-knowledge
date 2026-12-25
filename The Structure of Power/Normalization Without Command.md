@@ -1,3 +1,5 @@
+#when-symbols-begin-to-strive
+
 Normalization names a kind of power that is easy to feel and hard to locate. It does not announce itself as coercion. It does not usually arrive as a demand. It can operate without conquest, without explicit threats, and without anyone needing to intend the full outcome it produces. And yet it can reorganize a region of life until resisting it becomes harder than accepting it.
 
 This article isolates that mechanism.

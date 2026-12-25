@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 When people argue about language, meaning, or knowledge, they often sound as if they are talking about the same thing. They are not. What usually happens is that they switch, mid-argument, between different kinds of machines without noticing the switch.
 
 That confusion predates computers, but computers make it harder to ignore because they allow us to build these machines separately and observe their failure modes diverge.

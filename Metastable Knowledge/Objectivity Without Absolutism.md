@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 Objectivity is often treated as an all-or-nothing property. Either a claim reflects reality as it really is, independent of any perspective, or it is merely relative to a point of view. On that picture, objectivity requires a final frame: a standpoint that closes over all others and adjudicates them from nowhere in particular.
 
 That picture fails for reasons already established. No operational domain internalizes all of its own constraints. Every domain operates with finite resolution, finite correction capacity, and a beyond left outside evaluation. Any account of objectivity that demands completeness, total representation, or final closure demands something no finite system can supply. Absolutist objectivity is not so much false as ill-posed under the conditions that make representation possible at all.

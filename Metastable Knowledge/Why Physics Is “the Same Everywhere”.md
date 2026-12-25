@@ -1,3 +1,5 @@
+#research-candidate
+
 The claim that physics is the same everywhere is often treated as an ontological assertion: that the universe is governed by a single, uniform set of laws that apply identically at all locations and times. Interpreted this way, the claim invites immediate philosophical pressure. Why should the universe be uniform? What guarantees that the laws here apply there? And what kind of access could finite observers possibly have to such a universal fact?
 
 In this framework, that reading is a mistake.

@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 Before anything can be true or false, it must be evaluable. This is easy to miss because evaluability is usually already in place. People argue about whether a claim is right, not about whether it is the kind of thing that could be right or wrong at all. When evaluability breaks down, the difference becomes obvious.
 
 A difference is not yet an error. Two outputs can differ without either being wrong. Error appears only when a difference is routed as something that ought to be corrected. That routing presupposes structure. Without it, “incorrect” is not false. It is undefined.

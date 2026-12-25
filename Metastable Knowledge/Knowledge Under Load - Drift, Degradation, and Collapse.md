@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 If knowledge is a metastable configuration rather than a stockpile of propositions, then it is subject to the same failure modes as any other maintained system. It can degrade, it can drift, and it can dissolve. These are not metaphorical pathologies. They are the normal ways finite correction regimes behave under sustained load.
 
 Thinking about knowledge this way cuts against a persistent intuition: that knowledge, once acquired, simply accumulates unless corrupted by error or bad faith. That picture treats knowledge as inert content. In reality, knowledge persists only so long as the machinery that stabilizes it continues to function. When that machinery strains or misaligns, knowledge fails in predictable ways.

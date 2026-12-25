@@ -1,3 +1,5 @@
+#the-limits-of-correction
+
 Any framework that claims to describe the structure of knowledge under constraint must be able to apply that description to itself. If it cannot, it has already failed in a specific and familiar way. Reflexive exemption is not a harmless convenience. It is a structural failure mode.
 
 Theories that treat themselves as special tend to drift fastest. They lose contact with their own conditions of use because they no longer register strain as diagnostic. Concepts harden into slogans. Distinctions that were once load-bearing turn decorative. The framework continues to speak, but it stops listening to the conditions that make its own claims evaluable. This is not hypocrisy. It is degradation caused by untracked privilege.

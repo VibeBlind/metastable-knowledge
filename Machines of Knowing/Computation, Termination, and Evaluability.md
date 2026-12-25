@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 The previous machines solved problems of transmission, structure, and regulation. Each assumed that correction, once triggered, could in principle complete. Computation removes that assumption.
 
 The problem here is not noise, form, or disturbance. It is finitude. More precisely, it is the possibility that a process of evaluation never finishes, or that no procedure exists that could finish it at all.

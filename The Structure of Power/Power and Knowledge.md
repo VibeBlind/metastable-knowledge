@@ -1,3 +1,5 @@
+#power-without-a-master
+
 The phrase “knowledge is power” is repeated so often that it has lost explanatory force. It sounds profound, but it usually functions as a slogan rather than a claim. Sometimes it is used to flatter education. Sometimes to justify expertise. Sometimes to suggest that truth naturally asserts itself. None of those uses survive contact with how power actually operates.
 
 Knowledge is not automatically power. Much knowledge is inert. Some of it is ignored. Some of it is known and deliberately sidelined. Some of it circulates freely without changing any outcomes at all. At the same time, power routinely operates in the absence of truth, accuracy, or understanding. Systems enforce norms, shape behavior, and stabilize outcomes even when the beliefs that accompany them are false, shallow, or incoherent.

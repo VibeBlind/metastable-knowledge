@@ -1,3 +1,5 @@
+#power-without-a-master
+
 Periods of change expose what normally remains hidden: not all differences are treated equally. Some deviations are amplified, others ignored. Some traces are reinforced, others decay. This article names the mechanism that governs that asymmetry. Attention is not preference, intention, or phenomenology. It is routing priority inside a correction-limited system.
 
 Every operational domain has more potential inputs than it can stabilize. Correction capacity is finite. Detection is cheap; repair is not. Attention is the structural solution to that imbalance. It determines which signals are allowed to consume correction resources and which are averaged away as noise. Whatever is attended is not merely noticed. It is given access to stabilization pathways.

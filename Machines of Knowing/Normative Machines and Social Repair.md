@@ -1,3 +1,5 @@
+#institutions-legitimacy-and-social-repair
+
 The earlier machines can be built in metal, silicon, or equations. This one cannot.
 
 Normative alignment does not persist because a channel is reliable, or because a grammar is well specified, or because a controller keeps a variable near a setpoint. It persists because people continue to treat certain moves as correct, incorrect, appropriate, or illegitimate and because there are ways of responding when those judgments are challenged.

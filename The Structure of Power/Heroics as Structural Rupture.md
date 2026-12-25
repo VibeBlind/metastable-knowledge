@@ -1,3 +1,5 @@
+#the-visibility-trap
+
 Heroics are often treated as the moral core of human history. Stories of courage, sacrifice, and exceptional virtue anchor how societies understand right action. This emphasis is understandable. Heroic acts are vivid. They stand out against the background of ordinary behavior. They feel like proof that agency still matters.
 
 Structurally, however, heroics occupy a very specific and limited role.

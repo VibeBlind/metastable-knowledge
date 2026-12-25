@@ -1,3 +1,5 @@
+#the-limits-of-representation
+
 Most arguments about knowledge start too late.
 
 People argue about whether a claim is true, what it means, or what would justify it. But all of that assumes something quieter has already gone right. You can pick something up again. The same mark. The same category. The same measurement. Close enough that it counts as the same thing for the purpose at hand.

@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 Change in a operational domain does not require intention, choice, or purpose. It requires load. When the cost of maintaining existing coordination rises relative to available correction capacity, the system is displaced from its prior operating regime. The forms that displacement can take are not uniform. This section distinguishes four structurally different responses to sustained strain. They are not stages of a single process and should not be collapsed.
 
 The distinctions are descriptive, not evaluative. They name how systems change under constraint, not whether that change is good, bad, successful, or justified.

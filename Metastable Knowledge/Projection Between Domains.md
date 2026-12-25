@@ -1,3 +1,5 @@
+#the-limits-of-correction
+
 Disagreement often gets diagnosed as a failure of reasoning. One side seems confused, biased, or careless. The other seems stubborn or willfully blind. These diagnoses are tempting because they keep the problem personal. They are also usually wrong.
 
 Many persistent disagreements arise because distinctions are being carried from one domain into another where they cannot be stabilized.

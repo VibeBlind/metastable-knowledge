@@ -1,3 +1,5 @@
+#the-emergence-of-will
+
 Power and will are often treated as synonyms. We speak of “the will to power,” of imposing one’s will, of power as the ability to get what one wants. These expressions point at something real, but they blur an important structural distinction. Power and will are related, but they are not the same thing, and confusing them obscures how each actually operates.
 
 Will, as developed earlier, is not desire, impulse, or intention. It is not what a subject wants. Will is a structural capacity: the capacity of a system to treat its own norms as revisable, and to route deviations as reasons rather than as mere signals. A system has will where correction becomes internally significant—where it can ask not only “did this fail?” but “should this rule be changed?”

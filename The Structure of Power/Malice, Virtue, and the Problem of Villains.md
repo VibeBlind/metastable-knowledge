@@ -1,3 +1,5 @@
+#justice-without-moral-closure
+
 Public moral narratives rely heavily on villains. Harm is explained by locating bad outcomes in bad people: cruel leaders, corrupt officials, malicious actors. This framing is emotionally satisfying. It gives harm a face. It also mislocates causality.
 
 Malice exists. Some actors intend harm. Some enjoy domination. Some actively exploit others. None of this is denied here. What is denied is that malice is the primary driver of large-scale, durable harm.

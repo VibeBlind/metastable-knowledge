@@ -1,4 +1,4 @@
-#alienation #reification #corrigibility #ethics
+#alienation #reification #corrigibility #ethics #justice-without-moral-closure
 
 **Related concepts**  
 [[Moral Authority and Fallibility]] · [[Symbolic Reduction]] · [[Reification]] · [[Closure]] · [[Will]]

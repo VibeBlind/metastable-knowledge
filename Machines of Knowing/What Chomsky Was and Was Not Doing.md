@@ -1,3 +1,5 @@
+#research-candidate
+
 If Shannon showed how signals survive noise, Chomsky asked a different question entirely. His concern was not transmission but form. Not how symbols get from one place to another, but how some arrangements count as well-formed at all.
 
 This difference matters, because Chomsky is often read as if he were offering a theory of meaning, or even a theory of mind in the everyday sense. He was not. He was isolating a structural problem that sits between raw signal transmission and interpretation.

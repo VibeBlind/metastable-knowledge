@@ -1,3 +1,5 @@
+#research-candidate
+
 Some arguments return again and again whenever knowledge is discussed seriously. They are not technical objections. They are intuition pumps. They appear whenever a theory seems too clean, too complete, too willing to proceed as if experience were either already included or safely ignorable. Mary’s Room. The Chinese Room. The bat. Philosophical zombies. The ghost in the machine.
 
 These arguments persist because they are not about edge cases. They are about boundaries, and about what lies beyond the boundaries that a given theory quietly assumes.

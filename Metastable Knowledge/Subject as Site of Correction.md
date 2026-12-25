@@ -1,3 +1,5 @@
+#the-limits-of-correction
+
 “Subject” is one of those words that pulls in a lot of extra furniture if it is not fixed early. In ordinary use it slides between several ideas at once: the one who experiences, the one who chooses, the one who authors actions, the one who can be praised or blamed. None of that is needed here. If those meanings are allowed in at this stage, the framework quietly re-imports minds and agency as primitives, and everything downstream inherits the confusion.
 
 So the term has to be narrowed.

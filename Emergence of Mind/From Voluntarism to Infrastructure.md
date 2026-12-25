@@ -1,3 +1,5 @@
+#the-emergence-of-will #the-conditions-of-freedom
+
 Many philosophies begin with a simple assumption: if people genuinely desire something, they can achieve it. Failure is understood as a deficiency of effort, discipline, courage, or commitment. Success is understood as the reward for striving.
 
 This perspective is attractive because it places agency at the center of human life. Individuals become responsible for their actions and their futures. Rather than seeing themselves as victims of circumstance, they become participants in their own becoming.

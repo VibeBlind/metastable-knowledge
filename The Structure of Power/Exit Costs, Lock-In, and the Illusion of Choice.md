@@ -1,3 +1,5 @@
+#alienation-and-confinement
+
 Participation can remain formally voluntary long after it ceases to be functionally open. Systems rarely need to prohibit alternatives to neutralize them. It is enough to make departure expensive, unstable, or progressively incompatible with the conditions that make coordinated action possible. This article names that mechanism and places it structurally: exit cost as a maintained constraint.
 
 Exit cost is not a psychological pressure and not an ideological trick. It is a property of how a domain stabilizes itself over time. When participation in a system becomes the path through which resources flow, coordination occurs, legitimacy is recognized, and correction is routed, alternatives do not vanish. They lose traction. They become difficult to keep coherent without continuous effort. The system does not say “no.” It makes “yes” easier to maintain.

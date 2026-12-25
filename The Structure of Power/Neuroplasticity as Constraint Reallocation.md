@@ -1,3 +1,5 @@
+#research-candidate
+
 Transformative experiences are often described as moments of freedom. Old patterns loosen. New possibilities appear. People report becoming someone else, or finally becoming themselves. Neuroscience is then asked to explain how the brain “opens up,” as if plasticity were a suspension of constraint.
 
 That picture is misleading.

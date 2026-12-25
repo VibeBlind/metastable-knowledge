@@ -1,3 +1,5 @@
+#research-candidate
+
 The Chomsky hierarchy is usually taught as a classification of languages by expressive power. Regular languages at the bottom. Context-free languages above them. Context-sensitive and recursively enumerable languages beyond. The presentation is tidy, cumulative, and abstract.
 
 That presentation is not wrong, but it misses what makes the hierarchy matter.

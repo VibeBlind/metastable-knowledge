@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 Failures get mislabeled because “wrong” is doing too much work. In a functioning domain, “wrong” names a specific relation: a token deviates from a maintained reference class in a way the practice can detect and route to correction. When the domain strains, that relation is no longer the only way things go bad. If you keep calling everything “error,” you lose the ability to repair what is still repairable, and you miss when repair is no longer the right description of what’s needed.
 
 So keep the triad explicit.

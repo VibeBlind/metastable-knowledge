@@ -1,3 +1,5 @@
+#research-candidate
+
 Mathematics presents a tension that is easy to feel and hard to place. On the one hand, mathematical claims appear timeless and necessary. On the other hand, mathematical practices are clearly historical: they appear, disappear, lie dormant, fracture, consolidate, and sometimes return transformed. Treating one side as illusion misses the point. The stability of mathematics is real, but it is not free. It is an achievement purchased through frame discipline.
 
 This is easiest to see by separating **truth within a domain** from **the persistence of a domain itself**.

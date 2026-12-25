@@ -1,3 +1,5 @@
+#power-without-a-master #research-candidate
+
 Power is often imagined as concentration. A single authority. A central decision-maker. A point from which commands radiate outward. This image is intuitive, but it is increasingly misleading. Many of the most powerful systems today do not dominate by concentrating force. They persist by distributing function.
 
 The power of a network is not that it controls outcomes directly. It is that it preserves viability across disturbance.

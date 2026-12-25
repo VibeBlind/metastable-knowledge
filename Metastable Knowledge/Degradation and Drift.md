@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 Degradation is easiest to see once you stop treating error as the only way a domain can fail.
 
 In a healthy operational domain, distinctions are not only made. They are maintained. The system keeps tokens stable enough across use that they remain comparable, and it keeps correction cheap enough that deviations can be routed and repaired. When that maintenance begins to strain, the first thing that changes is not usually the rate of explicit mistakes. What changes is the cost and reliability of the distinctions themselves. They stop pulling their weight.

@@ -1,5 +1,7 @@
 # The Diagnostic of Disagreement
 
+#the-limits-of-correction
+
 Two people are standing beside a piano.
 
 One insists that it is in tune. The other, after playing a few notes, asks that the tuner be called back.

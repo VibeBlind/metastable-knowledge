@@ -1,3 +1,5 @@
+#when-symbols-begin-to-strive
+
 Abstractions do not persist simply because they are true, elegant, or useful. They persist because they can be _run_. An abstraction that cannot be enacted, translated, or corrected under real conditions does not remain knowledge. It decays into slogan, ideology, or trivia.
 
 Most abstractions are stabilized by infrastructure. Laws are stabilized by courts and records. Standards are stabilized by instruments and protocols. Categories are stabilized by databases and enforcement routines. Once infrastructure is in place, abstraction becomes rigid. It gains durability at the cost of flexibility.

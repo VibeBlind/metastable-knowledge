@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 Stability looks like a property because its maintenance is usually invisible.
 
 Take a register of births. Suppose a clerk indexes births by family name, address, and date of birth. For years the combination identifies a single child. Then twins are born. A distinction the register has never been obliged to make becomes indispensable in the course of a single morning.

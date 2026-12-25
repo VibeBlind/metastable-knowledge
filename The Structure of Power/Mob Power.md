@@ -1,3 +1,5 @@
+#justice-without-moral-closure
+
 A mob emerges when three conditions align: shared attention, low coordination cost, and immediate consequence. Social media accelerates all three, but the mechanism is older than platforms. Public shaming, riots, mass boycotts, revolutionary crowds—these are variations on the same structure. A deviation becomes jointly visible, coordination becomes cheap enough to sustain, and consequence lands fast enough to matter.
 
 The key feature is temporal. Deviation triggers rapid, collective correction before institutional review can occur. The system bypasses formal oversight and routes consequence directly through social pressure, exclusion, economic damage, or physical threat. This is why the mob has power. Not because it is right, but because it removes delay.

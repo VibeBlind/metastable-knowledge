@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 Most people want certainty badly enough that they mistake stability for absoluteness. But beneath that error lies an even deeper craving: the desire for transcendence.
 
 Transcendence is the movement of going beyond, stepping outside, or rising above the limits of a particular system, condition, or boundary. If finite systems are defined by their boundaries, compression, and local stabilization regimes, transcendence is the ultimate horizon—the fantasy of escaping those constraints entirely. It is the desire to touch the whole picture, to look at reality without a lens, and to find a foundation that does not rest on process, maintenance, or the risk of failure.

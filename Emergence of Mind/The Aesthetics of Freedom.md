@@ -1,3 +1,5 @@
+#alienation-and-confinement #the-conditions-of-freedom
+
 People often speak as if freedom and constraint are opposites.
 
 The intuition feels obvious.

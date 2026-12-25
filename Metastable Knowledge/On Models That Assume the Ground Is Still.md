@@ -1,3 +1,5 @@
+#the-limits-of-representation
+
 When people hear “information,” “structure,” and “computation,” they reach for a familiar toolkit. Shannon. Turing. Automata. Formal languages. The broader theory of computation. That’s not a bad instinct. Those frameworks are among the cleanest we’ve ever built for rigorous thinking about symbol manipulation.
 
 But if you carry that map straight into this series, you’ll keep misreading what I’m pointing at.

@@ -1,3 +1,5 @@
+#alienation-and-confinement
+
 Normalization is usually treated as a moral problem only when it is intentional. We worry about manipulation, propaganda, indoctrination, or coercion. The threat is imagined as someone deciding, somewhere, to override consent. But the most serious risks of normalization do not arise from intent at all. They arise from capacity.
 
 A system becomes dangerous when its ability to stabilize alignment outruns the ability of the subjects within it to reflect, revise, or refuse that alignment.

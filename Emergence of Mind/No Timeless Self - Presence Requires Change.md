@@ -1,3 +1,5 @@
+#research-candidate
+
 The question sounds simple. Can the felt texture of being exist in something timeless and eternal? But the question hides a trap. Most arguments about timeless consciousness slide between meanings of timeless without noticing. They move from process to stasis and then keep talking as if nothing changed. If you slow down, the confusion shows up immediately.
 
 First, be precise about what is being asked. Qualia is not information. It is not structure. It is not data arranged in a system. It is the for-me character of experience. Not that distinctions exist, but that they are present.

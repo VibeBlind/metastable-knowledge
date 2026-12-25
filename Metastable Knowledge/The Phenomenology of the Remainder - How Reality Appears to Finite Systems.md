@@ -1,3 +1,5 @@
+#the-limits-of-correction
+
 If secular apophasis is correct, then finite systems never fully possess reality. They maintain partial and corrigible contact with it through metastable distinctions, operational closures, and correction pathways vulnerable to failure.
 
 But this immediately raises a difficult question.

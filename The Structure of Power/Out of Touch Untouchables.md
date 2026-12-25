@@ -1,3 +1,5 @@
+#alienation-and-confinement
+
 Power drifts when its exposure to consequence decreases. This drift is often described in moral terms, corruption, secrecy, bad actors, but the mechanism is usually simpler and colder. Insulation is a structural condition in which a system’s actions no longer route back to it as costly feedback. Deviations still occur. Harms still accumulate. But the cost of those deviations is carried elsewhere, delayed, dispersed, translated into noise, or converted into tolerable variance. When deviation produces little internal consequence, perception begins to replace correction. The system remains active, even energetic, while its contact with reality weakens.
 
 That weakening is what “out of touch” actually means. It is not ignorance as such, and it is not necessarily malice. It is the construction of distance between decision and consequence.

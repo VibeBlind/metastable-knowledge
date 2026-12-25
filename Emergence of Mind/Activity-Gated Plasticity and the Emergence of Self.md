@@ -1,3 +1,5 @@
+#research-candidate
+
 A lot of talk about psychedelics leans on a single word, neuroplasticity. The word is broadly correct, but it is too blunt to be useful. It makes change sound diffuse and mysterious, as if the brain becomes liquid and then resolidifies into something new. That picture invites two errors at once. The first is romantic. A plastic brain is treated like a wish granting substrate. The second is dismissive. If everything is plastic, nothing is mechanistically specific, so any story can be told without constraint.
 
 The evidence points to something narrower and more instructive. Plasticity is selective, and the selectivity depends on activity.

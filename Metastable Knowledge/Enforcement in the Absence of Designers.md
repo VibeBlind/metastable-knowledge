@@ -1,3 +1,5 @@
+#institutions-legitimacy-and-social-repair
+
 Maintained constraints persist only insofar as something keeps them in force. That fact is often misread as implying intention, agency, or an enforcing authority standing outside the system. Nothing of the sort is required.
 
 Enforcement is not a decision made by a subject. It is the downstream effect of a constraint being embedded in correction pathways. A maintained constraint is enforced when deviation reliably triggers compensating structure: repair, recalibration, exclusion, cost, or breakdown. No one needs to intend this outcome. It follows from organization: deviation routes predictably to correction.

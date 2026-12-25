@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 Most people want certainty badly enough that they mistake stability for absoluteness.
 
 That mistake is understandable. Human life depends on stable distinctions. We need categories that hold long enough to coordinate action, preserve memory, build institutions, and maintain selves across time. Without repeatability, there is no communication. Without recognizable continuity, there is no science, law, or identity. Even perception depends on the ability to distinguish “this again” from noise.

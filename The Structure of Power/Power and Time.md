@@ -1,3 +1,5 @@
+#alienation-and-confinement
+
 Power is often judged by what happens in moments of confrontation: who wins a battle, who prevails in a crisis, who forces a decision. This focus is misleading. Force acts in moments. Power operates across time.
 
 A system does not have power because it can impose outcomes once. It has power because it can keep imposing outcomes as conditions change, resistance appears, and attention shifts elsewhere. What matters is not peak intensity but persistence.

@@ -1,5 +1,7 @@
 # The Phenomenology of Knowing
 
+#metastable-knowledge
+
 I know the way home.
 
 Ask me how many intersections I pass between the station and my front door and I will have to walk the distance in my imagination. Even then I am likely to miss one.

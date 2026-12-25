@@ -1,3 +1,5 @@
+#research-candidate
+
 Constraint and the Emergence of Space and Time
 
 Space and time are often treated as the backdrop against which constraint operates. That ordering is misleading, but not because space and time are illusory or optional. The deeper point is that whatever space and time are, they are already expressions of limitation. They are not exempt from the fact that anything that is must also not be other things.

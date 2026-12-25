@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 Once a domain is identified by the constraints it maintains through correction, the question of change becomes precise. Change is no longer “difference over time” in the abstract. It is alteration in how constraints are carried, enforced, or revised while a practice continues—or fails to continue—as the same practice.
 
 Chess provides a controlled environment in which several distinct kinds of change can be separated without ambiguity.

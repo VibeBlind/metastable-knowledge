@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 The most persistent misunderstanding about knowledge is that it is something stored. On this picture, knowledge is a pile of propositions held by a mind or a database, distinguished from mere belief by some additional property such as truth, justification, or reliability. Once acquired, knowledge is thought to sit there until it is lost, replaced, or revised.
 
 This picture fails for reasons that should now be familiar. Propositions do nothing by themselves. A sentence, a formula, or a data structure has no epistemic status in isolation. It becomes usable only inside a domain that knows how to re-identify it, apply it, test it, repair it, and decide when it no longer applies. Without that machinery, content is inert. It cannot succeed or fail. It cannot even count as correct or incorrect.

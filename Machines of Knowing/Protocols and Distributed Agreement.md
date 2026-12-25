@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 If cybernetics is about keeping a system within bounds, protocols are about keeping many systems pointed at the same thing without giving any one of them the authority to declare what “the same thing” is.
 
 That shift sounds small. It is not.

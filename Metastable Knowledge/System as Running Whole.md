@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 “System” is an easy word to use badly. It often means nothing more than “a bunch of things interacting,” which is too loose to be useful here. In this framework, a system is not defined by interconnection alone. It is defined by whether something is actually running.
 
 A system is a whole that sustains activity over time under constraint.

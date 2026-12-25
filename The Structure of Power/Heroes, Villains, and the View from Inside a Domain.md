@@ -1,3 +1,5 @@
+#the-visibility-trap
+
 Heroes and villains are rarely symmetric descriptions of behavior. They are asymmetric descriptions of position.
 
 From inside a functioning domain, stability appears as order, continuity, and legitimacy. Actions that preserve that stability feel responsible. Actions that disrupt it feel dangerous. From this vantage, the person who enforces norms is a guardian, and the person who breaks them is a threat.

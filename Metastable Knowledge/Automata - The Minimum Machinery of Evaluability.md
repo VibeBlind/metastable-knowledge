@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 Before a domain can be projected, translated, or enforced, it must be able to run at all. This requirement is easy to overlook because many domains we care about—mathematics, language, institutions—already arrive packaged as stable practices. But stability is not primitive. It has a cost. Automata theory is where that cost first becomes explicit.
 
 An automaton is often described as a simple computational device: a set of states, an input alphabet, and rules for moving from one state to another. That description is correct but misleading. It suggests that automata are about computing functions. Structurally, they are about something more basic.

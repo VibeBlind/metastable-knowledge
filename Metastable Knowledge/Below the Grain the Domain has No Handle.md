@@ -1,3 +1,5 @@
+#the-limits-of-representation
+
 A domain never tracks everything it could. Not because it is careless, biased, or inattentive, but because it cannot. Every operational domain operates at a finite discriminative grain, and that grain determines which differences can enter evaluation and which never register at all.
 
 Discriminative grain does not mean “precision” in the abstract. It names the finest distinctions a domain can reliably re-identify, store, compare, and correct given its carrier and its correction machinery. Below that working granularity, differences are not errors. They are not even disagreements. They are invisible to the domain’s evaluative apparatus.

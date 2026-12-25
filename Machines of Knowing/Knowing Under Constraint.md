@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 Most accounts of knowledge begin by treating knowing as a state. Something an agent has, or acquires, or stands in relation to. Even when those accounts disagree—about belief, justification, truth, reliability—they tend to share an assumption that goes mostly unexamined: that knowing can be described independently of the conditions under which it must continue to hold.
 
 That assumption is hard to maintain once you take failure seriously.

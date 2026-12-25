@@ -1,4 +1,4 @@
-#ethics #symbolic-reduction #machines-of-knowing
+#ethics #symbolic-reduction #machines-of-knowing #justice-without-moral-closure #institutions-legitimacy-and-social-repair
 
 **Related concepts**  
 [[Moral Authority and Fallibility]] · [[Moral Closure and the Reification of Justice]] · [[Machines of Knowing]] · [[The Symbolic and the Real]]

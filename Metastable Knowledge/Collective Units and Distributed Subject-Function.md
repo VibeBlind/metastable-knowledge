@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 Groups, institutions, and large systems routinely behave in ways that make them intelligible as single units. They can be evaluated, corrected, sanctioned, audited, trained, recalibrated, or dissolved. At the same time, treating them as literal super-persons is a mistake. This section exists to block that mistake without collapsing everything back into “just individuals.”
 
 The familiar framing presents a false dichotomy. Either a group is said to have a group mind, intentions, or experiences of its own, or it is said to be nothing over and above a loose collection of individuals. Both options miss the structural level that matters here. The first introduces unnecessary metaphysics. The second fails to explain why some collections reliably function as single targets of correction.

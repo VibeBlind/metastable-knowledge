@@ -1,3 +1,5 @@
+#continuity-without-identity
+
 Many discussions of reference begin with a picture that feels natural. A name is attached to a thing, and from that point on, the name refers to that thing regardless of later discovery, disagreement, or change. On this view, the function of naming is to secure reference once and for all—by baptism, stipulation, or intention.
 
 That picture works only because it hides the machinery that makes it possible. A name can “stick” only if there is already a way of keeping track of what counts as the same thing across time, change, error, and disagreement. That work is not performed by the name itself. It is performed by the practice that uses the name, by the procedures, records, tolerances, and correction pathways that keep a referent trackable.

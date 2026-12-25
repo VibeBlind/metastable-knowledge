@@ -1,3 +1,5 @@
+#when-symbols-begin-to-strive #the-conditions-of-freedom
+
 Norms are usually explained in one of two ways. Either they are accepted because people are persuaded of their legitimacy, or they are imposed through deception, pressure, or false consciousness. In both cases, internalization is treated as something that happens at the level of belief. One comes to _think_ differently, and behavior follows.
 
 That picture does not match how norms actually take hold.

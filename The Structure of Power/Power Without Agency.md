@@ -1,3 +1,5 @@
+#power-without-a-master
+
 Power is often assumed to require an agent: someone who intends, decides, commands, or enforces. This assumption is so common that when outcomes persist without visible decision-makers, they are described as accidents, inertia, or “just how things are.” That description misses the structure at work.
 
 Power does not require an agent. It requires only that constraints be arranged so that some patterns reproduce and others decay.

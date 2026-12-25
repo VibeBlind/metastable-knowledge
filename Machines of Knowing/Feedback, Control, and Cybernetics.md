@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 If Shannon solved the problem of keeping signals intact and Chomsky isolated the machinery that makes structure possible, cybernetics turns its attention to the question of regulation.
 
 The problem here is not how a signal arrives or whether a structure is well-formed. The problem is how a system continues to function without flying apart.

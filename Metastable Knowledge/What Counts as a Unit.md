@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 Most of the time, “one thing” does not feel like a problem. We point, refer, adjust, repair, and move on. A tool breaks and is fixed. A document is revised. A system is updated. The work proceeds as if the unit were simply there, waiting to be acted on.
 
 The sense that units are given is an effect of smooth routing. When coordination and correction flow without friction, the question of _what_ is being coordinated rarely arises. It becomes visible only when something goes wrong—when repair no longer clearly applies, when updates fork, when different parts of a practice begin treating “the same thing” differently. The analysis of units begins at that point of strain, not because breakdown is primary, but because smooth operation hides its own conditions.

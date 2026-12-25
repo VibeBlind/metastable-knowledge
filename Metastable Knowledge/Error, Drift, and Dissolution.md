@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 Identity and reference only become problematic once a practice is under strain. When tracking runs smoothly, mistakes are corrected locally and quietly. When it does not, different kinds of failure begin to appear. Treating all of them as “error” obscures what is actually happening and makes breakdowns harder to diagnose.
 
 This article isolates three structurally distinct failure modes: error, drift, and dissolution. They differ not in severity, but in kind. Confusing them produces many of the familiar pathologies of argument, reform, and critique.

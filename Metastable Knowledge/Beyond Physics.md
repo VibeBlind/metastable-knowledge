@@ -1,3 +1,5 @@
+#research-candidate
+
 Physics is often treated as the outermost frame: the final domain within which all other explanations must sit. When physics reaches its limits—singularities, infinities, undecidable regimes—it is common to say that we have reached the edge of knowledge, or perhaps the edge of the universe itself.
 
 That interpretation mistakes a boundary of _a frame_ for a boundary of _being_.

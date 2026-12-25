@@ -1,3 +1,5 @@
+#institutions-legitimacy-and-social-repair
+
 In pre-network environments, crowd power was bounded by proximity and decay. People had to be in the same place, at roughly the same time, and they had to remain coordinated long enough for consequence to land. Most outrage did not fail because it was insincere. It failed because coordination cost outran attention. The signal weakened before it could become a mechanism.
 
 Networks change that constraint. They do not merely let more people express the same feeling. They alter the correction architecture by compressing distance and lowering the cost of alignment. A crowd stops being a place and becomes a state: a temporary synchronization of attention across dispersed nodes, with enough coupling to route consequence.

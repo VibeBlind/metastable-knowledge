@@ -1,3 +1,5 @@
+#research-candidate
+
 So far, sameness has appeared as something practical. A domain holds a target steady. It treats it as the same again. Difference shows up when that holding fails or is exceeded. But there is a deeper cut that has to be made explicit, because it underwrites even the simplest operations.
 
 Before a domain can say “the same again,” it has to be able to say “another.”

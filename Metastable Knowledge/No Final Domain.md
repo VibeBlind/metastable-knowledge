@@ -1,3 +1,5 @@
+#the-limits-of-representation
+
 There is a persistent temptation in theory-building to look for a final frame: a vocabulary that would settle all disputes, a language in which every meaningful distinction could be stated without anything left outside evaluation, a domain that would sit above all others and adjudicate between them.
 
 The temptation is understandable. Disagreement is costly. Projection fails. Categories clash. It feels as though there must be some higher standpoint from which the mess could be resolved once and for all.

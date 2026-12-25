@@ -1,3 +1,5 @@
+#the-emergence-of-will
+
 Philosophical discussions of agency often oscillate between two extremes.
 
 On one side stands voluntarism. Human beings are understood as fundamentally free agents whose choices determine the course of their lives. Structures, institutions, and environments may influence action, but they do not define it. The will remains primary.

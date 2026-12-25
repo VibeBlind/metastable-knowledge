@@ -1,3 +1,5 @@
+#when-symbols-begin-to-strive
+
 Projection between domains is usually described as a conceptual operation: one domain is expressed in the terms of another, with some distinctions preserved and others collapsed. In many practices, this projection is informal. It relies on interpretation, social repair, and tolerance for ambiguity. Compilers are interesting because they remove all of that latitude.
 
 A compiler is projection under hostile conditions.

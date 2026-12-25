@@ -1,3 +1,5 @@
+#research-candidate
+
 Conditioning is often divided into two categories. One is treated as legitimate science. The other is dismissed as superstition. Behavioral conditioning belongs to the first category. What is often called manifestation belongs to the second. The difference appears to be epistemic. In practice, it reflects something else.
 
 The underlying mechanisms are the same. Both rely on selective attention, expectation-driven perception, reinforcement, and habit formation. Human cognition does not passively record the environment. It filters and organizes experience according to learned relevance. What differs is not how the system changes, but who defines the targets and the criteria for success.

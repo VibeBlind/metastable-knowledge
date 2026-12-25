@@ -1,3 +1,5 @@
+#power-without-a-master
+
 Discussions of power often collapse persuasion, coercion, and normalization into a single continuum. Something persuades if it convinces, coerces if it threatens, and normalizes if it quietly aligns. This vocabulary is familiar, but it obscures what actually distinguishes these mechanisms at the structural level. The difference is not intensity, visibility, or moral tone. It is where intervention occurs in the machinery of evaluability and correction.
 
 The distinction becomes clear once power is treated as constraint engineering rather than influence.

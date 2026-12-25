@@ -1,3 +1,5 @@
+#alienation-and-confinement
+
 Consider the statement, "The door is accessible."
 
 A person approaches it carrying a box, discovers that it opens toward them, and waits for someone else to arrive.

@@ -1,3 +1,5 @@
+#the-limits-of-correction
+
 When I was describing this project to my friends a common confusion was to treat constraint as a synonym for reality itself. To say that it’s just “the world” with another name. I won’t deny that is where the idea originated, but that collapses two different roles.
 
 “Reality” here names whatever is the case, independent of any particular representational arrangement. It is a placeholder, not a description. Nothing that follows tries to characterize that substrate in itself.

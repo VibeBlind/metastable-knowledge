@@ -1,3 +1,5 @@
+#the-limits-of-representation
+
 Every domain that works does so by narrowing.
 
 It binds some distinctions tightly enough that they can be repeated, compared, and corrected. It leaves other distinctions unbound. That narrowing is not a flaw. It is what makes evaluability possible at all.

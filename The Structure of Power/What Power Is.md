@@ -1,3 +1,5 @@
+#power-without-a-master
+
 Power is usually described in the language of force, authority, or influence. States have power because they have armies. Institutions have power because they can punish. Individuals have power because they can persuade, threaten, or compel. These descriptions are not wrong, but they are incomplete. They mistake instruments for structure.
 
 Power is not force. Power is not violence. Power is not even control in the everyday sense. Those are mechanisms through which power sometimes operates. They are not what power is.

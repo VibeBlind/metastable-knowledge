@@ -1,3 +1,5 @@
+#justice-without-moral-closure
+
 Accounts of power often rely on villains. Someone intends harm. Someone issues orders. Someone benefits at the expense of others. This framing is emotionally satisfying, and sometimes accurate, but it systematically misses the most common way power operates in complex systems.
 
 Effective power rarely feels oppressive from the inside because it does not need to announce itself as power at all.

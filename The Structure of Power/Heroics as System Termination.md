@@ -1,3 +1,5 @@
+#the-visibility-trap
+
 Not all heroics aim to restore a system to health. Some aim to end it.
 
 This occurs when a system’s correction pathways are so compromised that harm cannot be meaningfully interrupted without dismantling the system itself. In such cases, attempting reform from within only stabilizes the harm. The system continues to function precisely because deviation is successfully absorbed.

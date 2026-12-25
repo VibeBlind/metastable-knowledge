@@ -1,3 +1,5 @@
+#the-visibility-trap
+
 People like to think they reward what matters.
 
 They usually reward what they can see.

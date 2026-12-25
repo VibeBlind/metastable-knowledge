@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 The word “object” almost always pulls discussion in the wrong direction. It triggers arguments about what is ultimately real, what exists independently, what is mind-dependent or mind-independent. None of that helps here. This project is not trying to decide what exists. It is trying to say what has to be in place for anything to be evaluable at all inside a domain.
 
 At this level, “object” names a role, not a metaphysical category. An object is whatever a domain can hold steady enough to track, compare, and correct using its own frame.

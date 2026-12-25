@@ -1,3 +1,5 @@
+#metastable-knowledge
+
 A practice is not a habit and not a vibe. It is a way of keeping something stable over time.
 
 At the level this project cares about, a practice is a maintained pattern of operations and correction. It is what keeps distinctions from drifting when the carrier is finite, the environment changes, and participants come and go.

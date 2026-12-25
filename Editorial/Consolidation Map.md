@@ -28,9 +28,11 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **03.04** [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
 - **03.05** [[The Structure of Power/Power and Will|Power and Will]]
 - **03.06** [[The Ontology of Striving]]
+- **03.07** [[Will]] (placeholder)
 
 ## 4. Truth, Knowledge, and Being
 
+- **04.00** [[Metastable Knowledge/Preface|Preface]]
 - **04.01** [[Metastable Knowledge/Truth as a Limit Concept|Truth as a Limit Concept]] (anchor)
 - **04.02** [[Machines of Knowing/Truth, Knowledge, and the Cost of Correction|Truth, Knowledge, and the Cost of Correction]]
 - **04.03** [[Metastable Knowledge/The Diagnostic of Evaluability|The Diagnostic of Evaluability]]

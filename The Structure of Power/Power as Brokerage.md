@@ -1,3 +1,5 @@
+#power-without-a-master
+
 An individual can be powerful without commanding authority, owning resources, or exercising force. Their power comes from position, not possession. More precisely, it comes from brokerage. A broker is powerful because they sit where multiple correction pathways converge and can be rerouted.
 
 This is why “strings to pull” is not primarily about charisma, trust, or moral debt. It is about low-friction routing. The broker can move a situation onto a pathway where outcomes are cheaper, faster, or more predictable. Calling in a favor is not persuasion and it is not coercion. It is a shortcut through correction machinery that would otherwise be expensive, slow, or uncertain.

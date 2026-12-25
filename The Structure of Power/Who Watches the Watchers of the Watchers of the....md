@@ -1,3 +1,5 @@
+#institutions-legitimacy-and-social-repair
+
 Oversight is usually framed as a moral safeguard. Someone watches. Someone reviews. Someone ensures that power is used correctly. When failure occurs, the diagnosis follows a familiar pattern. The wrong people were appointed. Oversight was weak. The watchers were captured, corrupt, or negligent.
 
 This framing assumes the problem is character.

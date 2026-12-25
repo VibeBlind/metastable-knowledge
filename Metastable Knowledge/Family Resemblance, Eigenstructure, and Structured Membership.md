@@ -1,3 +1,5 @@
+#research-candidate
+
 Some kinds of stability do not come from fixed boundaries.
 
 In earlier sections, we saw that domains operate by selecting which distinctions to stabilize under correction. That selection produces focus, resolution limits, and a non-empty beyond. But selection alone does not explain how domains hold together when no single feature remains invariant—when what is being tracked is messy, multi-dimensional, and constantly shifting.

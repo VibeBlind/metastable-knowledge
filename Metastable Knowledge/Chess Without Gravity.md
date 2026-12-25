@@ -1,3 +1,5 @@
+#research-candidate
+
 The distinction between abstract and operational domains can feel thin when discussed in isolation. It becomes unavoidable when a practice survives the loss of what once seemed like essential physical structure. A clean way to force that distinction to carry weight is to examine a case where the carrier changes dramatically while the practice remains intact. Chess provides such a case, not because it is simple, but because it is unforgiving. If the analysis fails here, it will fail everywhere else.
 
 Consider over-the-board chess. The pieces are physical objects. They have mass, occupy space, fall under gravity, and collide when moved carelessly. Boards can be tipped. Pieces can be knocked over. Hands can slip. None of this, however, is routed through the evaluative machinery of the game.

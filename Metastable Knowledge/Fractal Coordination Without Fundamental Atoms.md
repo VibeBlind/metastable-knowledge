@@ -1,3 +1,5 @@
+#being-process-and-organization
+
 Once units are understood as targets of coordination and correction, a familiar reflex needs to be disarmed. There is a strong temptation to assume that analysis must eventually bottom out in simple units, basic building blocks that are units in themselves, not because a practice treats them that way, but because reality does. That temptation is understandable. It promises a stopping point. But it does not survive contact with how domains actually operate.
 
 Domains stop decomposing not because they reach metaphysical atoms, but because they are finite. They have limited scale, limited capacity, and limited correction bandwidth. At some point, further distinctions cease to matter for the work the domain is doing. When that happens, decomposition stops. Not because there is nothing left to decompose, but because nothing further enters the correction loops that keep the domain running.

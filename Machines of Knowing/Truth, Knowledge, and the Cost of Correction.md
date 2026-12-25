@@ -1,3 +1,5 @@
+#truth-knowledge-and-being
+
 Within the framework of _Machines of Knowing_, truth and knowledge are not identical, and the difference between them is not merely philosophical. Truth names a relation between a claim and a state of affairs. Knowledge names an operational achievement: the ability of a system to keep a distinction usable under the kinds of pressure it cannot avoid.
 
 Traditional epistemology often collapses this distinction by treating knowledge as a stable state of possessing truth, typically supplemented by conditions such as justification or reliability. In that picture, once a belief satisfies the right criteria, it counts as knowledge more or less permanently. What that picture leaves unexamined is the environment in which knowing must persist. It describes knowledge as if nothing presses on it.

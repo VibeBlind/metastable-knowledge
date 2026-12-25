@@ -1,3 +1,5 @@
+#the-emergence-of-will
+
 Up to this point, correction has been treated as operating within a frame. Deviations are detected relative to maintained constraints, routed through established pathways, and repaired so the domain can continue to function within tolerance. This already rules out a common misunderstanding: correction does not require intention, deliberation, or a designer standing outside the system. It is a structural feature of how stability is maintained under constraint.
 
 However, a second misunderstanding remains possible if it is not addressed explicitly. One might think that while domains can correct deviations, the structure of correction itself must either remain fixed, drift unintentionally, or be redesigned from outside. On that picture, meaningful reconfiguration would require agency, while purely structural systems would be limited to maintenance or decay.

@@ -1,5 +1,7 @@
 # Alienation
 
+#alienation-and-confinement
+
 A musician hears an old recording of herself and barely recognizes the person playing.
 
 Another hears a recording she still loves. For the past fifteen years, every invitation she has received to perform has been conditional upon reproducing it as closely as possible.

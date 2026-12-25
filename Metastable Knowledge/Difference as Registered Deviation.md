@@ -1,3 +1,5 @@
+#the-limits-of-correction
+
 Identity and sameness tend to attract attention first. We ask how something can be the same again, how it can persist, how it can be re-identified. But those questions only make sense because something else is already in play. Difference.
 
 Difference, in this framework, is not a primitive. It is not a thing in the world. It is not contrast in the abstract. Difference is what shows up when something fails to line up with what a domain is trying to hold stable.

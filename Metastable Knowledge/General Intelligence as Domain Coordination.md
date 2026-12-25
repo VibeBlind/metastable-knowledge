@@ -1,3 +1,5 @@
+#machines-of-knowing
+
 Discussions of general intelligence often begin with the wrong image. They imagine a single system that knows everything, reasons about anything, and performs all tasks with roughly human flexibility. On this picture, specialization is a limitation to be overcome. Generality means replacing many narrow tools with one universal mind.
 
 That picture is likely mistaken.

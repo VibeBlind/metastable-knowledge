@@ -1,4 +1,4 @@
-#epistemology #ethics #metastable-knowledge
+#epistemology #ethics #metastable-knowledge #justice-without-moral-closure
 
 **Related concepts**  
 [[Moral Judgment]] · [[Reification]] · [[Corrigibility]] · [[Symbolic Reduction]]
