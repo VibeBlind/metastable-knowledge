@@ -177,7 +177,97 @@ A reconstructed agent is more complex than a reconstructed melody because its in
 
 The preservation of a pattern may make several continuities possible. It does not guarantee the survival of every process that previously constituted it.
 
-## IX. The Observer and the Symbolic Self
+## IX. The Convergence of the Self
+
+We have imagined a single history branching into two subsequent lives.
+
+What happens if we turn the question around?
+
+Consider a variation on *Frankenstein*. A living being is assembled from the remains of several people. It opens its eyes for the first time.
+
+For whom is this the first time?
+
+If all that has been inherited from each person is a portion of their body, we have very little reason to suppose that several people are now looking out through the same pair of eyes. We have already allowed that the constituents of an amalgam can survive the dissolution of the particular unison in which they previously participated.
+
+Let us make the difficulty considerably greater.
+
+Suppose that two of the people whose remains were used to compose this being had known one another. Both had been present on the afternoon of a particularly unpleasant argument. The being that awakens remembers the occasion from both sides of the table.
+
+It remembers the considerable effort it took to say something cruel.
+
+It also remembers waiting for an apology.
+
+Each recollection arrives with the peculiar familiarity ordinarily expressed by saying, *I was there.*
+
+We could ask which recollection is genuine. Let us grant that both have been inherited through the actual histories of the people concerned. We could ask which of the two people contributes more to the subsequent organization. Let us suppose that we have as little reason to privilege one as the other.
+
+Now someone enters the room and opens a window.
+
+Who feels the cold air?
+
+It is tempting to say that the two people are now sharing an experience. Yet the word *sharing* conceals the very difficulty we are attempting to examine.
+
+The two people shared an afternoon. Each could go home with an entirely different understanding of what had occurred. If two subjects remain present in the new amalgam, each may feel the cold and wonder what the other is thinking. If a single subject has emerged, the recollections of both lives have become available within one experience.
+
+In the latter case, who remains to share it with whom?
+
+The difficulty concerning numerical identity survives the reversal of the branch. If the being at the window is numerically identical to each of the two people at the table, then the two people at the table must have been numerically identical to one another.
+
+We began by stipulating that they were distinct.
+
+At most one of them could be identical to the being at the window. Whether either is, and whether a new subject has emerged through their convergence, remain further questions.
+
+There is nevertheless something we can say about the new experience. In the case of a single subject, the recollection of having been wounded can now alter the recollection of what it took to inflict the wound. A relationship that once required the participation of two people can enter into the deliberation of one.
+
+Perhaps the most peculiar inheritance of this amalgam would be the desire to apologize.
+
+## X. Can a Being Cease and Begin Again?
+
+Let us remove every other person from the experiment.
+
+A person dies. Their body remains where it is. Some time later, suppose we are able to restore the coordination through which that body lived. The person sitting up in the room recognizes us and asks how long we have been standing there.
+
+Did someone cease to exist and subsequently exist again?
+
+I intend this as a question about the possibility of an interval in a being's existence. We can stipulate that the organism ceased to function as a living whole and that the conditions of its revival were subsequently brought about from elsewhere. Whether the person persisted through that interval is precisely what we have yet to establish.
+
+The difficulty is easily lost if we reason backward from the success of the revival.
+
+We discover that the person can return. We conclude that whatever returned must have been present all along. Yet there is a difference between retaining the capacity to resume an activity and retaining enough of a history for someone to reconstruct that capacity after it has been lost.
+
+Consider the dormant seed again. Now imagine a seed so thoroughly damaged that the organization through which it could germinate has been destroyed. Someone subsequently repairs it using what remains of its structure as a guide. We have added a history of destruction and repair to an example that previously required only an account of dormancy.
+
+Calling the entire interval dormancy would conceal what the repair accomplished.
+
+There is an equally serious difficulty in the other direction. If we insist that any cessation of the activity constituting an individual necessarily ends that individual forever, we have settled the question by including uninterrupted existence in our criterion of identity.
+
+What reason have we for requiring it?
+
+Suppose we leave the room after the death and return in time to witness the revival. From our perspective there has been an interval during which the body was a corpse. From the perspective of the person who awakens, the last word spoken before the interruption may appear to have been followed immediately by the first word spoken afterward.
+
+For us the wait may have occupied years. For the person in the bed there may have been no experience of waiting at all.
+
+The absence of a felt interruption tells us very little about what persisted while there was no experience. Something similar could be said by a successor who inherited the final recollection of the person who died.
+
+We ought to distinguish two claims about the body before us.
+
+*This body was living, ceased to live, and lives again.*
+
+*The person who was here before the cessation is here again.*
+
+The first claim belongs to the conditions of the experiment. The second requires an account of what could connect two periods of a life strongly enough for them to belong to one individual.
+
+One candidate is the particular history of the repair. Imagine that a scar on the hand remains because the very tissue injured in childhood entered into the subsequent revival. In another room an identical scar has been produced from a photograph. The difference between the two scars concerns what happened during the interval. It can survive a perfect resemblance at either end.
+
+How much of the person can be followed across the interval in the way we have followed the scar?
+
+I see no contradiction in allowing that the existence of a being might be intermittent. The harder task is to explain why a particular history of reconstruction should count as the return of that being, especially when parts of the same history could be inherited by several successors or converge with the histories of several predecessors.
+
+A corpse makes the question unusually intimate. We can stand beside it, point to the hand we held yesterday, and ask whether we will ever hold that hand again.
+
+We may have an answer to the question about the hand long before we have an answer about the person.
+
+## XI. The Observer and the Symbolic Self
 
 Although the coherence of an organization need not depend upon its recognition by an observer, our knowledge of that coherence is necessarily incomplete.
 
@@ -197,7 +287,7 @@ This is a consequence of the symbolic reduction through which knowledge becomes 
 
 The question of who someone is may be settled for the purposes of a relationship long before it is settled as a question of ontology.
 
-## X. Returning Without Having Remained
+## XII. Returning Without Having Remained
 
 The preceding distinctions suggest that we should separate at least four kinds of persistence.
 
@@ -209,6 +299,8 @@ The preceding distinctions suggest that we should separate at least four kinds o
 These forms of continuity can overlap. They need not be identical, and none should be presumed sufficient to establish all the others.
 
 An organization can retain its historical continuity while replacing much of its matter. A pattern can be reproduced without continuing the particular process in which it was previously realized. An apparent continuity of personal expression may be maintained without establishing experiential continuity.
+
+These relations can branch, as when several successors inherit a common history. They can converge, as when several histories participate in the formation of a single subject. They can also differ in what, if anything, carries them across an interruption. The continuity of the body through a period of death and the possible return of the person are distinct claims even when we are pointing to the same bed.
 
 The distinctions do not divide reality into four independent substances. They identify different relations within becoming itself.
 
@@ -222,7 +314,7 @@ A reconstructed process may inherit its predecessor without being numerically id
 
 There is no contradiction in acknowledging these continuities while declining to describe them as the persistence of an uninterrupted subject.
 
-## XI. Toward a Metastable Account of the Self
+## XIII. Toward a Metastable Account of the Self
 
 The self should not be understood as a thing that stands outside its own becoming and possesses the history through which it passes. It is a metastable organization in which the effects of preceding participation remain active within present participation.
 
