@@ -34,6 +34,10 @@ The chapter draws on 01.01 through 01.06. The interlude develops 01.07 and leads
 
 ## 3. The Emergence of Will
 
+**Merged chapter** [[Manuscript/03. The Emergence of Will|The Emergence of Will]]
+
+### Source drafts
+
 - **03.01** [[The Emergence of Collective Will|The Emergence of Collective Will]] (anchor)
 - **03.02** [[Metastable Knowledge/Endogenous Reconfiguration Without Will|Endogenous Reconfiguration Without Will]]
 - **03.03** [[Emergence of Mind/Will Within Structure|Will Within Structure]]
