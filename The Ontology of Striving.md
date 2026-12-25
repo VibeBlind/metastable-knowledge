@@ -1,5 +1,3 @@
-# The Ontology of Striving
-
 ## I. The Grammar of Becoming
 
 Consider a jump.

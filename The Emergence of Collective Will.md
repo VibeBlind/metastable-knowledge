@@ -1,4 +1,3 @@
-
 *Striving, sacrifice, and the formation of higher-order agency*
 
 ## I. The Problem of the Collective

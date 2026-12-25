@@ -1,5 +1,3 @@
-# The Symbolic and the Real
-
 ## I. The Lion
 
 Consider the lion.

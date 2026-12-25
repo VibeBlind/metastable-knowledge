@@ -1,5 +1,3 @@
-# Alienation and Confinement
-
 ## I. An Accurate Description
 
 Consider two programmers.

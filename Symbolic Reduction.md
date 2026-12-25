@@ -1,5 +1,3 @@
-# Symbolic Reduction
-
 Two people leave a meeting at precisely the same time.
 
 One has finished speaking. The other has spent the preceding hour attempting to speak.

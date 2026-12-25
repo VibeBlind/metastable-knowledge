@@ -1,4 +1,3 @@
-# Moral Judgment
 
 Someone has been accused of humiliating an apprentice in front of a workshop.
 
