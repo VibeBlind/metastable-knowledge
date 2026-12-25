@@ -6,6 +6,10 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 
 ## 1. Being, Process, and Organization
 
+**Merged chapter** [[Manuscript/01. Being, Process, and Organization|Being, Process, and Organization]]
+
+### Source drafts
+
 - **01.01** [[Metastable Knowledge/What Counts as a Unit|What Counts as a Unit]] (anchor)
 - **01.02** [[Metastable Knowledge/System as Running Whole|System as Running Whole]]
 - **01.03** [[Metastable Knowledge/Metastability as the Normal Mode|Metastability as the Normal Mode]]
