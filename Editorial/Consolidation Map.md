@@ -8,6 +8,10 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 
 **Merged chapter** [[Manuscript/01. Being, Process, and Organization|Being, Process, and Organization]]
 
+**Interlude** [[Manuscript/01a. The Horizon and the Rig|The Horizon and the Rig]]
+
+The chapter draws on 01.01 through 01.06. The interlude develops 01.07 and leads into Group 02.
+
 ### Source drafts
 
 - **01.01** [[Metastable Knowledge/What Counts as a Unit|What Counts as a Unit]] (anchor)
@@ -172,6 +176,13 @@ These are not deletion instructions. Preserve their histories and revisit when s
 - [No Timeless Self - Presence Requires Change](../Emergence%20of%20Mind/No%20Timeless%20Self%20-%20Presence%20Requires%20Change.md)
 - [Chess Without Gravity](../Metastable%20Knowledge/Chess%20Without%20Gravity.md)
 - [The Power of Networks](../The%20Structure%20of%20Power/The%20Power%20of%20Networks.md)
+
+## Editorial principles for consolidation
+
+- Remove repeated explanations and retain arguments that establish distinct claims.
+- Preserve definitions, objections, qualifications, and examples that illustrate different mechanisms.
+- Write transitions that show why the next question follows. Give a substantial independent argument its own space when it interrupts the chapter.
+- Let the argument determine the length. Review each merged chapter against its source drafts before considering it complete.
 
 ## Additional notes
 
