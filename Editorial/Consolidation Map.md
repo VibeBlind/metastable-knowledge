@@ -24,6 +24,10 @@ The chapter draws on 01.01 through 01.06. The interlude develops 01.07 and leads
 
 ## 2. Continuity Without Identity
 
+**Merged chapter** [[Manuscript/02. Continuity Without Identity|Continuity Without Identity]]
+
+### Source drafts
+
 - **02.01** [[Continuity Without Identity|Continuity Without Identity]] (anchor)
 - **02.02** [[Metastable Knowledge/Identity as a Tracked Achievement|Identity as a Tracked Achievement]]
 - **02.03** [[Metastable Knowledge/Names, Reference, and Sameness as Maintenance Problems|Names, Reference, and Sameness as Maintenance Problems]]
@@ -182,7 +186,7 @@ These are not deletion instructions. Preserve their histories and revisit when s
 - Remove repeated explanations and retain arguments that establish distinct claims.
 - Preserve definitions, objections, qualifications, and examples that illustrate different mechanisms.
 - Write transitions that show why the next question follows. Give a substantial independent argument its own space when it interrupts the chapter.
-- Let the argument determine the length. Review each merged chapter against its source drafts before considering it complete.
+- Let each section run as long as its argument requires. A question may take a paragraph, while an objection may need several pages. Avoid equalizing section lengths. Review each merged chapter against its source drafts before considering it complete.
 
 ## Additional notes
 
