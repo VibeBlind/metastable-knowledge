@@ -50,6 +50,18 @@ As systems scale, feedback loops multiply and interfere. Local regulation can un
 
 At that point, regulation itself becomes something that must be regulated.
 
+Consider a maintenance office that reports the time taken to restore service. A field crew closes a ticket once the equipment is running again. The office computes the interval between the opening and closing of each ticket. A director uses the result to decide where another crew is needed.
+
+Eventually the crews are instructed to close a ticket when they transfer a job to a specialist. The specialist starts a second ticket. Both crews may now report considerably shorter intervals while the customer waits just as long.
+
+When interface frames drift, whole organizations can remain internally coherent while losing contact with their stated goals, because the signals that would indicate failure have silently changed meaning.
+
+In this case the interface is an agreement about what a closed ticket tells the next person. The crews know exactly what changed. The director can remain entirely unaware of it. Acting on the reported improvement, she may transfer a crew away from the very district in which people have been waiting longest.
+
+One way to discover the difficulty is to follow a single interruption of service across the transfer. How many clocks did the office stop and restart while the customer's clock continued to run?
+
+That comparison gives [[The Frame Inventory]] a practical use. It also tells us where to look for the consequences of the director's decision.
+
 This is where cybernetics begins to shade into systems theory. A single loop is manageable. A network of loops interacting across scales produces behavior that no single controller oversees. Stability becomes emergent, and failure becomes harder to diagnose.
 
 The lesson is not pessimistic. It is clarifying.

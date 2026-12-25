@@ -250,6 +250,36 @@ The person receiving the report may have no reason to suspect that the answer to
 
 The same sentence can continue arriving every morning long after the last person authorized to approach the river has retired.
 
+### The Background of Meaning
+
+Efficient systems push structure out of the message and into the background.
+
+Suppose the observer upstream sends a single word each morning.
+
+*Clear.*
+
+How much has been communicated?
+
+To someone recently employed at the crossing, the word might describe the appearance of the water. To the person who has been operating the ferry for thirty years, it means that someone has passed beneath the bridge at dawn and found the channel free of debris.
+
+The ferryman starts the engine.
+
+Consider what had to be accomplished before an instruction of such extraordinary brevity became possible. Someone had to settle which stretch of water was to be examined, how recently, by whom, and what size of obstruction warranted the interruption of a crossing. The ferryman had to acquire some reason to believe that an examination had actually occurred.
+
+The more efficiently a symbol communicates, the more it may depend upon structure that the symbol itself does not contain.
+
+Now suppose the observer retires. The instructions left for the replacement read, "Report whether the water is clear."
+
+The replacement takes a sample every morning and holds it up to the light.
+
+The first several weeks may pass without incident. The weather is good. The river is low. Both observers would have sent precisely the same word on every one of those mornings.
+
+What has the uneventful passage of the ferry confirmed?
+
+We can preserve the expression, the regularity of its transmission, and even a history of successful crossings while losing the relationship that made the expression a reason to cross.
+
+The difficulty of inheriting knowledge occasionally consists in discovering what our predecessors had become sufficiently familiar with to leave unsaid.
+
 ## VIII. The Abstraction and the Model
 
 Consider a map of the river.
@@ -351,6 +381,16 @@ Successful communication can produce a thought that neither participant possesse
 The relationship between reduction and emergence has now become reciprocal. We reduce an activity to a form capable of entering another situation. Its participation in that situation makes possible an activity exceeding what was transmitted.
 
 The reader may already have done considerably more with the lion than I intended.
+
+### The Limits of Precision
+
+Imagine the new observer responding to the ferryman's complaint by explaining, with considerable care, how the clarity of the sample was measured.
+
+When frames diverge, adding precision inside one frame produces outputs that look increasingly alien or irrelevant inside the other. Precision can become a form of non-communication when the background contract is not shared.
+
+The ferryman could ask for a more accurate measurement. He might learn considerably more by asking what the observer would have to see in order to tell him to leave the boat tied up.
+
+This is the question pursued in [[The Diagnostic of Disagreement]].
 
 ## XI. When a Description Acquires Authority
 

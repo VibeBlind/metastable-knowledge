@@ -14,9 +14,11 @@ The beyond is not “unknown reality” as a metaphysical object. It is the unbo
 
 The beyond is encountered operationally. It shows up where internal correction stops helping without a change of frame. Adjusting content no longer restores coherence. Revising procedures only displaces the problem. At that point the domain meets something it cannot resolve from within. That encounter marks the boundary of the frame.
 
-This structure reappears across fields that share almost nothing except finitude.
+Consider a rule book small enough for me to reproduce in its entirety. I can include a procedure for checking, line by line, whether a proposed move conforms to the rules. Have I thereby acquired a procedure for deciding the truth of every assertion I can express in the language of the book?
 
-Gödel showed that any sufficiently expressive formal system contains true statements that cannot be proven within that system. Tarski showed that a language cannot contain its own truth predicate without contradiction; truth must be defined from a meta-language. Shannon showed that no encoding scheme can exceed the capacity of a noisy channel. These are demonstrations of non-closure. Once representation is sufficiently powerful, it necessarily leaves something outside its own reach.
+The first procedure concerns conformity to a specification. The second concerns truth. To pass from one to the other requires an argument. The ability to check a derivation alone supplies no such argument.
+
+There is a similar gap between a limit on formal proof and a claim about what every institution must leave outside its records. The existence of the latter limit in a particular practice can often be demonstrated directly. Find two cases the practice records identically and show where their difference matters to a judgment the practice undertakes to make. [[The Frame Inventory]] gives a way of doing this.
 
 Physics exhibits a related limit once measurement becomes representationally significant. Einstein treated quantum limits as provisional: measurement involves interaction, interaction disturbs, and a deeper description could in principle recover what is lost. Bohr rejected the assumption behind that hope. Terms like “position” and “momentum” become meaningful only within specific experimental arrangements, and the conditions required to make one distinction sharp undermine the conditions required to make the other sharp. Complementarity names this loss of simultaneous evaluability. The limit arises from the necessity of focus, not from reality becoming vague.
 

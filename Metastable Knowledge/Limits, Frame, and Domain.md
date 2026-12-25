@@ -36,7 +36,7 @@ And then there is the beyond. The beyond is also the limits, but seen from the o
 
 This also explains why some disagreements never converge. People argue about content while silently disagreeing about the frame. They disagree about what would count as a correction, as that would imply a “correct”, or even what counts as the same token again. In that situation, more evidence will not fix it, because the evaluative background is mismatched. You can keep throwing facts into the room forever and still never land the plane.
 
-There is a formal echo of this that is worth keeping in the back of your mind, even if you do not care about logic. Gödel showed that a sufficiently expressive system can’t close over all of its own truths from within itself. Tarski showed that truth for a language can’t be defined inside that same language without stepping up a level. I am not importing their proofs. I am pointing at the rhyme. Once a system is expressive enough to talk about itself, it encounters a limit it cannot resolve within its own frame.
+There is a difference between writing down the conditions under which a rule should be applied and establishing that those conditions obtain on this occasion. A procedure can specify every step of a calibration. Whether the instrument on my bench underwent it this morning is a further question. I can add a record of the calibration. Now I can ask which instrument the record belongs to. Each inquiry has a possible answer. The earlier answer alone did not settle the later question.
 
 That brings me to the assertion bit, which I want to keep as a quote because it is the rule that prevents this from turning into a view from nowhere.
 
@@ -44,11 +44,19 @@ _**“No claim can extend beyond the distinctions and correction pathways that m
 
 If you keep that in mind, a lot of weird writing habits stop making sense. You can’t legitimately claim that your frame applies outside the conditions that let you track and correct anything in the first place. When you try, you are not getting bolder truths. You are receiving statements that can’t be verified by the machinery you rely on. This also clears up a confusion people have about certainty.
 
-In the abstract, 1+1=2 does not drift. But once you teach it, compute it, write it, or apply it, it becomes part of an operational practice. Tokens get miscopied. Floating point errors compound. Rules get misapplied. Correction routines fail. Even basic math becomes something you maintain in the world, not just something you contemplate.
+It helps to distinguish two senses in which we speak of a domain.
 
-That difference between abstract and operational matters is everywhere. An abstract domain is an inert specification. It does not degrade. It does not misfire. It does not slowly drift because the people running it are tired and the tooling has gotten sloppy. An operational domain is the same specification running in a finite carrier, under load, with noise, latency, limited storage, and real failure modes. Drift and breakdown live here.
+An **abstract domain** is a specification of a vocabulary, the distinctions it permits, the operations defined over them, and the criteria by which an application counts as correct.
 
-If you want a clean example of a frame shift that people misread as a content dispute, the Pluto reclassification is perfect. The measurements did not change. What changed were the anchoring rules for the category planet. The frame shifted. The classification domain was re-specified. Reality did not vote on the new definition, but reality still limited which definitions were workable and useful.
+A **realized domain** is a particular implementation of that specification in a practice or material system over time. I use *operational domain* when discussing the implementation at work.
+
+A constraint is **framed** to the extent that it figures among the operative criteria available to the practice. An **unframed constraint** is a condition on which the practice relies without having a procedure for evaluating it at the scale in question. What goes unexamined in one practice can be the principal object of inquiry in another.
+
+Two laboratories may adopt precisely the same specification for identifying samples. In one, the adhesive on the labels gives way in cold storage. The specification has undergone no alteration. The laboratory has lost the ability to say which result belongs to which sample.
+
+The adhesive was among the conditions of successful identification long before anyone thought of including a test of it in the protocol. The manufacturer may have been testing it for years.
+
+The converse possibility is equally important. We can hold the observations fixed and change what qualifies for membership in a category. Consider the reclassification of Pluto, discussed in [[Degradation and Drift]].
 
 Color categories show the same structure. [Red does not become yellow](https://www.vox.com/videos/2017/5/16/15646500/color-pattern-language). What changes are the frames a culture uses to carve and stabilize those categories? Variation here is not proof that the world is unstable. It is proof that different communities maintain different frames for drawing boundaries that still have to work under shared limits.
 

@@ -2,13 +2,15 @@ There is a persistent temptation in theory-building to look for a final frame: a
 
 The temptation is understandable. Disagreement is costly. Projection fails. Categories clash. It feels as though there must be some higher standpoint from which the mess could be resolved once and for all.
 
-That move is blocked by structural necessity. The obstacle is not skepticism or relativism. The obstacle is what a domain is.
+The proposal has two quite different ambitions. We might want a language in which participants can describe their respective standards. We might also want an authority capable of deciding, on the strength of those descriptions alone, which standard should govern every dispute.
 
-Any domain that does real work must be operational. It must run in some carrier, with finite scale, bounded capacity, and correction pathways that operate under load. That is what makes it a domain rather than an abstract wish. But the moment a domain is operational, it inherits the same limitations. It must focus. It must select which distinctions it can stabilize. It must leave other distinctions outside evaluation.
+Suppose a translator succeeds beyond all expectation. Every distinction available to either party is now intelligible to both. An engineer can explain exactly what would count as an acceptable interruption of service under a contract. A resident can explain exactly what an interruption of that duration would cost someone who works from home.
 
-This applies to metalanguages no less than to first-order languages. A language that claims to describe all domains is itself a domain. It stabilizes some distinctions and ignores others. It relies on enabling conditions it cannot fully bind into its own correction pathways. It has its own scale limits and its own failure modes.
+Which party ought to bear that cost?
 
-This is why metalanguages recurse. Any attempt to step outside all frames produces another frame. Any attempt to close over all domains produces another partial domain with its own beyond. There is no stable stopping point, not because reality is elusive, but because representation requires focus.
+We can make both claims available to a common inquiry and still owe one another an account of what should decide it. A metalanguage can succeed at its appointed task while leaving the demand for a final domain entirely unsatisfied.
+
+The objection has a limited reach. It gives us a reason to withhold the authority claimed for a common vocabulary. It leaves open how far our powers of translation might extend.
 
 The search for a Master Frame persists partly because disagreements are misdiagnosed. When two domains clash, it is tempting to think that one is missing the right facts, or using the wrong concepts, and that a more general vocabulary would settle the matter. But many disputes do not arise from missing information. They arise from mismatched scale, incompatible tolerances, or failed projection.
 
@@ -22,9 +24,9 @@ This is how convergence works without absolutism. Agreement across domains is me
 
 Constraints still bind. Domains still fail when pushed beyond their capacity. Some projections work better than others, and some claims collapse outside the narrow conditions that support them. Partiality does not imply arbitrariness. It implies cost.
 
-The conclusion is not that truth disappears. It is that there is no final domain in which all truth is settled at once. No frame escapes focus. No language closes over its own enabling conditions. No standpoint turns every disagreement into simple error.
+I know of no way to infer the finality of a domain from its success in settling the disputes we have so far managed to bring before it. The next dispute may concern the terms on which it was granted that authority.
 
-What remains is a plurality of domains, overlapping imperfectly, correcting one another through projection. Objectivity emerges from that interaction, not from its erasure.
+In the meantime we can ask which distinctions survive the passage between practices and which have to be learned anew. That is the work of [[Projection Between Domains]].
 
 
 <!-- editorial-related-articles:start -->

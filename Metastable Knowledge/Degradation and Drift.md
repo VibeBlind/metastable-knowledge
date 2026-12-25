@@ -28,11 +28,17 @@ This is why drift often survives scrutiny. If you audit the outputs by the inter
 
 That response pattern is common under load. When a domain is pressured—more scale, less time, higher stakes—it often narrows tolerances and sharpens internal metrics. This can increase local precision while reducing global correctness. Outputs become cleaner, faster, and more confident, even as their connection to the target degrades. The domain begins optimizing for what it can measure and enforce, because those are the only levers it still reliably controls. Precision rises. Robustness falls.
 
-Pluto is a clean canonical case because it shows drift-like confusion without needing any psychological story.
+Consider Pluto. A deliberate change in the criteria for calling something a planet offers a useful contrast with drift. We can take a single account of Pluto's orbit and ask how it would enter two different classifications. The disagreement about membership can survive agreement about every observation supplied in the exercise.
 
-The measurements did not change. Orbital parameters remained what they were. What changed were the classification criteria for “planet.” The frame of astronomical taxonomy was revised. If you treat the category as a direct mirror of the substrate, this looks like reality changing, or like someone discovering a hidden fact. If you treat the category as part of a maintained tracking regime, the situation is straightforward: the anchoring rules were substituted. Tokens remained well-formed, but the conditions of membership changed.
+Now imagine an archive that preserves a century of answers to the question, "How many planets are there in the solar system?"
 
-The instructive point is not the outcome. It is the structure. A domain can preserve internal coherence through a frame substitution. It can keep producing clean classifications. And yet the meaning of those classifications, and the identity conditions they imply, can change sharply. If you miss that, you interpret a frame event as a content event. You argue about “what Pluto really is” when what changed was what the practice treats as the criteria for the category.
+A change in the count might record a discovery. It might record a revision of the classification. If the archive keeps the number and discards the criteria in force when each answer was given, the two histories can become indistinguishable to a later reader.
+
+The astronomers may have tracked the revision with extraordinary care. The untracked change occurs in the practice that borrows their results.
+
+Pluto also shows why these shifts can feel political even when they are technical. The boundary of a category helps determine what gets counted, taught, celebrated, and remembered. A teacher who marks an old answer wrong has to decide whether the exercise concerns the present classification or the history of what someone could reasonably have been taught.
+
+For a related case in which a change of rule affects the authority of an earlier judgment, see [[Chess and the Forms of Change]].
 
 Degradation is what you see when a domain is still running but its distinctions are losing their grip. Drift is one of the main ways that loss happens without showing up as ordinary error. The next step is to keep the failure kinds separate when the strain deepens: error, drift, and dissolution do not differ by degree, and a practice that treats them as one problem will push on the wrong levers until the domain breaks.
 

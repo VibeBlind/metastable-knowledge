@@ -1,6 +1,6 @@
 # Editorial consolidation map
 
-Status: proposal for review. No manuscripts have been moved, rewritten, or deleted. Links point to existing source articles. An article may appear in multiple destinations where different arguments should be extracted rather than duplicated.
+Working proposal. Numbers indicate reading order within a group. The original file locations are preserved.
 
 This map groups the existing drafts into 14 main essays and one provisional essay. Each source has a group.article number (for example 03.02). Some sources belong to multiple groups. Numbers are editorial labels, not file renames. Ratings and publication decisions remain editorial judgments, not settled philosophical conclusions.
 
@@ -27,6 +27,7 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **03.03** [[Emergence of Mind/Will Within Structure|Will Within Structure]]
 - **03.04** [[Emergence of Mind/From Voluntarism to Infrastructure|From Voluntarism to Infrastructure]]
 - **03.05** [[The Structure of Power/Power and Will|Power and Will]]
+- **03.06** [[The Ontology of Striving]]
 
 ## 4. Truth, Knowledge, and Being
 
@@ -46,6 +47,7 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **05.05** [[Metastable Knowledge/Practice as Maintained Stability|Practice as Maintained Stability]]
 - **05.06** [[Metastable Knowledge/Deformation, Adaptation, Mutation, and Transformation|Deformation, Adaptation, Mutation, and Transformation]]
 - **05.07** [[Metastable Knowledge/Chess and the Forms of Change|Chess and the Forms of Change]]
+- **05.08** [[Metastable Knowledge/The Phenomenology of Knowing|The Phenomenology of Knowing]]
 
 ## 6. The Limits of Correction
 
@@ -56,6 +58,9 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **06.05** [[Metastable Knowledge/Self-Application and Non-Privilege|Self-Application and Non-Privilege]]
 - **06.06** [[Metastable Knowledge/Subject as Site of Correction|Subject as Site of Correction]]
 - **06.07** [[Metastable Knowledge/The Phenomenology of the Remainder - How Reality Appears to Finite Systems|The Phenomenology of the Remainder - How Reality Appears to Finite Systems]]
+- **06.08** [[Metastable Knowledge/The Frame Inventory|The Frame Inventory]]
+- **06.09** [[Metastable Knowledge/The Diagnostic of Disagreement|The Diagnostic of Disagreement]]
+- **06.10** [[Corrigibility]]
 
 ## 7. Machines of Knowing
 
@@ -75,6 +80,8 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **08.04** [[Metastable Knowledge/Horizon and Beyond|Horizon and Beyond]]
 - **08.05** [[Metastable Knowledge/Operational Domains, Finitude, and Focus|Operational Domains, Finitude, and Focus]]
 - **08.06** [[Metastable Knowledge/On Models That Assume the Ground Is Still|On Models That Assume the Ground Is Still]]
+- **08.07** [[The Symbolic and the Real]]
+- **08.08** [[Symbolic Reduction]]
 
 ## 9. When Symbols Begin to Strive
 
@@ -102,6 +109,9 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **11.04** [[The Structure of Power/Out of Touch Untouchables|Out of Touch Untouchables]]
 - **11.05** [[Emergence of Mind/The Locus of Intervention|The Locus of Intervention]]
 - **11.06** [[The Structure of Power/Power and Time|Power and Time]]
+- **11.07** [[Alienation and Confinement]]
+- **11.08** [[Alienation]]
+- **11.09** [[Reification]]
 
 ## 12. The Visibility Trap
 
@@ -119,6 +129,7 @@ This map groups the existing drafts into 14 main essays and one provisional essa
 - **13.04** [[The Structure of Power/Malice, Virtue, and the Problem of Villains|Malice, Virtue, and the Problem of Villains]]
 - **13.05** [[The Structure of Power/Power Without Heros or Villains|Power Without Heros or Villains]]
 - **13.06** [[The Structure of Power/Mob Power|Mob Power]]
+- **13.07** [[Moral Judgment]]
 
 ## 14. Institutions, Legitimacy, and Social Repair
 
@@ -158,7 +169,7 @@ These are not deletion instructions. Preserve their histories and revisit when s
 
 ## Additional notes
 
-- The existing empty root files are placeholders, not finished essays. Do not overwrite them automatically.
+- For the trilogy, read [[The Ontology of Striving]], [[The Symbolic and the Real]], then [[Alienation and Confinement]].
 - The draft map is intentionally overlapping, especially on freedom, moral authority, and institutional power.
 - Check all source links and resolve any naming or path changes before executing the consolidation.
 - Next step is to decide the final thesis and scope of each destination essay, then move text in reviewed pull requests.

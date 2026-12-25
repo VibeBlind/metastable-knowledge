@@ -12,40 +12,35 @@ From there, several kinds of alteration become visible.
 
 Deformation is reversible without internal revision. Fix the board, improve the interface, clean the pieces, reduce lag. The practice continues as before.
 
-**Adaptation** occurs when the carrier imposes persistent pressures that are accommodated by modifying procedures while preserving the same constraints. Timers added to tournament chess are an adaptation. Touch-move rules are an adaptation. Online interfaces that highlight legal moves or prevent illegal ones are adaptations. Nothing about what counts as a legal position changes, but how deviation is prevented, detected, or corrected is altered to suit the carrier.
+**Adaptation** occurs when the carrier imposes persistent pressures that are accommodated by modifying procedures while preserving the same constraints. Online interfaces that highlight legal moves or prevent illegal ones are adaptations. Nothing about what counts as a legal position changes, but how deviation is prevented, detected, or corrected is altered to suit the carrier.
 
 Adaptation changes enforcement architecture, not the domain’s identity. The practice remains continuous with itself, but its maintenance becomes cheaper or more reliable under new conditions.
 
-**Mutation** occurs when constraints are revised from within while the practice still presents itself as a version of the same game. Chess variants illustrate this directly. Allowing castling through check, altering promotion rules, changing board size, or adding new piece types mutates the constraint set. The practice no longer instantiates standard chess, but it remains recognizably chess-like because many constraints are inherited and only some are altered.
+**Mutation** begins when a departure becomes a persistent feature of play without being acknowledged in the standard by which play is judged. Imagine that a chess program permits a king to castle through an attacked square. Its regular players become accustomed to the possibility. Eventually they construct positions in which they rely upon it. The published rules continue to forbid the move.
 
-Mutation produces a new domain descended from the old one. Correction still functions, but it now enforces a revised frame. The game can still be evaluated, but not by the same standards as before.
+What began as a defect has entered into the education of the players.
 
-This is where internal revision becomes visible. The practice decides—explicitly or implicitly—that some constraints are no longer binding, while others remain non-negotiable. The domain changes without collapsing.
+**Transformation** becomes possible when the discrepancy is taken up as a question about the standard itself. The club might repair the program and offer to replay affected games. It might instead establish a variant in which the move is explicitly legal. It can specify the date of adoption, amend the rule book, and teach newcomers how the variant differs from ordinary chess.
 
-**Transformation** occurs when the constraint structure no longer supports the same evaluative space at all. If turn-taking is abandoned, if piece identity dissolves, if the board no longer partitions space discretely, if “winning” ceases to be defined, or if the same pieces are repurposed to play a different game such as checkers, the practice ceases to be chess in any meaningful sense. At that point, correction no longer routes deviations back to a stable frame. What remains may still involve boards and pieces, but the domain itself has dissolved.
+The first response repairs enforcement. The second revises what is to be enforced.
 
-Transformation is not revision. It is loss of continuity. The original domain no longer exists, even if some of its materials or symbols persist.
+## Domain succession
 
-Seen together, these distinctions clarify what kind of change is occurring in any practice:
+Imagine that the club adopts the variant and that the following morning someone appeals a loss from the previous season.
 
-- Deformation stresses a domain without revising it.
-    
-- Adaptation modifies how constraints are enforced so the domain can persist.
-    
-- Mutation revises constraints while preserving lineage.
-    
-- Transformation dissolves the domain by breaking evaluability.
-    
+Which rule governs the appeal?
 
-Chess is valuable here because the boundaries are sharp. We can say with confidence when a game is badly played, unusually enforced, variant chess, or no longer chess at all. That confidence comes from the clarity of its maintained constraints.
+The club has persisted. The players have persisted. The program may be running precisely the same code it ran yesterday. Yet the authority under which yesterday's move could be challenged has undergone a considerable alteration.
 
-The general lesson is not about games. It is about domains under pressure.
+I call a domain a *successor* when it inherits the practices and materials of an earlier domain while revising a constitutive distinction in a way that changes what would count as a correct judgment in at least one case. For this change, a useful test is to hold the recorded position and the proposed move fixed. Can competent referees applying the respective rules be obliged to deliver contrary judgments?
 
-Every operational domain encounters deformation from noise and friction. Some adapt by reorganizing enforcement. Some mutate by revising their own constraints. Some fail to maintain evaluability and transform into something else, or dissolve entirely.
+With the king passing through an attacked square, they can. We can identify the point of succession and preserve an account of both judgments. Whether the club chooses to apply the new rule retrospectively is a further decision. Nothing about the legality of the move today settles the appeal.
 
-The categories of change are therefore not descriptive labels imposed from outside. They are diagnoses of how a practice responds when its ability to stabilize distinctions is strained.
+This is why I distinguish succession from **dissolution**. Suppose the club has lost its records, different copies of the program behave differently, and nobody can establish which rules governed the disputed games. The present tournament may be perfectly well administered while the earlier appeals have become impossible to adjudicate.
 
-Chess simply makes the structure visible.
+A practice can acquire a successor without losing the means of understanding its predecessor. It can also lose those means without acquiring a successor at all.
+
+See [[Deformation, Adaptation, Mutation, and Transformation]] and [[Continuity Without Identity]].
 
 
 <!-- editorial-related-articles:start -->
