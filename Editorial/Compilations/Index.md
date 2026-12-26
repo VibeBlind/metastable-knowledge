@@ -2,9 +2,7 @@
 
 [Consolidation map](../Consolidation%20Map.md)
 
-These are working copies of the sources at [01d19e6](https://github.com/VibeBlind/metastable-knowledge/tree/01d19e64fda3aad29ef2952c7a89d706dd142990). Edit the originals if you want changes carried into a future compilation.
-
-Each group follows the map in order. Source titles and links precede the copied text. The original headings, tags, internal links and editorial notes remain in place. Relative links inside a copy may only work from the original file. A draft can appear in several groups.
+The grouped articles now live here. Each section links to the original file in [the last snapshot before cleanup](https://github.com/VibeBlind/metastable-knowledge/tree/4ebfb99c648bd7283cb2bbcea8c6dc275cd8d394). The [consolidation map](../Consolidation%20Map.md) links to the corresponding sections in Obsidian. An article can appear in several groups. Those copies are independent.
 
 Volume I opens with the preface. Volume II, group 6 includes the specified section of Chapter 3. Group 9 in that volume has no mapped manuscript yet. The source called *Will* contains only a tag.
 
